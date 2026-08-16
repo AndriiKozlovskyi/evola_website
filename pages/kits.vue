@@ -4,7 +4,7 @@
     <!-- Page Header -->
     <div class="text-center mb-16">
       <div class="label-pill mb-5 inline-flex">
-        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <svg class="w-3 h-3 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
         {{$t(`kits.pageKicker`)}}
       </div>
       <h1 class="text-3xl sm:text-5xl font-black mb-4" style="color: var(--text-1);">

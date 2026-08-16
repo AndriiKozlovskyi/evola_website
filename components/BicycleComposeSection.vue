@@ -4,7 +4,7 @@
 
       <div class="text-center mb-10 sm:mb-14">
         <div class="label-pill mb-5 inline-flex">
-          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5M12 3.75 20.25 12 12 20.25" /></svg>
+          <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5M12 3.75 20.25 12 12 20.25" /></svg>
           {{ t('bicycleCompose.kicker') }}
         </div>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black mb-4" style="color: var(--text-1);">
@@ -130,7 +130,7 @@
               @click="redirectToCall()"
             >
               {{ t('bicycleCompose.orderButton') }}
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Button>
