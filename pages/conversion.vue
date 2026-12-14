@@ -331,7 +331,6 @@ useHead(() => ({
       url: 'https://evola-bikes.com' + localePath('/conversion'),
       provider: {
         '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
-        address: { '@type': 'PostalAddress', streetAddress: 'Tarnogajska 37', addressLocality: 'Wrocław', addressCountry: 'PL' },
       },
       offers: [
         ...conversionKits.map(kit => ({

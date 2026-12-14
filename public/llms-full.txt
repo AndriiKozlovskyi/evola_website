@@ -1,21 +1,15 @@
 # Evola Bikes — Wrocław, Polska
-Tarnogajska 37, Wrocław, Polska
-Poniedziałek–sobota / Monday–Saturday / Пн–Сб 09:00–20:00 (Europe/Warsaw)
 Tel. +48 789 711 631
 Telegram https://t.me/evola_manager
 Facebook https://www.facebook.com/profile.php?id=61572740802927
-Google Maps https://www.google.com/maps/dir/?api=1&destination=Tarnogajska+37+Wroclaw
 https://evola-bikes.com/sitemap.xml
 
 # RU
 
-## Evola Bikes · Tarnogajska 37
+## Evola Bikes
 https://evola-bikes.com/main?lang=ru
 Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
 Цены в польских злотых. Аренда велосипеда указана за неделю вместе с выбранной батареей. Тарифы на отдельную батарею приведены ниже. Залог и установка багажника в недельную цену не входят.
-
-### Где находится Evola Bikes во Вроцлаве?
-Прокат и мастерская находятся по адресу Tarnogajska 37, Вроцлав. Мы работаем с понедельника по субботу с 9:00 до 20:00.
 
 ### Можно арендовать только батарею?
 Да. Батареи 48 В ёмкостью 22, 25, 30 и 35 А·ч можно арендовать отдельно.
@@ -136,7 +130,7 @@ https://evola-bikes.com/serwis-baterii
 При восстановлении меняем изношенные ячейки, проверяем BMS и измеряем итоговую ёмкость. Если корпус исправен, сохраняем его.
 
 ### Ремонт за 4 шага
-1. Обращение в мастерскую — Опишите проблему в Telegram или привезите аккумулятор в мастерскую на Tarnogajska 37.
+1. Обращение в мастерскую — Опишите проблему в Telegram или привезите аккумулятор в мастерскую.
 2. Диагностика от 50 zł — Проверяем ёмкость ячеек, BMS и контакты.
 3. Смета и решение — Согласуем стоимость ремонта до начала работ.
 4. Ремонт и гарантия — Ремонтируем, тестируем и возвращаем с гарантией 3 месяца. Обычно 1–5 рабочих дней.
@@ -245,7 +239,7 @@ https://evola-bikes.com/conversion#works
 
 ## Ремонт электровелосипедов во Вроцлаве
 https://evola-bikes.com/serwis-rowerow-elektrycznych
-Диагностика электрики, ремонт привода и обслуживание механики. Стоимость уточним по описанию проблемы.
+
 Укажите модель велосипеда, когда появилась проблема и как часто она повторяется. По описанию дадим предварительную оценку. Итоговую стоимость согласуем после осмотра, до начала ремонта.
 
 ### Не работает помощь при педалировании
@@ -275,18 +269,12 @@ https://evola-bikes.com/serwis-baterii
 ### Сколько времени займёт ремонт?
 Срок зависит от объёма работ и наличия совместимых деталей. После диагностики сообщим, когда можно будет забрать велосипед.
 
-### Где находится мастерская?
-Evola Bikes находится по адресу Tarnogajska 37, Вроцлав. Работаем с понедельника по субботу с 9:00 до 20:00.
-
 # PL
 
-## Evola Bikes · Tarnogajska 37
+## Evola Bikes
 https://evola-bikes.com/main
 Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
 Ceny w PLN. Tygodniowy wynajem roweru obejmuje wybraną baterię. Ceny wynajmu samej baterii podajemy osobno. Kaucja i montaż bagażnika nie wchodzą w cenę tygodniową.
-
-### Gdzie znajdę Evola Bikes we Wrocławiu?
-Warsztat i wypożyczalnia Evola Bikes mieszczą się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00.
 
 ### Czy mogę wynająć samą baterię?
 Tak. W Evola Bikes wynajmiesz akumulator 48 V o pojemności 22, 25, 30 lub 35 Ah bez wynajmowania roweru.
@@ -407,7 +395,7 @@ Wymieniamy zużyte lub uszkodzone ogniwa 18650 lub 21700 i sprawdzamy pojemnoś�
 Podczas regeneracji wymieniamy zużyte ogniwa, sprawdzamy BMS i mierzymy końcową pojemność. Zachowujemy sprawną obudowę.
 
 ### Naprawa w 4 krokach
-1. Przynieś akumulator — Opisz problem na Telegramie lub przynieś baterię do warsztatu przy ul. Tarnogajskiej 37.
+1. Przynieś akumulator — Opisz problem na Telegramie lub przynieś baterię do warsztatu.
 2. Diagnostyka od 50 zł — Sprawdzamy pojemność ogniw, BMS i styki.
 3. Wycena i zgoda — Ustalamy koszt naprawy przed rozpoczęciem prac.
 4. Naprawa i gwarancja — Naprawiamy, testujemy i zwracamy z gwarancją 3 miesięcy. Standardowo 1–5 dni roboczych.
@@ -546,18 +534,12 @@ Cena zależy od usterki i potrzebnych części. Przygotujemy indywidualną wycen
 ### Jak długo potrwa naprawa?
 Termin zależy od zakresu prac i dostępności części. Po diagnostyce podamy termin odbioru roweru.
 
-### Gdzie znajduje się warsztat?
-Warsztat Evola Bikes mieści się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00.
-
 # EN
 
-## Evola Bikes · Tarnogajska 37
+## Evola Bikes
 https://evola-bikes.com/main?lang=en
 Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
 Prices are in PLN. Weekly bike prices include the selected battery. Standalone battery rental is priced separately. The deposit and rack installation are excluded from weekly prices.
-
-### Where is Evola Bikes in Wrocław?
-Our shop and workshop are at Tarnogajska 37 in Wrocław. We are open Monday to Saturday from 9:00 to 20:00.
 
 ### Can I rent just a battery?
 Yes. We rent 48 V batteries in 22, 25, 30 and 35 Ah capacities separately.
@@ -678,7 +660,7 @@ We replace worn or damaged 18650 or 21700 cells and check battery capacity.
 We replace worn cells, check the BMS and measure the final capacity. We reuse the case if it is in good condition.
 
 ### Repair in 4 steps
-1. Bring in your battery — Describe the issue on Telegram or bring the battery to our workshop at Tarnogajska 37.
+1. Bring in your battery — Describe the issue on Telegram or bring the battery to our workshop.
 2. Diagnostics from 50 zł — We check cell capacity, the BMS and the contacts.
 3. Quote and decision — We agree on the repair price before work begins.
 4. Repair and warranty — We repair, test, and return with a 3-month warranty. Typically 1–5 business days.
@@ -816,9 +798,6 @@ The price depends on the fault and the parts needed. We provide an individual es
 
 ### How long will the repair take?
 Timing depends on the work involved and parts availability. We confirm a collection date after diagnostics.
-
-### Where is the workshop?
-Evola Bikes is at Tarnogajska 37, Wrocław. We are open Monday to Saturday from 09:00 to 20:00.
 
 ## Блог на русском языке
 [Все статьи](https://evola-bikes.com/blog)

@@ -3,7 +3,7 @@ export default {
     link: "Serwis rowerów elektrycznych",
     title: "Serwis rowerów elektrycznych we Wrocławiu",
     summary: "Diagnostyka elektryki, naprawa napędu i serwis mechaniczny. Wstępną wycenę przygotujemy na podstawie opisu usterki.",
-    meta: "Evola Bikes, Tarnogajska 37, Wrocław. Serwis e-bike, diagnostyka silnika i sterownika, naprawa hamulców i napędu. Wycena indywidualna.",
+    meta: "Evola Bikes, Wrocław. Serwis e-bike, diagnostyka silnika i sterownika, naprawa hamulców i napędu. Wycena indywidualna.",
     electrics: "Diagnostyka elektryki",
     mechanics: "Napęd i hamulce",
     quote: "Wycena indywidualna",
@@ -25,7 +25,6 @@ export default {
     battery: "Bateria nie ładuje się lub wyłącza się przed rozładowaniem?",
     visit: "Jak uzyskać wycenę naprawy?",
     visitText: "Podaj model roweru, kiedy pojawiła się usterka i jak często występuje. Na podstawie opisu przygotujemy wstępną wycenę. Po oględzinach uzgodnimy cenę przed rozpoczęciem naprawy.",
-    directions: "Wyznacz trasę"
   },
   bikeServiceFaq: {
     title: "Pytania o naprawę",
@@ -40,10 +39,6 @@ export default {
         question: "Jak długo potrwa naprawa?",
         answer: "Termin zależy od zakresu prac i dostępności części. Po diagnostyce podamy termin odbioru roweru."
       },
-      where: {
-        question: "Gdzie znajduje się warsztat?",
-        answer: "Warsztat Evola Bikes mieści się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00."
-      }
     }
   },
   home: {
@@ -111,7 +106,6 @@ export default {
     purchaseAnswer: "Tak, oferujemy wynajem z opcją wykupu. Warunki ustalamy indywidualnie. Napisz na Telegramie lub zadzwoń.",
     ctaTitle: "Chcesz obejrzeć nasze rowery?",
     telegram: "Napisz na Telegramie",
-    hours: "Wrocław, Polska • Pon–Sob 09:00 – 20:00",
     models: "Modele",
     copyright: "© 2026 EVOLA BIKES Wrocław. Wszelkie prawa zastrzeżone.",
     metaDescription: "Wynajem rowerów elektrycznych we Wrocławiu od 200 zł tygodniowo. Hardtaile i rowery z pełnym zawieszeniem, baterie 20–35 Ah, serwis dwa razy w tygodniu."
@@ -127,7 +121,6 @@ export default {
     description: "Wynajem rowerów elektrycznych we Wrocławiu",
     contact: {
       title: "Kontakt",
-      address: "Tarnogajska 37, Wrocław"
     },
     copyright: "© {year} EVOLA. Wszelkie prawa zastrzeżone.",
     socialLinks: {
@@ -272,7 +265,7 @@ export default {
     processKicker: "Jak to działa",
     processTitle: "Naprawa w 4 krokach",
     step1Title: "Przynieś akumulator",
-    step1Desc: "Opisz problem na Telegramie lub przynieś baterię do warsztatu przy ul. Tarnogajskiej 37.",
+    step1Desc: "Opisz problem na Telegramie lub przynieś baterię do warsztatu.",
     step2Title: "Diagnostyka od 50 zł",
     step2Desc: "Sprawdzamy pojemność ogniw, BMS i styki.",
     step3Title: "Wycena i zgoda",

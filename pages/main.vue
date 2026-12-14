@@ -17,9 +17,9 @@ const title = pick(
   "Аренда и сервис электровелосипедов во Вроцлаве | Evola Bikes"
 )
 const description = pick(
-  "Evola Bikes przy ul. Tarnogajskiej 37 we Wrocławiu wynajmuje rowery elektryczne i baterie, naprawia akumulatory i montuje napędy elektryczne.",
-  "Evola Bikes at Tarnogajska 37 in Wrocław rents e-bikes and batteries, repairs battery packs and converts bikes to electric.",
-  "Evola Bikes во Вроцлаве на Tarnogajska 37 сдаёт в аренду электровелосипеды и батареи, ремонтирует аккумуляторы и устанавливает электроприводы."
+  "Evola Bikes we Wrocławiu wynajmuje rowery elektryczne i baterie, naprawia akumulatory i montuje napędy elektryczne.",
+  "Evola Bikes in Wrocław rents e-bikes and batteries, repairs battery packs and converts bikes to electric.",
+  "Evola Bikes во Вроцлаве сдаёт в аренду электровелосипеды и батареи, ремонтирует аккумуляторы и устанавливает электроприводы."
 )
 const h1 = pick(
   "Wynajem i serwis rowerów elektrycznych we Wrocławiu",
@@ -44,19 +44,11 @@ const copyright = '\u00a9 ' + new Date().getFullYear() + ' Evola Bikes'
 const brand = 'Evola Bikes'
 const phone = '+48 789 711 631'
 const tel = '+48789711631'
-const street = 'Tarnogajska 37'
 const city = 'Wrocław'
-const address = 'ul. ' + street + ', ' + city
-const hours = pick(
-  'Pon.–sob. 9:00–20:00',
-  "Mon–Sat 9:00–20:00",
-  "Пн–Сб 9:00–20:00"
-)
-const map = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address + ', Polska')
 const labels = pick(
-  { directions: 'Wyznacz trasę', call: 'Zadzwoń', home: 'Strona główna', telegram: 'Napisz na Telegramie' },
-  {"directions":"Get directions","call":"Call us","home":"Home","telegram":"Message on Telegram"},
-  {"directions":"Маршрут","call":"Позвонить","home":"Главная","telegram":"Написать в Telegram"}
+  { call: 'Zadzwoń', home: 'Strona główna', telegram: 'Napisz na Telegramie' },
+  {"call":"Call us","home":"Home","telegram":"Message on Telegram"},
+  {"call":"Позвонить","home":"Главная","telegram":"Написать в Telegram"}
 )
 const telegram = 'https://t.me/evola_manager'
 const headings = pick(
@@ -124,7 +116,6 @@ const services: Service[] = [
     weekly: false
   }
 ]
-const mapEmbed = 'https://www.google.com/maps?q=' + encodeURIComponent(address + ', Polska') + '&z=16&hl=' + lang + '&output=embed'
 const contacts = [
   { label: pick('Telefon', 'Phone', 'Телефон'), value: phone, href: 'tel:' + tel,
     icon: 'M6 3H3v3a15 15 0 0 0 15 15h3v-5l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z' },
@@ -132,8 +123,6 @@ const contacts = [
     icon: 'M2 11 22 3l-4 18-7-6 6-7-9 6Z' },
   { label: 'Facebook', value: brand, href: 'https://www.facebook.com/profile.php?id=61572740802927',
     icon: 'M14 22V13h3l1-4h-4V7q0-2 2-2h2V2h-4q-4 0-4 5v2H7v4h3v9Z' },
-  { label: 'Google Maps', value: address, href: map,
-    icon: 'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0' },
 ]
 const opened = ref<number | null>(null)
 
@@ -149,8 +138,7 @@ const prices = services.map((s, i) => ({
 }))
 const schemas = [
   { '@type': 'LocalBusiness', '@id': businessId, name: brand, url: root, telephone: tel,
-    image: root + services[0].image, openingHours: 'Mo-Sa 09:00-20:00',
-    address: { '@type': 'PostalAddress', streetAddress: street, addressLocality: city, addressCountry: 'PL' },
+    image: root + services[0].image,
     sameAs: [telegram, 'https://www.facebook.com/profile.php?id=61572740802927'] },
   { '@type': 'BreadcrumbList', itemListElement: [root + services[0].path, url].map((item, i) => ({
     '@type': 'ListItem', position: i + 1, name: i ? brand : labels.home, item,
@@ -186,14 +174,8 @@ useHead({
         <div>
           <h1 id="main-title" class="text-balance text-3xl font-bold leading-tight tracking-tight sm:text-5xl">{{ h1 }}</h1>
           <p id="main-intro" class="mt-4 leading-relaxed text-neutral-300">{{ intro }}</p>
-          <address class="mt-6 flex items-center gap-3 not-italic">
-            <svg class="h-7 w-7 shrink-0 text-brand-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
-            </svg>
-            <div><strong>{{ address }}</strong><div class="text-sm text-neutral-400">{{ hours }}</div></div>
-          </address>
           <div class="mt-5 flex gap-3 text-center text-sm font-bold">
-            <a :href="map" class="flex-1 rounded-xl bg-brand-accent px-3 py-4 hover:bg-brand-accentHover">{{ labels.directions }}</a>
+            <a :href="telegram" class="flex-1 rounded-xl bg-brand-accent px-3 py-4 hover:bg-brand-accentHover">{{ labels.telegram }}</a>
             <a :href="'tel:' + tel" class="flex-1 rounded-xl border border-white/15 bg-white/5 px-3 py-4 hover:bg-white/10">{{ labels.call }}</a>
           </div>
         </div>
@@ -263,9 +245,9 @@ useHead({
       </section>
       <section aria-labelledby="contact-title" class="pt-6">
         <p class="mb-3 text-xs font-bold uppercase tracking-widest text-neutral-400">{{ contactLabel }}</p>
-        <div class="grid gap-5 rounded-3xl bg-brand-surface p-3 lg:grid-cols-[2fr_3fr] lg:p-5">
-          <div class="flex flex-col gap-3 p-1 lg:p-3">
-            <h2 id="contact-title" class="mb-4 text-2xl font-bold lg:mb-12 lg:text-3xl">{{ contactTitle }}</h2>
+        <div class="grid gap-5 rounded-3xl bg-brand-surface p-3 lg:p-5">
+          <div class="grid gap-3 p-1 lg:grid-cols-3 lg:p-3">
+            <h2 id="contact-title" class="mb-4 text-2xl font-bold lg:col-span-3 lg:text-3xl">{{ contactTitle }}</h2>
             <a v-for="contact in contacts" :key="contact.href" :href="contact.href"
               class="group flex items-center gap-3 rounded-xl bg-white/5 px-4 py-3 transition-colors hover:bg-white/10 focus-visible:outline-brand-accent">
               <svg aria-hidden="true" class="h-5 w-5 shrink-0 text-brand-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path :d="contact.icon"/></svg>
@@ -273,9 +255,6 @@ useHead({
               <span aria-hidden="true" class="ml-auto text-neutral-400 group-hover:text-brand-accent"><UiArrow /></span>
             </a>
           </div>
-          <iframe :src="mapEmbed" :title="brand + ' — ' + address" loading="lazy" allowfullscreen
-            referrerpolicy="no-referrer-when-downgrade"
-            class="h-72 w-full rounded-2xl border-0 grayscale invert contrast-125 brightness-90 lg:h-full" />
         </div>
       </section>
     </main>

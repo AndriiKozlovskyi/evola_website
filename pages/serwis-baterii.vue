@@ -3,8 +3,6 @@ definePageMeta({ layout: 'showroom' })
 const { t } = useI18n()
 const localePath = useLocalePath()
 const site = 'https://evola-bikes.com'
-const address = 'Tarnogajska 37, Wrocław'
-const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)
 const copy = (key: string) => t('batteriesService.' + key)
 const stats = ['Diag', 'Time', 'Warranty']
 const repairs = computed(() => [
@@ -36,7 +34,7 @@ useHead(() => ({
       '@context': 'https://schema.org', '@type': 'Service', url: url.value,
       name: copy('heroTitle'), description: copy('metaDescription'), areaServed: 'Wrocław',
       provider: { '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
-        address: { '@type': 'PostalAddress', streetAddress: 'Tarnogajska 37', addressLocality: 'Wrocław', addressCountry: 'PL' } },
+      },
       offers: repairs.value.map(r => ({
         '@type': 'Offer', name: copy(r.key + '.title'),
         priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'PLN', ...(r.min === r.max ? { price: r.min } : { minPrice: r.min, maxPrice: r.max }) },
@@ -81,7 +79,6 @@ useHead(() => ({
           <p class="text-sm leading-relaxed text-neutral-300">{{ copy('step' + step + 'Desc') }}</p>
         </li>
       </ol>
-      <a :href="directions" class="mt-5 inline-block py-3 font-semibold text-brand-accent hover:underline">{{ address }} <UiArrow /></a>
     </section>
     <FaqSection showroom namespace="batteriesServiceFaq" :item-keys="['imbalance','noCharge','repairLimit','cost','duration','symptoms','reconditioning','warranty']" />
     <nav class="grid w-full max-w-6xl gap-3 sm:grid-cols-2 lg:grid-cols-4">

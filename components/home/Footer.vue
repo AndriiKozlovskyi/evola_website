@@ -8,8 +8,6 @@
             EVOLA <span class="text-brand-accent">BIKES</span>
           </span>
         </a>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tarnogajska+37+Wroclaw" class="mb-1 block text-sm hover:underline">Tarnogajska 37, Wrocław</a>
-        <p class="text-xs text-neutral-400">{{ t('home.hours') }}</p>
       </div>
       <div class="flex flex-wrap items-center gap-6 text-sm text-neutral-400">
         <NuxtLink v-if="locale === 'ru'" to="/blog" class="hover:text-white">Блог</NuxtLink>

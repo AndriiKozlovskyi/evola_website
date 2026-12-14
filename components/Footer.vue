@@ -6,8 +6,6 @@
           <img src="/evola.svg" alt="" width="36" height="36" />
           <span>EVOLA <span class="text-brand-accent">BIKES</span></span>
         </NuxtLink>
-        <a :href="mapUrl" class="mt-4 block text-sm hover:underline">{{ copy.address }}</a>
-        <p class="mt-1 text-sm text-neutral-400">{{ copy.hours }}</p>
       </div>
 
       <nav aria-label="Footer navigation" class="flex flex-col items-start gap-3 text-sm text-neutral-300 md:justify-self-center">
@@ -41,8 +39,6 @@ const localePath = useLocalePath()
 const language = computed(() => props.language || locale.value)
 const copyByLanguage = {
   pl: {
-    address: 'ul. Tarnogajska 37, Wrocław',
-    hours: 'Pon.–sob. 9:00–20:00',
     rental: 'Wynajem rowerów',
     batteries: 'Wynajem i sprzedaż baterii',
     conversion: 'Konwersja roweru',
@@ -52,8 +48,6 @@ const copyByLanguage = {
     copyright: `© ${new Date().getFullYear()} Evola Bikes`,
   },
   en: {
-    address: 'ul. Tarnogajska 37, Wrocław',
-    hours: 'Mon–Sat 9:00–20:00',
     rental: 'E-bike rental',
     batteries: 'Battery rental and sales',
     conversion: 'Bike conversion',
@@ -63,8 +57,6 @@ const copyByLanguage = {
     copyright: `© ${new Date().getFullYear()} Evola Bikes`,
   },
   ru: {
-    address: 'ul. Tarnogajska 37, Wrocław',
-    hours: 'Пн–Сб 9:00–20:00',
     rental: 'Аренда велосипедов',
     batteries: 'Аренда и продажа батарей',
     conversion: 'Конверсия велосипеда',
@@ -76,7 +68,6 @@ const copyByLanguage = {
 }
 const copy = computed(() => copyByLanguage[language.value] || copyByLanguage.pl)
 const homePath = computed(() => props.standalone ? mainPath(language.value) : localePath('/', language.value))
-const mapUrl = computed(() => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(copy.value.address + ', Polska')}`)
 const footerLinks = computed(() => [
   { path: '/', label: copy.value.rental },
   { path: '/batteries', label: copy.value.batteries },

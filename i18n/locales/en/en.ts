@@ -3,7 +3,7 @@ export default {
     link: "E-bike repair",
     title: "E-bike repair in Wrocław",
     summary: "Electrical diagnostics, drive repairs and mechanical servicing. Describe the issue for an individual estimate.",
-    meta: "Evola Bikes at Tarnogajska 37, Wrocław. E-bike motor and controller diagnostics, brake repairs and drivetrain service. Individual estimates.",
+    meta: "Evola Bikes, Wrocław. E-bike motor and controller diagnostics, brake repairs and drivetrain service. Individual estimates.",
     electrics: "Electrical diagnostics",
     mechanics: "Drive and brakes",
     quote: "Individual estimate",
@@ -25,7 +25,6 @@ export default {
     battery: "Battery not charging or cutting out early?",
     visit: "How do I get a repair estimate?",
     visitText: "Tell us your bike model, when the issue started and how often it happens. We can give an initial estimate from your description and confirm the price after inspection, before starting repairs.",
-    directions: "Get directions"
   },
   bikeServiceFaq: {
     title: "Repair questions",
@@ -40,10 +39,6 @@ export default {
         question: "How long will the repair take?",
         answer: "Timing depends on the work involved and parts availability. We confirm a collection date after diagnostics."
       },
-      where: {
-        question: "Where is the workshop?",
-        answer: "Evola Bikes is at Tarnogajska 37, Wrocław. We are open Monday to Saturday from 09:00 to 20:00."
-      }
     }
   },
   home: {
@@ -111,7 +106,6 @@ export default {
     purchaseAnswer: "Yes, we offer a rent-to-own plan. Call or message us on Telegram to discuss terms.",
     ctaTitle: "Ready to see our bikes?",
     telegram: "Message us on Telegram",
-    hours: "Wrocław, Poland • Mon–Sat 09:00 – 20:00",
     models: "Models",
     copyright: "© 2026 EVOLA BIKES Wrocław. All rights reserved.",
     metaDescription: "Rent an e-bike in Wrocław from 200 zł a week. Hardtail and full-suspension bikes with 20–35 Ah batteries. Twice-weekly servicing included."
@@ -127,7 +121,6 @@ export default {
     description: "Electric bike rental in Wrocław",
     contact: {
       title: "Contact",
-      address: "Tarnogajska 37, Wrocław"
     },
     copyright: "© {year} EVOLA. All rights reserved.",
     socialLinks: {
@@ -272,7 +265,7 @@ export default {
     processKicker: "How it works",
     processTitle: "Repair in 4 steps",
     step1Title: "Bring in your battery",
-    step1Desc: "Describe the issue on Telegram or bring the battery to our workshop at Tarnogajska 37.",
+    step1Desc: "Describe the issue on Telegram or bring the battery to our workshop.",
     step2Title: "Diagnostics from 50 zł",
     step2Desc: "We check cell capacity, the BMS and the contacts.",
     step3Title: "Quote and decision",

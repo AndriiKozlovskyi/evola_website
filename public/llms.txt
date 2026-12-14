@@ -1,17 +1,14 @@
 # Evola Bikes — Wrocław, Polska
-Tarnogajska 37, Wrocław, Polska
-Poniedziałek–sobota / Monday–Saturday / Пн–Сб 09:00–20:00 (Europe/Warsaw)
 Tel. +48 789 711 631
 Telegram https://t.me/evola_manager
 Facebook https://www.facebook.com/profile.php?id=61572740802927
-Google Maps https://www.google.com/maps/dir/?api=1&destination=Tarnogajska+37+Wroclaw
 https://evola-bikes.com/sitemap.xml
 
 [Full service guide](https://evola-bikes.com/llms-full.txt)
 
 ## RU
 Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
-- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main?lang=ru)
+- [Evola Bikes](https://evola-bikes.com/main?lang=ru)
 - [Аренда электровелосипедов во Вроцлаве](https://evola-bikes.com/)
 - [Аренда и продажа батарей 48 В во Вроцлаве](https://evola-bikes.com/batteries)
 - [Ремонт и восстановление батарей электровелосипедов во Вроцлаве](https://evola-bikes.com/serwis-baterii)
@@ -20,7 +17,7 @@ Evola Bikes — мастерская и прокат во Вроцлаве. Зд
 
 ## PL
 Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
-- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main)
+- [Evola Bikes](https://evola-bikes.com/main)
 - [Wynajem rowerów elektrycznych we Wrocławiu](https://evola-bikes.com/pl)
 - [Wynajem i sprzedaż baterii 48 V we Wrocławiu](https://evola-bikes.com/pl/batteries)
 - [Naprawa i regeneracja baterii do e-bike’ów we Wrocławiu](https://evola-bikes.com/pl/serwis-baterii)
@@ -29,7 +26,7 @@ Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elekt
 
 ## EN
 Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
-- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main?lang=en)
+- [Evola Bikes](https://evola-bikes.com/main?lang=en)
 - [Electric bike rental in Wrocław](https://evola-bikes.com/en)
 - [48 V e-bike battery rental and sales in Wrocław](https://evola-bikes.com/en/batteries)
 - [E-bike battery repair and reconditioning in Wrocław](https://evola-bikes.com/en/serwis-baterii)

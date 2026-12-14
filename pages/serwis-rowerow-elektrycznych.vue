@@ -4,12 +4,10 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const copy = (key: string) => t('bikeService.' + key)
 const site = 'https://evola-bikes.com'
-const address = 'Tarnogajska 37, Wrocław'
-const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address)
 const url = computed(() => site + localePath('/serwis-rowerow-elektrycznych'))
 const photo = { src: '/assets/kross-hero.webp', altKey: 'home.bikePhoto', width: 1448, height: 1086 }
 const features = ['electrics', 'mechanics', 'quote']
-const questions = ['cost', 'time', 'where']
+const questions = ['cost', 'time']
 const repairs = [
   { key: 'assist', icon: 'M13 2 4 14h7l-1 8 10-13h-7z' },
   { key: 'display', icon: 'M3 4h18v13H3zM8 21h8m-4-4v4M7 12l3-3 3 3 4-5' },
@@ -35,8 +33,7 @@ useHead(() => ({
       name: copy('title'), description: copy('summary'), areaServed: 'Wrocław',
       provider: {
         '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
-        openingHours: 'Mo-Sa 09:00-20:00', image: site + photo.src,
-        address: { '@type': 'PostalAddress', streetAddress: 'Tarnogajska 37', addressLocality: 'Wrocław', addressCountry: 'PL' },
+        image: site + photo.src,
       },
     }),
   }],
@@ -47,7 +44,6 @@ useHead(() => ({
   <div class="contents">
     <HomeHero section-id="bike-service" badge-key="bikeService.link" title-key="bikeService.title"
       :features="features.map(copy)" :image="photo" />
-    <a :href="directions" class="mt-6 py-2 text-sm font-semibold text-brand-accent hover:underline">{{ address }} <UiArrow /></a>
     <section class="w-full max-w-6xl py-12">
       <div class="mx-auto mb-8 max-w-2xl text-center">
         <h2 class="section-title">{{ copy('heading') }}</h2>
@@ -71,16 +67,11 @@ useHead(() => ({
         <span class="text-brand-accent">{{ t('batteriesService.link') }} <UiArrow /></span>
       </NuxtLink>
     </section>
-    <section class="grid w-full max-w-6xl items-center gap-6 py-6 lg:grid-cols-[1.4fr_1fr]">
+    <section class="w-full max-w-6xl py-6">
       <div>
         <h2 class="section-title">{{ copy('visit') }}</h2>
         <p class="mt-4 leading-relaxed text-neutral-300">{{ copy('visitText') }}</p>
       </div>
-      <address class="rounded-2xl border border-white/10 bg-brand-surface p-6 not-italic">
-        <strong class="text-xl">{{ address }}</strong>
-        <p class="mt-2 text-sm text-neutral-300">{{ t('home.hours') }}</p>
-        <a :href="directions" class="mt-4 inline-block font-semibold text-brand-accent hover:underline">{{ copy('directions') }} <UiArrow /></a>
-      </address>
     </section>
     <FaqSection showroom namespace="bikeServiceFaq" :item-keys="questions" />
     <HomeContact :title="copy('quote')" :description="copy('summary')" />

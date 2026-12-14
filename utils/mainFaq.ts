@@ -2,10 +2,6 @@ export function mainFaq(lang: 'ru' | 'en' | 'pl') {
   const pick = (pl: string, en: string, ru: string) => ({ pl, en, ru })[lang]
   return [
     {
-      question: pick("Gdzie znajdę Evola Bikes we Wrocławiu?", "Where is Evola Bikes in Wrocław?", "Где находится Evola Bikes во Вроцлаве?"),
-      answer: pick("Warsztat i wypożyczalnia Evola Bikes mieszczą się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00.", "Our shop and workshop are at Tarnogajska 37 in Wrocław. We are open Monday to Saturday from 9:00 to 20:00.", "Прокат и мастерская находятся по адресу Tarnogajska 37, Вроцлав. Мы работаем с понедельника по субботу с 9:00 до 20:00.")
-    },
-    {
       question: pick("Czy mogę wynająć samą baterię?", "Can I rent just a battery?", "Можно арендовать только батарею?"),
       answer: pick("Tak. W Evola Bikes wynajmiesz akumulator 48 V o pojemności 22, 25, 30 lub 35 Ah bez wynajmowania roweru.", "Yes. We rent 48 V batteries in 22, 25, 30 and 35 Ah capacities separately.", "Да. Батареи 48 В ёмкостью 22, 25, 30 и 35 А·ч можно арендовать отдельно.")
     },

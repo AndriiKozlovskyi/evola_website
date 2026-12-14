@@ -11,12 +11,9 @@ import en from '../i18n/locales/en/en.ts'
 const site = 'https://evola-bikes.com'
 const contact = [
   '# Evola Bikes — Wrocław, Polska',
-  'Tarnogajska 37, Wrocław, Polska',
-  'Poniedziałek–sobota / Monday–Saturday / Пн–Сб 09:00–20:00 (Europe/Warsaw)',
   'Tel. +48 789 711 631',
   'Telegram https://t.me/evola_manager',
   'Facebook https://www.facebook.com/profile.php?id=61572740802927',
-  'Google Maps https://www.google.com/maps/dir/?api=1&destination=Tarnogajska+37+Wroclaw',
   'https://evola-bikes.com/sitemap.xml',
 ]
 const index = [...contact, '', '[Full service guide](' + site + '/llms-full.txt)']
@@ -28,7 +25,7 @@ for (const [lang, messages] of Object.entries({ ru, pl, en })) {
   const prefix = site + (lang === 'ru' ? '' : '/' + lang)
   const main = site + '/main' + (lang === 'pl' ? '' : '?lang=' + lang)
   const urls = [main, prefix === site ? site + '/' : prefix, prefix + '/batteries', prefix + '/serwis-baterii', prefix + '/conversion', prefix + '/serwis-rowerow-elektrycznych']
-  const names = ['Evola Bikes · Tarnogajska 37', h.title, b.title, s.heroTitle, c.heroTitle, messages.bikeService.title]
+  const names = ['Evola Bikes', h.title, b.title, s.heroTitle, c.heroTitle, messages.bikeService.title]
   const repair = messages.bikeService
   const section = n => '## ' + names[n] + '\n' + urls[n]
   const intro = {
