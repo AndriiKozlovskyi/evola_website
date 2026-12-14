@@ -90,6 +90,24 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-baterii"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-baterii"/>
   </url>
+  <url>
+    <loc>https://evola-bikes.com/serwis-rowerow-elektrycznych</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-rowerow-elektrycznych"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/serwis-rowerow-elektrycznych</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-rowerow-elektrycznych"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/serwis-rowerow-elektrycznych</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-rowerow-elektrycznych"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-rowerow-elektrycznych"/>
+  </url>
   <url><loc>https://evola-bikes.com/blog</loc></url>
   <url><loc>https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped</loc></url>
 </urlset>

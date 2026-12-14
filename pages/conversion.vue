@@ -8,8 +8,8 @@
     />
     <p class="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-neutral-300 sm:text-base">{{ t('conversionPage.heroSubtitle') }}</p>
     <div class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-semibold text-brand-accent">
-      <a href="#conversion-calculator" class="hover:underline">{{ t('home.calculate') }} ↓</a>
-      <a href="#works" class="hover:underline">{{ t('conversionPage.galleryKicker') }} ↓</a>
+      <a href="#conversion-calculator" class="hover:underline">{{ t('home.calculate') }} <UiArrow direction="down" /></a>
+      <a href="#works" class="hover:underline">{{ t('conversionPage.galleryKicker') }} <UiArrow direction="down" /></a>
     </div>
 
     <section id="conversion-calculator" class="w-full max-w-6xl pt-12" aria-labelledby="calc-heading">
@@ -56,7 +56,7 @@
             </dl>
           </div>
           <a :href="telegramQuote" target="_blank" rel="noopener noreferrer"
-            class="rounded-xl bg-brand-accent px-3 py-4 text-center text-sm font-bold hover:bg-brand-accentHover">{{ t('home.telegram') }} ↗</a>
+            class="rounded-xl bg-brand-accent px-3 py-4 text-center text-sm font-bold hover:bg-brand-accentHover">{{ t('home.telegram') }} <UiArrow /></a>
         </div>
       </div>
     </section>
@@ -105,8 +105,8 @@
         <article class="panel border-white/10">
           <h3 class="mb-4 text-xl font-bold">{{ t('conversionPage.batteriesTitle') }}</h3>
           <ul class="checklist"><li v-for="key in battSpecs" :key="key">{{ t(key) }}</li></ul>
-          <NuxtLink class="mt-5 inline-block text-sm font-semibold text-brand-accent hover:underline" :to="localePath('/batteries')">{{ t('home.batteries') }} →</NuxtLink>
-          <NuxtLink class="ml-4 mt-5 inline-block text-sm font-semibold text-brand-accent hover:underline" :to="localePath('/serwis-baterii')">{{ t('batteriesService.link') }} ↗</NuxtLink>
+          <NuxtLink class="mt-5 inline-block text-sm font-semibold text-brand-accent hover:underline" :to="localePath('/batteries')">{{ t('home.batteries') }} <UiArrow direction="right" /></NuxtLink>
+          <NuxtLink class="ml-4 mt-5 inline-block text-sm font-semibold text-brand-accent hover:underline" :to="localePath('/serwis-baterii')">{{ t('batteriesService.link') }} <UiArrow /></NuxtLink>
         </article>
         <article class="panel border-white/10">
           <h3 class="text-xl font-bold">{{ t('conversionPage.suitableTitle') }}</h3>
@@ -126,7 +126,7 @@
           <span class="mx-auto mb-4 grid h-10 w-10 place-items-center rounded-full bg-brand-accent font-bold">{{ i + 1 }}</span>
           <h3 class="text-lg font-bold">{{ t(step.titleKey) }}</h3>
           <p class="mt-2 text-sm text-neutral-400">{{ t(step.descKey) }}</p>
-          <span v-if="i < processSteps.length - 1" aria-hidden="true" class="absolute -bottom-8 left-1/2 -translate-x-1/2 rotate-90 text-xl text-brand-accent lg:-right-7 lg:bottom-auto lg:left-auto lg:top-1/2 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-0">→</span>
+          <span v-if="i < processSteps.length - 1" aria-hidden="true" class="absolute -bottom-8 left-1/2 -translate-x-1/2 rotate-90 text-xl text-brand-accent lg:-right-7 lg:bottom-auto lg:left-auto lg:top-1/2 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-0"><UiArrow direction="right" /></span>
         </li>
       </ol>
     </section>

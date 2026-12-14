@@ -16,6 +16,7 @@ const repairs = computed(() => [
   { key: 'reconditioning', price: copy('rebuildPrice'), min: 300, max: undefined },
 ])
 const related = [
+  { path: '/serwis-rowerow-elektrycznych', label: 'bikeService.link' },
   { path: '/batteries', label: 'home.batteries' },
   { path: '/', label: 'home.rental' },
   { path: '/conversion', label: 'home.conversion' },
@@ -80,13 +81,13 @@ useHead(() => ({
           <p class="text-sm leading-relaxed text-neutral-300">{{ copy('step' + step + 'Desc') }}</p>
         </li>
       </ol>
-      <a :href="directions" class="mt-5 inline-block py-3 font-semibold text-brand-accent hover:underline">{{ address }} ↗</a>
+      <a :href="directions" class="mt-5 inline-block py-3 font-semibold text-brand-accent hover:underline">{{ address }} <UiArrow /></a>
     </section>
     <FaqSection showroom namespace="batteriesServiceFaq" :item-keys="['imbalance','noCharge','repairLimit','cost','duration','symptoms','reconditioning','warranty']" />
-    <nav class="grid w-full max-w-5xl gap-3 sm:grid-cols-3">
+    <nav class="grid w-full max-w-6xl gap-3 sm:grid-cols-2 lg:grid-cols-4">
       <NuxtLink v-for="item in related" :key="item.path" :to="localePath(item.path)"
         class="flex justify-between rounded-xl border border-white/10 bg-brand-surface p-5 font-semibold hover:border-brand-accent">
-        {{ t(item.label) }} <span aria-hidden="true" class="text-brand-accent">↗</span>
+        {{ t(item.label) }} <span aria-hidden="true" class="text-brand-accent"><UiArrow /></span>
       </NuxtLink>
     </nav>
     <HomeContact :title="copy('ctaTitle')" />

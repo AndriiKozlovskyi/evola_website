@@ -243,6 +243,41 @@ https://evola-bikes.com/conversion#works
 ### Можно ли поставить мотор на карбоновую раму?
 Карбон требует отдельной оценки — зависит от модели и точки крепления. Пришлите фото, посмотрим.
 
+## Ремонт электровелосипедов во Вроцлаве
+https://evola-bikes.com/serwis-rowerow-elektrycznych
+Диагностика электрики, ремонт привода и обслуживание механики. Стоимость уточним по описанию проблемы.
+Укажите модель велосипеда, когда появилась проблема и как часто она повторяется. По описанию дадим предварительную оценку. Итоговую стоимость согласуем после осмотра, до начала ремонта.
+
+### Не работает помощь при педалировании
+Проверим датчик педалирования (PAS), контроллер и соединения проводки.
+
+### Дисплей не включается или показывает ошибку
+Проверим дисплей, разъёмы и кабели. Если на экране есть код ошибки, пришлите его фото.
+
+### Мотор шумит или работает рывками
+Проверим мотор-колесо и контроллер. Если нужна замена, подберём совместимые детали.
+
+### Тормоза скрипят или слабо тормозят
+Проверим износ колодок, отрегулируем тормоза и при необходимости заменим колодки.
+
+### Цепь проскакивает
+Проверим износ цепи и кассеты, настроим переключение передач.
+
+### Колесо спускает
+Осмотрим покрышку и камеру, определим причину утечки и подберём замену по размеру колеса.
+
+Батарея не заряжается или отключается до полного разряда?
+https://evola-bikes.com/serwis-baterii
+
+### Сколько стоит ремонт электровелосипеда?
+Стоимость зависит от неисправности и необходимых деталей. Вы получите индивидуальную оценку, а точную цену согласуем после осмотра.
+
+### Сколько времени займёт ремонт?
+Срок зависит от объёма работ и наличия совместимых деталей. После диагностики сообщим, когда можно будет забрать велосипед.
+
+### Где находится мастерская?
+Evola Bikes находится по адресу Tarnogajska 37, Вроцлав. Работаем с понедельника по субботу с 9:00 до 20:00.
+
 # PL
 
 ## Evola Bikes · Tarnogajska 37
@@ -479,6 +514,41 @@ Z akumulatorem 30Ah na płaskim terenie — 70–90 km przy średniej prędkośc
 ### Czy można zamontować napęd na ramie karbonowej?
 Karbon wymaga indywidualnej oceny — zależy od modelu i miejsca montażu. Wyślij zdjęcie, ocenimy.
 
+## Serwis rowerów elektrycznych we Wrocławiu
+https://evola-bikes.com/pl/serwis-rowerow-elektrycznych
+Diagnostyka elektryki, naprawa napędu i serwis mechaniczny. Wstępną wycenę przygotujemy na podstawie opisu usterki.
+Podaj model roweru, kiedy pojawiła się usterka i jak często występuje. Na podstawie opisu przygotujemy wstępną wycenę. Po oględzinach uzgodnimy cenę przed rozpoczęciem naprawy.
+
+### Wspomaganie nie działa
+Sprawdzimy czujnik pedałowania (PAS), sterownik i połączenia przewodów.
+
+### Wyświetlacz nie działa lub pokazuje błąd
+Sprawdzimy wyświetlacz, złącza i przewody. Jeśli widać kod błędu, prześlij zdjęcie ekranu.
+
+### Silnik hałasuje lub szarpie
+Sprawdzimy silnik w piaście i sterownik. Jeśli potrzebna będzie wymiana, dobierzemy zgodne części.
+
+### Hamulce piszczą lub słabo hamują
+Sprawdzimy zużycie klocków, wyregulujemy hamulce i w razie potrzeby wymienimy klocki.
+
+### Łańcuch przeskakuje
+Sprawdzimy zużycie łańcucha i kasety oraz wyregulujemy przerzutki.
+
+### Z opony uchodzi powietrze
+Obejrzymy oponę i dętkę, znajdziemy przyczynę nieszczelności i dobierzemy właściwy rozmiar.
+
+Bateria nie ładuje się lub wyłącza się przed rozładowaniem?
+https://evola-bikes.com/pl/serwis-baterii
+
+### Ile kosztuje naprawa roweru elektrycznego?
+Cena zależy od usterki i potrzebnych części. Przygotujemy indywidualną wycenę i potwierdzimy koszt po oględzinach.
+
+### Jak długo potrwa naprawa?
+Termin zależy od zakresu prac i dostępności części. Po diagnostyce podamy termin odbioru roweru.
+
+### Gdzie znajduje się warsztat?
+Warsztat Evola Bikes mieści się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00.
+
 # EN
 
 ## Evola Bikes · Tarnogajska 37
@@ -714,6 +784,41 @@ With a 30Ah battery on flat road — 70–90 km at average speed. With 20–30 k
 
 ### Can you convert a carbon frame?
 Carbon requires individual assessment depending on the model and mounting points. Send a photo and we will evaluate it.
+
+## E-bike repair in Wrocław
+https://evola-bikes.com/en/serwis-rowerow-elektrycznych
+Electrical diagnostics, drive repairs and mechanical servicing. Describe the issue for an individual estimate.
+Tell us your bike model, when the issue started and how often it happens. We can give an initial estimate from your description and confirm the price after inspection, before starting repairs.
+
+### Pedal assist has stopped working
+We check the pedal sensor (PAS), controller and wiring connections.
+
+### The display is blank or shows an error
+We check the display, connectors and cables. If you see an error code, send a photo of the screen.
+
+### The motor is noisy or cuts in and out
+We check the hub motor and controller and identify compatible parts if a replacement is needed.
+
+### The brakes squeal or feel weak
+We inspect pad wear, adjust the brakes and replace worn pads if needed.
+
+### The chain skips
+We check chain and cassette wear and adjust the gears.
+
+### A tyre keeps losing air
+We inspect the tyre and inner tube, locate the leak and match any replacement to your wheel size.
+
+Battery not charging or cutting out early?
+https://evola-bikes.com/en/serwis-baterii
+
+### How much does an e-bike repair cost?
+The price depends on the fault and the parts needed. We provide an individual estimate and confirm the cost after inspection.
+
+### How long will the repair take?
+Timing depends on the work involved and parts availability. We confirm a collection date after diagnostics.
+
+### Where is the workshop?
+Evola Bikes is at Tarnogajska 37, Wrocław. We are open Monday to Saturday from 09:00 to 20:00.
 
 ## Блог на русском языке
 [Все статьи](https://evola-bikes.com/blog)

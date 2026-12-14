@@ -1,4 +1,51 @@
 export default {
+  bikeService: {
+    link: "Serwis rowerów elektrycznych",
+    title: "Serwis rowerów elektrycznych we Wrocławiu",
+    summary: "Diagnostyka elektryki, naprawa napędu i serwis mechaniczny. Wstępną wycenę przygotujemy na podstawie opisu usterki.",
+    meta: "Evola Bikes, Tarnogajska 37, Wrocław. Serwis e-bike, diagnostyka silnika i sterownika, naprawa hamulców i napędu. Wycena indywidualna.",
+    electrics: "Diagnostyka elektryki",
+    mechanics: "Napęd i hamulce",
+    quote: "Wycena indywidualna",
+    heading: "Co się dzieje z rowerem?",
+    intro: "Wybierz objaw, aby opisać usterkę na Telegramie. Do wiadomości możesz dodać model roweru i zdjęcie.",
+    assist: "Wspomaganie nie działa",
+    assistText: "Sprawdzimy czujnik pedałowania (PAS), sterownik i połączenia przewodów.",
+    display: "Wyświetlacz nie działa lub pokazuje błąd",
+    displayText: "Sprawdzimy wyświetlacz, złącza i przewody. Jeśli widać kod błędu, prześlij zdjęcie ekranu.",
+    motor: "Silnik hałasuje lub szarpie",
+    motorText: "Sprawdzimy silnik w piaście i sterownik. Jeśli potrzebna będzie wymiana, dobierzemy zgodne części.",
+    brakes: "Hamulce piszczą lub słabo hamują",
+    brakesText: "Sprawdzimy zużycie klocków, wyregulujemy hamulce i w razie potrzeby wymienimy klocki.",
+    chain: "Łańcuch przeskakuje",
+    chainText: "Sprawdzimy zużycie łańcucha i kasety oraz wyregulujemy przerzutki.",
+    tyre: "Z opony uchodzi powietrze",
+    tyreText: "Obejrzymy oponę i dętkę, znajdziemy przyczynę nieszczelności i dobierzemy właściwy rozmiar.",
+    message: "Dzień dobry! Chcę umówić serwis roweru elektrycznego.",
+    battery: "Bateria nie ładuje się lub wyłącza się przed rozładowaniem?",
+    visit: "Jak uzyskać wycenę naprawy?",
+    visitText: "Podaj model roweru, kiedy pojawiła się usterka i jak często występuje. Na podstawie opisu przygotujemy wstępną wycenę. Po oględzinach uzgodnimy cenę przed rozpoczęciem naprawy.",
+    directions: "Wyznacz trasę"
+  },
+  bikeServiceFaq: {
+    title: "Pytania o naprawę",
+    kicker: "Serwis rowerów elektrycznych",
+    description: "Jak przygotować się do wizyty w warsztacie Evola Bikes.",
+    items: {
+      cost: {
+        question: "Ile kosztuje naprawa roweru elektrycznego?",
+        answer: "Cena zależy od usterki i potrzebnych części. Przygotujemy indywidualną wycenę i potwierdzimy koszt po oględzinach."
+      },
+      time: {
+        question: "Jak długo potrwa naprawa?",
+        answer: "Termin zależy od zakresu prac i dostępności części. Po diagnostyce podamy termin odbioru roweru."
+      },
+      where: {
+        question: "Gdzie znajduje się warsztat?",
+        answer: "Warsztat Evola Bikes mieści się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00."
+      }
+    }
+  },
   home: {
     bikePhoto: "Rower elektryczny KROSS",
     rackTitle: "Bagażnik na torbę kurierską",

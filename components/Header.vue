@@ -83,7 +83,8 @@ const isMobileMenuOpen = ref(false)
 const navItems = computed(() => [
   { to: localePath('/'), label: t('menu.rent') },
   { to: localePath('/batteries'), label: t('menu.batteries') },
-  { to: localePath('/serwis-baterii'), label: t('batteriesService.tab') },
+  { to: localePath('/serwis-rowerow-elektrycznych'), label: t('bikeService.link') },
+  { to: localePath('/serwis-baterii'), label: t('batteriesService.link') },
   { to: localePath('/conversion'), label: t('menu.conversion') },
 ])
 </script>

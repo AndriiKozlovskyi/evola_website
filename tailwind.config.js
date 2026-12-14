@@ -13,11 +13,11 @@ export default {
     extend: {
       colors: {
         brand: {
-          dark: '#0a0e14',
+          dark: '#100e0f',
           surface: '#1b191a',
           accentHover: '#d52e00',
-          bg:     '#080e1a',
-          card:   '#0d1626',
+          bg:     '#121011',
+          card:   '#1b191a',
           accent: '#ff4006',
           bright: '#ff6036',
         }

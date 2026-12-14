@@ -93,7 +93,8 @@ export default defineNuxtConfig({
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'robots', content: 'index, follow, max-image-preview:large' },
-        { name: 'theme-color', content: '#ff4006' },
+        { name: 'theme-color', content: '#121011' },
+        { name: 'color-scheme', content: 'dark' },
         { property: 'og:type', content: 'website' },
         { property: 'og:site_name', content: 'EVOLA' },
         { property: 'og:image', content: 'https://evola-bikes.com/assets/kross-hero.webp' },

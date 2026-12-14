@@ -27,8 +27,9 @@ for (const [lang, messages] of Object.entries({ ru, pl, en })) {
   const { home: h, batteries: b, conversionPage: c, batteriesService: s } = messages
   const prefix = site + (lang === 'ru' ? '' : '/' + lang)
   const main = site + '/main' + (lang === 'pl' ? '' : '?lang=' + lang)
-  const urls = [main, prefix === site ? site + '/' : prefix, prefix + '/batteries', prefix + '/serwis-baterii', prefix + '/conversion']
-  const names = ['Evola Bikes · Tarnogajska 37', h.title, b.title, s.heroTitle, c.heroTitle]
+  const urls = [main, prefix === site ? site + '/' : prefix, prefix + '/batteries', prefix + '/serwis-baterii', prefix + '/conversion', prefix + '/serwis-rowerow-elektrycznych']
+  const names = ['Evola Bikes · Tarnogajska 37', h.title, b.title, s.heroTitle, c.heroTitle, messages.bikeService.title]
+  const repair = messages.bikeService
   const section = n => '## ' + names[n] + '\n' + urls[n]
   const intro = {
     ru: 'Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.',
@@ -78,7 +79,10 @@ for (const [lang, messages] of Object.entries({ ru, pl, en })) {
     '', '### ' + c.suitableTitle, c.suitableDesc, ...[1, 2, 3, 4].map(n => '- ' + c['suitableItem' + n]),
     '', '### ' + c.processTitle, steps(c), c.why2Desc, c.why4Desc,
     '', '### ' + c.galleryKicker, c.photo1Label, c.photo2Label, c.photo3Label, urls[4] + '#works',
-    '', faq([1, 2, 3, 4, 5].map(n => ({ question: c['q' + n], answer: c['a' + n] }))))
+    '', faq([1, 2, 3, 4, 5].map(n => ({ question: c['q' + n], answer: c['a' + n] }))),
+    '', section(5), repair.summary, repair.visitText,
+    ...['assist', 'display', 'motor', 'brakes', 'chain', 'tyre'].flatMap(key => ['', '### ' + repair[key], repair[key + 'Text']]),
+    '', repair.battery, urls[3], '', faq(messages.bikeServiceFaq.items))
   if (!h.rackFee.includes(String(rackFee))) throw Error('Rack fee mismatch in ' + lang)
 }
 for (const guide of [index, full]) {

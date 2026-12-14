@@ -1,5 +1,5 @@
 <template>
-  <footer style="background: #050a12; border-top: 1px solid rgba(255,255,255,0.06);">
+  <footer style="background: #100e0f; border-top: 1px solid rgba(255,255,255,0.06);">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 py-16">
 
       <!-- Top row -->

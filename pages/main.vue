@@ -31,6 +31,9 @@ const intro = pick(
   "Evola Bikes is an e-bike workshop and rental shop in Wrocław. We rent e-bikes and batteries, build and rebuild battery packs, and convert conventional bikes to electric.",
   "Evola Bikes — специализированная мастерская и прокат электровелосипедов во Вроцлаве. Сдаём велосипеды и батареи в аренду, собираем и восстанавливаем аккумуляторы, переоборудуем обычные велосипеды в электрические."
 )
+const bikeServicePath = prefix + '/serwis-rowerow-elektrycznych'
+const serviceLabels = [pick("Serwis rowerów elektrycznych", "E-bike repair", "Ремонт электровелосипедов"), pick("Serwis baterii", "Battery repair", "Ремонт батарей")]
+const bikeServiceSummary = pick("Diagnostyka elektryki, naprawa napędu i serwis mechaniczny. Wstępną wycenę przygotujemy na podstawie opisu usterki.", "Electrical diagnostics, drive repairs and mechanical servicing. Describe the issue for an individual estimate.", "Диагностика электрики, ремонт привода и обслуживание механики. Стоимость уточним по описанию проблемы.")
 const tabLabels = [
   pick("Wynajem", "Rental", "Аренда"),
   pick("Baterie", "Batteries", "Батареи"),
@@ -177,7 +180,7 @@ useHead({
 
 <template>
   <div class="min-h-screen bg-[#121011] font-sans text-white antialiased selection:bg-brand-accent">
-    <HomeHeader :main-locale="lang" :tab-labels="tabLabels" />
+    <HomeHeader :main-locale="lang" :tab-labels="tabLabels" :service-labels="serviceLabels" />
     <main class="flex flex-col items-center px-6 pb-14 [&>section]:w-full [&>section]:max-w-6xl">
       <section class="grid items-center gap-7 py-8 lg:grid-cols-2 lg:py-16">
         <div>
@@ -213,11 +216,18 @@ useHead({
             <img v-else :src="s.image" :alt="s.alt" width="360" height="270" loading="lazy"
               class="aspect-square w-[29%] shrink-0 object-cover md:aspect-[4/3] md:w-full" />
             <div class="min-w-0 flex-1 p-4">
-              <h3 class="flex justify-between gap-2 font-bold">{{ s.name }}<span aria-hidden="true" class="text-brand-accent">&nearr;</span></h3>
+              <h3 class="flex items-start justify-between gap-2 font-bold">{{ s.name }}<UiArrow class="mt-0.5 text-brand-accent" /></h3>
               <p class="mt-2 text-sm leading-relaxed text-neutral-300">{{ s.text }}</p>
             </div>
           </NuxtLink>
         </div>
+        <NuxtLink :to="bikeServicePath" class="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-brand-surface px-5 py-4 hover:border-brand-accent">
+          <div>
+            <h3 class="font-bold">{{ serviceLabels[0] }}</h3>
+            <p class="mt-1 text-sm text-neutral-300">{{ bikeServiceSummary }}</p>
+          </div>
+          <span aria-hidden="true" class="text-xl text-brand-accent"><UiArrow /></span>
+        </NuxtLink>
       </section>
       <section class="py-6 sm:py-10">
         <h2 class="text-2xl font-bold sm:text-3xl">{{ headings[1] }}</h2>
@@ -260,7 +270,7 @@ useHead({
               class="group flex items-center gap-3 rounded-xl bg-white/5 px-4 py-3 transition-colors hover:bg-white/10 focus-visible:outline-brand-accent">
               <svg aria-hidden="true" class="h-5 w-5 shrink-0 text-brand-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path :d="contact.icon"/></svg>
               <span><span class="block text-xs text-neutral-400">{{ contact.label }}</span><strong class="text-sm sm:text-base">{{ contact.value }}</strong></span>
-              <span aria-hidden="true" class="ml-auto text-neutral-400 group-hover:text-brand-accent">&nearr;</span>
+              <span aria-hidden="true" class="ml-auto text-neutral-400 group-hover:text-brand-accent"><UiArrow /></span>
             </a>
           </div>
           <iframe :src="mapEmbed" :title="brand + ' — ' + address" loading="lazy" allowfullscreen
@@ -281,6 +291,7 @@ useHead({
         </div>
         <nav :aria-label="brand" class="flex flex-col items-start gap-3 md:justify-self-center">
           <NuxtLink v-for="service in services" :key="service.path" :to="service.path" class="hover:text-brand-accent">{{ service.name }}</NuxtLink>
+          <NuxtLink :to="bikeServicePath" class="hover:text-brand-accent">{{ serviceLabels[0] }}</NuxtLink>
         </nav>
         <div class="flex flex-col gap-3 font-semibold md:items-end">
           <a :href="'tel:' + tel">{{ phone }}</a>

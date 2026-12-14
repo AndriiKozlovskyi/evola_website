@@ -19,14 +19,14 @@
           :class="photo.portrait ? 'sm:aspect-[3/4]' : 'sm:aspect-[4/3]'"
           class="aspect-square w-full bg-[#242223] object-contain" />
         <span class="flex w-full items-center justify-between gap-1 p-3 text-xs font-semibold sm:p-4 sm:text-sm">
-          {{ photo.label }} <span aria-hidden="true" class="text-lg text-brand-accent">↗</span>
+          {{ photo.label }} <span aria-hidden="true" class="text-lg text-brand-accent"><UiArrow /></span>
         </span>
       </button>
     </div>
     <div class="mt-4 flex items-center justify-center gap-5 sm:hidden">
-      <button type="button" class="control" :aria-label="t('conversionPage.prevPhoto')" @click="slide(-1)">←</button>
+      <button type="button" class="control" :aria-label="t('conversionPage.prevPhoto')" @click="slide(-1)"><UiArrow direction="left" /></button>
       <span aria-live="polite" class="text-sm tabular-nums text-neutral-300">{{ current + 1 }} / {{ photos.length }}</span>
-      <button type="button" class="control" :aria-label="t('conversionPage.nextPhoto')" @click="slide(1)">→</button>
+      <button type="button" class="control" :aria-label="t('conversionPage.nextPhoto')" @click="slide(1)"><UiArrow direction="right" /></button>
     </div>
     <p class="mt-6 text-center text-sm text-neutral-400">{{ t('conversionPage.suitableNote') }}</p>
     <dialog
@@ -38,9 +38,9 @@
         <button type="button" class="control absolute right-3 top-3" :aria-label="t('conversionPage.closePhoto')" @click="viewer.close()">×</button>
         <PhotoImage loading="eager" :src="photos[active].src" :alt="photos[active].alt" class="h-[68dvh] w-full object-contain" />
         <div class="flex items-center justify-between gap-3 p-3">
-          <button type="button" class="control" :aria-label="t('conversionPage.prevPhoto')" @click="move(-1)">←</button>
+          <button type="button" class="control" :aria-label="t('conversionPage.prevPhoto')" @click="move(-1)"><UiArrow direction="left" /></button>
           <p aria-live="polite" class="text-center text-sm">{{ photos[active].label }} · {{ active + 1 }}/{{ photos.length }}</p>
-          <button type="button" class="control" :aria-label="t('conversionPage.nextPhoto')" @click="move(1)">→</button>
+          <button type="button" class="control" :aria-label="t('conversionPage.nextPhoto')" @click="move(1)"><UiArrow direction="right" /></button>
         </div>
       </div>
     </dialog>

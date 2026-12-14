@@ -23,6 +23,22 @@
             </svg>
             {{ tabLabels?.[index] ?? t(item.label) }}
           </NuxtLink>
+          <div ref="servicePicker" class="relative" @keydown.esc="closeServices" @focusout="leaveServices">
+            <button ref="serviceButton" type="button" aria-controls="service-links" :aria-expanded="servicesOpen"
+              class="flex min-h-10 w-full items-center justify-center gap-1 rounded-xl text-[11px] font-semibold hover:bg-white/5 focus-visible:outline-white min-[360px]:text-xs sm:text-sm"
+              :class="activeIndex === 3 ? 'text-white' : 'text-neutral-300'" @click="servicesOpen = !servicesOpen">
+              {{ tabLabels?.[3] ?? t('batteriesService.tab') }}
+              <svg class="h-3 w-3 transition-transform" :class="{ 'rotate-180': servicesOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+            </button>
+            <div v-show="servicesOpen" id="service-links" class="absolute right-0 top-full z-50 mt-2 w-64 rounded-2xl border border-white/10 bg-brand-surface p-1.5 shadow-xl">
+              <NuxtLink v-for="(item, i) in serviceLinks" :key="item.path" :to="localePath(item.path, locale)"
+                class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold hover:bg-white/5"
+                active-class="bg-brand-accent/10 text-brand-accent" @click="servicesOpen = false">
+                <svg class="h-5 w-5 shrink-0 text-brand-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path :d="item.icon"/></svg>
+                {{ serviceLabels?.[i] ?? t(item.label) }}
+              </NuxtLink>
+            </div>
+          </div>
         </div>
       </nav>
       <div class="flex items-center justify-self-end gap-3" data-purpose="header-actions">
@@ -65,7 +81,7 @@
 </template>
 
 <script setup>
-const props = defineProps({ mainLocale: String, tabLabels: Array })
+const props = defineProps({ mainLocale: String, tabLabels: Array, serviceLabels: Array })
 const { t, locale: siteLocale } = useI18n()
 const locale = computed(() => props.mainLocale || siteLocale.value)
 const route = useRoute()
@@ -73,13 +89,28 @@ const links = [
   { path: '/', label: 'home.rental', icon: 'M9 16a4 4 0 1 1-8 0 4 4 0 1 1 8 0Zm14 0a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM5 16l4-8 4 8H5m8 0 3-9m3 9-4-12h-3M7 8h9M6 5h4' },
   { path: '/batteries', label: 'home.batteries', icon: 'M4 6h13a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm18 4v4M6 10v4m4-4v4m4-4v4' },
   { path: '/conversion', label: 'home.conversion', icon: 'M13 2 4 14h7l-1 8 10-13h-7z' },
-  { path: '/serwis-baterii', label: 'batteriesService.tab', icon: 'M14 6a5 5 0 0 0-5 6l-6 6a2 2 0 0 0 3 3l6-6a5 5 0 0 0 6-6l-3 3-3-3 3-3Z' },
 ]
+const serviceLinks = [
+  { path: '/serwis-rowerow-elektrycznych', label: 'bikeService.link', icon: links[0].icon },
+  { path: '/serwis-baterii', label: 'batteriesService.link', icon: links[1].icon },
+]
+const servicesOpen = ref(false)
+const servicePicker = ref(null)
+const serviceButton = ref(null)
+function closeServices() {
+  servicesOpen.value = false
+  serviceButton.value?.focus()
+}
+function leaveServices(event) {
+  if (event.relatedTarget && !servicePicker.value?.contains(event.relatedTarget)) servicesOpen.value = false
+}
 const localePath = useLocalePath()
 const languageLabels = { ru: 'Выбрать язык', pl: 'Wybierz język', en: 'Choose language' }
-const activeIndex = computed(() => props.mainLocale ? -1 : Math.max(0, links.findIndex(item =>
-  localePath(item.path).replace(/\/$/, '') === route.path.replace(/\/$/, '')
-)))
+const activeIndex = computed(() => {
+  if (props.mainLocale) return -1
+  const matches = item => localePath(item.path).replace(/\/$/, '') === route.path.replace(/\/$/, '')
+  return serviceLinks.some(matches) ? links.length : links.findIndex(matches)
+})
 const switchLocalePath = useSwitchLocalePath()
 
 const languages = { ru: 'Русский', pl: 'Polski', en: 'English' }
@@ -97,6 +128,7 @@ function onFocusOut(event) {
 }
 
 function onOutsidePress(event) {
+  if (!servicePicker.value?.contains(event.target)) servicesOpen.value = false
   if (!languagePicker.value?.contains(event.target)) languagesOpen.value = false
 }
 

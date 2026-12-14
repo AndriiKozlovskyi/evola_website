@@ -67,7 +67,7 @@
       <div>
         <h2 class="text-xl font-bold">{{ t('batteriesService.ctaTitle') }}</h2>
         <p class="mt-2 text-sm text-neutral-300">{{ t('batteriesService.heroSubtitle') }}</p>
-        <span class="mt-3 block font-semibold text-brand-accent">{{ t('batteriesService.link') }} ↗</span>
+        <span class="mt-3 block font-semibold text-brand-accent">{{ t('batteriesService.link') }} <UiArrow /></span>
       </div>
     </NuxtLink>
     <section id="wholesale" class="flex w-full max-w-6xl flex-col gap-5 rounded-2xl border border-brand-accent/30 bg-brand-surface p-5 sm:p-6 md:flex-row md:items-center md:justify-between">
@@ -78,7 +78,7 @@
       <a
         href="https://t.me/evola_manager" target="_blank" rel="noopener noreferrer"
         class="rounded-xl bg-brand-accent px-5 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-brand-accentHover md:shrink-0"
-      >{{ t('batteries.bulk.action') }} <span aria-hidden="true">↗</span></a>
+      >{{ t('batteries.bulk.action') }} <span aria-hidden="true"><UiArrow /></span></a>
     </section>
 
     <section id="battery-benefits" class="w-full max-w-6xl py-12">

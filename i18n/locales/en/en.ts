@@ -1,4 +1,51 @@
 export default {
+  bikeService: {
+    link: "E-bike repair",
+    title: "E-bike repair in Wrocław",
+    summary: "Electrical diagnostics, drive repairs and mechanical servicing. Describe the issue for an individual estimate.",
+    meta: "Evola Bikes at Tarnogajska 37, Wrocław. E-bike motor and controller diagnostics, brake repairs and drivetrain service. Individual estimates.",
+    electrics: "Electrical diagnostics",
+    mechanics: "Drive and brakes",
+    quote: "Individual estimate",
+    heading: "What’s wrong with your bike?",
+    intro: "Choose a symptom to start a Telegram message. Add your bike model and a photo if you have one.",
+    assist: "Pedal assist has stopped working",
+    assistText: "We check the pedal sensor (PAS), controller and wiring connections.",
+    display: "The display is blank or shows an error",
+    displayText: "We check the display, connectors and cables. If you see an error code, send a photo of the screen.",
+    motor: "The motor is noisy or cuts in and out",
+    motorText: "We check the hub motor and controller and identify compatible parts if a replacement is needed.",
+    brakes: "The brakes squeal or feel weak",
+    brakesText: "We inspect pad wear, adjust the brakes and replace worn pads if needed.",
+    chain: "The chain skips",
+    chainText: "We check chain and cassette wear and adjust the gears.",
+    tyre: "A tyre keeps losing air",
+    tyreText: "We inspect the tyre and inner tube, locate the leak and match any replacement to your wheel size.",
+    message: "Hi! I’d like to book an e-bike repair.",
+    battery: "Battery not charging or cutting out early?",
+    visit: "How do I get a repair estimate?",
+    visitText: "Tell us your bike model, when the issue started and how often it happens. We can give an initial estimate from your description and confirm the price after inspection, before starting repairs.",
+    directions: "Get directions"
+  },
+  bikeServiceFaq: {
+    title: "Repair questions",
+    kicker: "E-bike repair",
+    description: "What to prepare before visiting the Evola Bikes workshop.",
+    items: {
+      cost: {
+        question: "How much does an e-bike repair cost?",
+        answer: "The price depends on the fault and the parts needed. We provide an individual estimate and confirm the cost after inspection."
+      },
+      time: {
+        question: "How long will the repair take?",
+        answer: "Timing depends on the work involved and parts availability. We confirm a collection date after diagnostics."
+      },
+      where: {
+        question: "Where is the workshop?",
+        answer: "Evola Bikes is at Tarnogajska 37, Wrocław. We are open Monday to Saturday from 09:00 to 20:00."
+      }
+    }
+  },
   home: {
     bikePhoto: "KROSS electric bike",
     rackTitle: "Rear rack for your delivery bag",

@@ -16,6 +16,7 @@ Evola Bikes — мастерская и прокат во Вроцлаве. Зд
 - [Аренда и продажа батарей 48 В во Вроцлаве](https://evola-bikes.com/batteries)
 - [Ремонт и восстановление батарей электровелосипедов во Вроцлаве](https://evola-bikes.com/serwis-baterii)
 - [Переоборудование велосипеда в электрический во Вроцлаве](https://evola-bikes.com/conversion)
+- [Ремонт электровелосипедов во Вроцлаве](https://evola-bikes.com/serwis-rowerow-elektrycznych)
 
 ## PL
 Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
@@ -24,6 +25,7 @@ Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elekt
 - [Wynajem i sprzedaż baterii 48 V we Wrocławiu](https://evola-bikes.com/pl/batteries)
 - [Naprawa i regeneracja baterii do e-bike’ów we Wrocławiu](https://evola-bikes.com/pl/serwis-baterii)
 - [Konwersja roweru na elektryczny we Wrocławiu](https://evola-bikes.com/pl/conversion)
+- [Serwis rowerów elektrycznych we Wrocławiu](https://evola-bikes.com/pl/serwis-rowerow-elektrycznych)
 
 ## EN
 Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
@@ -32,6 +34,7 @@ Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike r
 - [48 V e-bike battery rental and sales in Wrocław](https://evola-bikes.com/en/batteries)
 - [E-bike battery repair and reconditioning in Wrocław](https://evola-bikes.com/en/serwis-baterii)
 - [Convert your bike to electric in Wrocław](https://evola-bikes.com/en/conversion)
+- [E-bike repair in Wrocław](https://evola-bikes.com/en/serwis-rowerow-elektrycznych)
 
 ## Блог на русском языке
 [Все статьи](https://evola-bikes.com/blog)

@@ -13,6 +13,7 @@
       </div>
       <div class="flex flex-wrap items-center gap-6 text-sm text-neutral-400">
         <NuxtLink v-if="locale === 'ru'" to="/blog" class="hover:text-white">Блог</NuxtLink>
+        <NuxtLink class="hover:text-white transition-colors" :to="localePath('/serwis-rowerow-elektrycznych')">{{ t('bikeService.link') }}</NuxtLink>
         <NuxtLink class="hover:text-white transition-colors" :to="localePath('/serwis-baterii')">{{ t('batteriesService.link') }}</NuxtLink>
         <a class="hover:text-white transition-colors" :href="localePath('/') + '#rent'">{{ t('home.rental') }}</a>
         <a class="hover:text-white transition-colors" :href="localePath('/') + '#models'">{{ t('home.models') }}</a>

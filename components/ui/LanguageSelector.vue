@@ -60,7 +60,7 @@ const selectLanguage = (code: LanguageCode) => {
         v-if="isOpen"
         translate="no"
         class="absolute z-30 mt-2 left-1/2 -translate-x-1/2 w-12 rounded-xl py-1 overflow-hidden notranslate"
-        style="background: #0d1626; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 8px 32px rgba(0,0,0,0.5);"
+        style="background: #1b191a; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 8px 32px rgba(0,0,0,0.5);"
       >
       <li
         v-for="code in availableCodes"
