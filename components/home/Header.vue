@@ -26,7 +26,7 @@
         </div>
       </nav>
       <div class="flex items-center justify-self-end gap-3" data-purpose="header-actions">
-        <div ref="languagePicker" class="relative" @keydown.esc="closeLanguages" @focusout="onFocusOut">
+        <div ref="languagePicker" translate="no" class="relative notranslate" @keydown.esc="closeLanguages" @focusout="onFocusOut">
           <button
             ref="languageButton" type="button" :aria-expanded="languagesOpen"
             :aria-label="languageLabels[locale] + ' · ' + locale.toUpperCase()"
@@ -54,10 +54,10 @@
           </div>
         </div>
         <a class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-accent hover:bg-brand-accentHover text-white text-sm font-semibold shadow-lg shadow-brand-accent/20 transition-all" href="tel:+48789711631">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
-          <span>+48 789 711 631</span>
+          <span translate="no" class="notranslate">+48 789 711 631</span>
         </a>
       </div>
     </div>

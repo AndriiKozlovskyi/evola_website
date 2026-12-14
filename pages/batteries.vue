@@ -29,7 +29,7 @@
             {{ t('batteries.b30.badge') }}
           </span>
           <div class="flex items-center gap-4 py-2">
-            <svg class="h-14 w-8 shrink-0 text-brand-accent" viewBox="0 0 32 56" fill="none" aria-hidden="true">
+            <svg translate="no" class="notranslate h-14 w-8 shrink-0 text-brand-accent" viewBox="0 0 32 56" fill="none" aria-hidden="true">
               <rect x="11" width="10" height="4" rx="1" fill="currentColor"/>
               <rect x="2" y="5" width="28" height="49" rx="5" stroke="currentColor" stroke-width="2"/>
               <rect x="6" :y="50 - b.segments * 10" width="20" :height="b.segments * 10" rx="2" fill="currentColor"/>
@@ -89,7 +89,7 @@
       <div class="grid items-center gap-6 lg:grid-cols-2">
         <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-brand-surface">
           <PhotoImage src="/assets/battery-inside.webp" :alt="t('batteries.insideAlt')" width="1280" height="960" loading="lazy" class="h-auto w-full" />
-          <span class="absolute left-4 top-4 rounded-full border border-white/15 bg-black/75 px-3 py-1 text-xs font-semibold text-white">Smart BMS</span>
+          <span translate="no" class="notranslate absolute left-4 top-4 rounded-full border border-white/15 bg-black/75 px-3 py-1 text-xs font-semibold text-white">Smart BMS</span>
         </div>
         <ul class="divide-y divide-white/10">
           <li v-for="adv in advantageList" :key="adv.key" class="flex items-center gap-4 py-4">
