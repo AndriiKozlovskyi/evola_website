@@ -13,15 +13,18 @@ export default {
     extend: {
       colors: {
         brand: {
+          dark: '#0a0e14',
+          surface: '#1b191a',
+          accentHover: '#d52e00',
           bg:     '#080e1a',
           card:   '#0d1626',
-          accent: '#f05b04',
-          bright: '#ff6b1a',
+          accent: '#ff4006',
+          bright: '#ff6036',
         }
       },
       boxShadow: {
-        'glow-sm': '0 0 16px rgba(240,91,4,0.18)',
-        'glow':    '0 0 30px rgba(240,91,4,0.22)',
+        'glow-sm': '0 0 16px rgba(255,64,6,0.18)',
+        'glow':    '0 0 30px rgba(255,64,6,0.22)',
       },
     },
   },

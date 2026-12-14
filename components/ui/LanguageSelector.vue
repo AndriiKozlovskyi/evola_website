@@ -41,7 +41,7 @@ const selectLanguage = (code: LanguageCode) => {
       @click="toggleDropdown"
       class="w-9 h-9 text-xs font-black rounded-xl flex items-center justify-center transition-all duration-150 focus:outline-none"
       style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: #8fa3bb;"
-      :style="isOpen ? 'border-color: rgba(240,91,4,0.4); color: #f05b04;' : ''"
+      :style="isOpen ? 'border-color: rgba(255,64,6,0.4); color: #ff4006;' : ''"
     >
       {{ shortLabels[language] }}
     </button>
@@ -65,7 +65,7 @@ const selectLanguage = (code: LanguageCode) => {
         :key="code"
         @click="selectLanguage(code)"
         class="cursor-pointer px-2 py-1.5 text-center text-xs font-bold transition-colors"
-        :class="code === language ? 'text-[#f05b04]' : 'text-[#8fa3bb] hover:text-white hover:bg-white/5'"
+        :class="code === language ? 'text-brand-accent' : 'text-[#8fa3bb] hover:text-white hover:bg-white/5'"
       >
         {{ shortLabels[code] }}
       </li>

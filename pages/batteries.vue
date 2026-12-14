@@ -1,335 +1,146 @@
 <template>
-  <div>
-
-    <!-- ═══ HERO ═══ -->
-    <section class="relative overflow-hidden min-h-[560px] md:min-h-[640px] flex flex-col" style="background: var(--bg-1, #07111f);">
-
-      <!-- Radial orange glow from top center -->
-      <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(240,91,4,0.18) 0%, transparent 70%);"></div>
-      <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(180deg, rgba(240,91,4,0.05) 0%, transparent 50%);"></div>
-
-      <div class="relative z-10 flex-1 max-w-screen-xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-10 pb-10 sm:pt-14 sm:pb-14 md:py-24 flex flex-col justify-center">
-
-        <!-- Title — always at the very top on mobile, hidden inside grid on desktop -->
-        <div class="md:hidden">
-          <div class="label-pill mb-4 self-start inline-flex">
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/>
-            </svg>
-            {{ $t('batteries.kicker') }}
-          </div>
-          <h1 class="text-3xl font-black leading-[1.1]" style="color: var(--text-1);">
-            {{ $t('batteries.title') }}
-          </h1>
+  <div class="contents">
+    <HomeHero
+      section-id="battery-hero" badge-key="batteries.kicker" title-key="batteries.title"
+      :features="['rental', 'sale', 'custom', 'wholesale', 'warranty'].map(key => t(`batteries.hero.${key}`))"
+    >
+      <template #visual>
+        <div class="relative mx-auto mb-6 aspect-[2/1] [&:has(.photo-loading)_.decal]:invisible w-full max-w-lg sm:mb-0">
+          <PhotoImage src="/assets/battery_hero1.webp" :alt="t('batteries.kicker')" width="420" height="420"
+            loading="eager" fetchpriority="high" class="h-full w-full object-cover" />
+          <img src="/assets/evola-decal.webp" alt="EVOLA" width="256" height="256"
+            class="decal absolute left-[57%] top-[54%] w-[18%] -translate-x-1/2 -translate-y-1/2" />
         </div>
-
-        <div class="grid md:grid-cols-2 md:gap-0 items-center w-full">
-
-          <!-- Left: text -->
-          <div class="flex flex-col md:pr-10 lg:pr-16">
-            <!-- Desktop-only kicker + H1 (mobile version is above the grid) -->
-            <div class="hidden md:block">
-              <div class="label-pill mb-6 self-start inline-flex">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/>
-                </svg>
-                {{ $t('batteries.kicker') }}
-              </div>
-              <h1 class="text-3xl sm:text-5xl lg:text-[3.6rem] font-black leading-[1.08] mb-5" style="color: var(--text-1);">
-                {{ $t('batteries.title') }}
-              </h1>
-            </div>
-
-            <!-- Bullet points -->
-            <div class="hidden md:grid gap-2.5 mb-4">
-              <div v-for="pt in heroPoints" :key="pt" class="flex items-start gap-3 text-sm text-[#d7e1ec]">
-                <span class="icon-dot mt-1.5 flex-shrink-0"></span>
-                <span>{{ pt }}</span>
-              </div>
-            </div>
-
-            <!-- Desktop CTAs -->
-            <div class="hidden md:flex flex-row flex-wrap gap-3 items-center mb-10">
-              <a href="tel:+48789711631"
-                class="inline-flex items-center justify-center gap-2 text-sm font-bold text-white bg-[#f05b04] hover:bg-[#d44d03] px-6 py-3.5 rounded-xl transition-colors">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5C3 4.67 3.67 4 4.5 4H7.28C8.04 4 8.69 4.53 8.83 5.28L9.45 8.37C9.56 8.94 9.35 9.53 8.89 9.9L7.09 11.37C8.09 13.83 10.05 15.79 12.51 16.79L13.98 14.98C14.35 14.53 14.93 14.31 15.51 14.43L18.6 15.04C19.34 15.19 19.88 15.84 19.88 16.6V19.38C19.88 20.2 19.2 20.88 18.38 20.88H17.25C9.38 20.88 3 14.5 3 6.63V5.5Z"/>
-                </svg>
-                {{ $t('header.callUs') }}
-              </a>
-              <a href="https://t.me/evola_manager" target="_blank" rel="noopener"
-                class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-[#8fa3bb] hover:text-white transition-colors px-6 py-3.5 rounded-xl"
-                style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                </svg>
-                Telegram
-              </a>
-            </div>
-
-          </div>
-
-          <!-- Right: battery image over diagonal panel (image before text on mobile) -->
-          <div class="relative flex items-center justify-center min-h-[280px] md:min-h-[480px]">
-
-            <!-- Battery image — centered, large, no container box -->
-            <img
-              src="/assets/battery_hero.webp"
-              alt="E-bike battery EVOLA"
-              class="relative z-10 w-auto object-contain drop-shadow-2xl select-none"
-              style="max-height: 340px; max-width: 100%; filter: drop-shadow(0 20px 60px rgba(240,91,4,0.25)) drop-shadow(0 8px 24px rgba(0,0,0,0.6));"
-              width="336" height="199"
-              decoding="async"
-              fetchpriority="high"
-            />
-          </div>
-          <!-- CTA buttons -->
-            <!-- Mobile CTAs — pinned to bottom of hero -->
-      <div class="md:hidden relative z-10 flex flex-col gap-3 px-4 pb-8 pt-10">
-        <a href="tel:+48789711631"
-          class="inline-flex items-center justify-center gap-2 text-sm font-bold text-white bg-[#f05b04] hover:bg-[#d44d03] w-full py-3.5 rounded-xl transition-colors">
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5C3 4.67 3.67 4 4.5 4H7.28C8.04 4 8.69 4.53 8.83 5.28L9.45 8.37C9.56 8.94 9.35 9.53 8.89 9.9L7.09 11.37C8.09 13.83 10.05 15.79 12.51 16.79L13.98 14.98C14.35 14.53 14.93 14.31 15.51 14.43L18.6 15.04C19.34 15.19 19.88 15.84 19.88 16.6V19.38C19.88 20.2 19.2 20.88 18.38 20.88H17.25C9.38 20.88 3 14.5 3 6.63V5.5Z"/>
-          </svg>
-          {{ $t('header.callUs') }}
-        </a>
-        <a href="https://t.me/evola_manager" target="_blank" rel="noopener"
-          class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-[#8fa3bb] hover:text-white transition-colors w-full py-3.5 rounded-xl"
-          style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-          </svg>
-          Telegram
-        </a>
+      </template>
+    </HomeHero>
+    <section id="battery-prices" class="w-full max-w-6xl pt-20 pb-12 lg:pt-28">
+      <div class="mx-auto mb-12 max-w-2xl text-center">
+        <span class="section-label">{{ t('batteries.kicker') }}</span>
+        <h2 class="section-title">{{ t('batteries.sectionTitle') }}</h2>
+        <p class="mt-4 text-sm leading-relaxed text-neutral-400 sm:text-base">{{ t('batteries.serviceNote') }}</p>
       </div>
-        <p class="md:hidden text-sm text-[#8fa3bb] leading-relaxed px-4 pb-8">
-          {{ $t('batteries.description') }}
-        </p>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Stats strip -->
-    <section class="py-6 sm:py-8" style="border-top: 1px solid rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.06);">
-      <div class="max-w-screen-xl mx-auto px-4 sm:px-6">
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
-          <div v-for="stat in heroStats" :key="stat.label" class="text-center">
-            <div class="text-xl sm:text-2xl font-black text-[#f05b04] leading-none mb-1">{{ stat.value }}</div>
-            <div class="text-xs text-[#566a7f] uppercase tracking-widest">{{ stat.label }}</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ═══ BATTERIES SECTION (rent + buy merged) ═══ -->
-    <section class="max-w-screen-xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-
-      <div class="mb-10">
-        <div class="label-pill mb-3 inline-flex">
-          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/>
-          </svg>
-          {{ $t('batteries.kicker') }}
-        </div>
-        <h2 class="text-2xl sm:text-4xl font-black text-white">{{ $t('batteries.sectionTitle') }}</h2>
-        <p class="text-[#8fa3bb] text-sm mt-2 max-w-lg">{{ $t('batteries.serviceNote') }}</p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div
-          v-for="b in batteryData"
-          :key="b.key"
-          class="rounded-2xl flex flex-col overflow-hidden relative"
-          :class="b.key === 'b30' ? 'card-accent' : 'card-premium'"
-          :style="b.key === 'b30' ? 'border-color: rgba(240,91,4,0.4);' : ''"
+      <div class="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+        <article
+          v-for="b in batteryData" :key="b.key"
+          class="relative flex min-w-0 flex-col rounded-2xl border bg-brand-surface p-5"
+          :class="b.key === 'b30' ? 'border-brand-accent/50' : 'border-white/10'"
         >
-          <!-- Visual zone: vertical battery icon -->
-          <div class="relative flex flex-col items-center pt-6 pb-4 px-6"
-               :style="b.key === 'b30'
-                 ? 'background: linear-gradient(160deg, rgba(240,91,4,0.14) 0%, rgba(240,91,4,0.04) 100%);'
-                 : 'background: rgba(255,255,255,0.015);'"
-          >
-            <div v-if="b.key === 'b30'" class="absolute top-3 right-3">
-              <span class="text-[10px] font-black uppercase tracking-widest text-white bg-[#f05b04] px-2.5 py-0.5 rounded-full">
-                {{ $t(`batteries.${b.key}.badge`) }}
-              </span>
-            </div>
-            <svg viewBox="0 0 44 80" class="w-14 h-24" style="filter: drop-shadow(0 0 8px rgba(240,91,4,0.2));">
-              <rect x="15" y="0" width="14" height="7" rx="3"
-                    :fill="b.key === 'b30' ? '#f05b04' : 'rgba(255,255,255,0.2)'"/>
-              <rect x="2" y="7" width="40" height="71" rx="6" fill="none"
-                    :stroke="b.key === 'b30' ? '#f05b04' : 'rgba(255,255,255,0.15)'" stroke-width="1.5"/>
-              <rect x="4"
-                    :y="71 - Math.round((b.fillW / 68) * 61)"
-                    width="36"
-                    :height="Math.round((b.fillW / 68) * 61)"
-                    rx="4"
-                    :fill="b.key === 'b30' ? '#f05b04' : '#1e4a8a'"
-                    opacity="0.85"/>
-              <text x="22" y="53" text-anchor="middle" font-size="11" fill="white" font-weight="900" opacity="0.9">
-                {{ b.fillLabel }}Ah
-              </text>
+          <span v-if="b.key === 'b30'" class="absolute -top-3 left-5 rounded-full bg-brand-accent px-3 py-1 text-[11px] font-bold uppercase tracking-wider">
+            {{ t('batteries.b30.badge') }}
+          </span>
+          <div class="flex items-center gap-4 py-2">
+            <svg class="h-14 w-8 shrink-0 text-brand-accent" viewBox="0 0 32 56" fill="none" aria-hidden="true">
+              <rect x="11" width="10" height="4" rx="1" fill="currentColor"/>
+              <rect x="2" y="5" width="28" height="49" rx="5" stroke="currentColor" stroke-width="2"/>
+              <rect x="6" :y="50 - b.segments * 10" width="20" :height="b.segments * 10" rx="2" fill="currentColor"/>
             </svg>
-            <div class="text-3xl font-black mt-2" :class="b.key === 'b30' ? 'text-[#f05b04]' : 'text-white'">
-              {{ $t(`batteries.${b.key}.label`) }}
+            <div>
+              <h3 class="text-3xl font-bold tracking-tight">{{ t(`batteries.${b.key}.label`) }}</h3>
+              <p class="mt-1 text-sm text-neutral-300">48 V · ~{{ b.rangeEst }} km</p>
             </div>
           </div>
+          <p class="mb-5 mt-3 flex-1 text-sm leading-relaxed text-neutral-400">{{ t(`batteries.${b.key}.desc`) }}</p>
+          <div v-for="offer in offers" :key="offer.type" class="border-t border-white/10 py-4 last:pb-0">
+            <div class="mb-3 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+              <span class="text-xs text-neutral-400">{{ t(offer.label) }}</span>
+              <strong class="text-sm tabular-nums">{{ t(`batteries.${b.key}.${offer.type}Price`) }}</strong>
+            </div>
+            <a
+              href="tel:+48789711631"
+              :aria-label="t(offer.button) + ' ' + t(`batteries.${b.key}.label`)"
+              class="block rounded-xl border py-3 text-center text-sm font-semibold transition-colors"
+              :class="offer.type === 'rent' && b.key === 'b30'
+                ? 'border-transparent bg-brand-accent hover:bg-brand-accentHover'
+                : 'border-white/10 bg-white/5 hover:border-brand-accent hover:bg-brand-accent'"
+            >{{ t(offer.button) }}</a>
+          </div>
+        </article>
+      </div>
+      <ul class="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-neutral-300">
+        <li v-for="tag in serviceTags" :key="tag.text" class="flex items-center gap-2">
+          <span class="text-brand-accent" aria-hidden="true">✓</span>{{ tag.text }}
+        </li>
+      </ul>
+    </section>
 
-          <!-- Content -->
-          <div class="p-5 flex flex-col gap-3 flex-1">
-            <p class="text-xs text-[#8fa3bb] leading-relaxed flex-1">{{ $t(`batteries.${b.key}.desc`) }}</p>
+    <NuxtLink :to="localePath('/serwis-baterii')" class="group mb-5 flex w-full max-w-6xl items-center justify-between gap-5 rounded-2xl border border-white/10 bg-brand-surface p-6 hover:border-brand-accent">
+      <div>
+        <h2 class="text-xl font-bold">{{ t('batteriesService.ctaTitle') }}</h2>
+        <p class="mt-2 text-sm text-neutral-300">{{ t('batteriesService.heroSubtitle') }}</p>
+        <span class="mt-3 block font-semibold text-brand-accent">{{ t('batteriesService.link') }} ↗</span>
+      </div>
+    </NuxtLink>
+    <section id="wholesale" class="flex w-full max-w-6xl flex-col gap-5 rounded-2xl border border-brand-accent/30 bg-brand-surface p-5 sm:p-6 md:flex-row md:items-center md:justify-between">
+      <div class="max-w-2xl">
+        <h2 class="text-xl font-bold tracking-tight sm:text-2xl">{{ t('batteries.bulk.title') }}</h2>
+        <p class="mt-2 text-sm leading-relaxed text-neutral-300">{{ t('batteries.bulk.description') }}</p>
+      </div>
+      <a
+        href="https://t.me/evola_manager" target="_blank" rel="noopener noreferrer"
+        class="rounded-xl bg-brand-accent px-5 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-brand-accentHover md:shrink-0"
+      >{{ t('batteries.bulk.action') }} <span aria-hidden="true">↗</span></a>
+    </section>
 
-            <!-- Range -->
-            <div class="flex items-center gap-2">
-              <svg class="w-3.5 h-3.5 text-[#f05b04] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+    <section id="battery-benefits" class="w-full max-w-6xl py-12">
+      <div class="mx-auto mb-10 max-w-2xl text-center">
+        <span class="section-label">{{ t('batteries.advantages.title') }}</span>
+        <h2 class="section-title">{{ t('batteries.rangeTitle') }}</h2>
+      </div>
+      <div class="grid items-center gap-6 lg:grid-cols-2">
+        <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-brand-surface">
+          <PhotoImage src="/assets/battery-inside.webp" :alt="t('batteries.insideAlt')" width="1280" height="960" loading="lazy" class="h-auto w-full" />
+          <span class="absolute left-4 top-4 rounded-full border border-white/15 bg-black/75 px-3 py-1 text-xs font-semibold text-white">Smart BMS</span>
+        </div>
+        <ul class="divide-y divide-white/10">
+          <li v-for="adv in advantageList" :key="adv.key" class="flex items-center gap-4 py-4">
+            <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-brand-accent/25 bg-brand-accent/10 text-brand-accent">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path :d="adv.iconPath" />
               </svg>
-              <span class="text-xs text-[#566a7f]">~{{ b.rangeEst }} km</span>
+            </span>
+            <div>
+              <h3 class="font-semibold">{{ t(`batteries.advantages.${adv.key}`) }}</h3>
+              <p class="mt-1 text-sm text-neutral-400">{{ adv.note }}</p>
             </div>
-
-            <!-- Rent price block -->
-            <div class="pt-3 flex flex-col gap-2" style="border-top: 1px solid rgba(255,255,255,0.07);">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] text-[#566a7f] uppercase tracking-widest">{{ $t('batteries.statRent') }}</span>
-                <span class="text-sm font-black" :class="b.key === 'b30' ? 'text-[#f05b04]' : 'text-white'">
-                  {{ $t(`batteries.${b.key}.rentPrice`) }}
-                </span>
-              </div>
-              <a href="tel:+48789711631"
-                class="block w-full text-center text-xs font-bold py-2 rounded-xl transition-colors"
-                :class="b.key === 'b30' ? 'bg-[#f05b04] text-white hover:bg-[#d44d03]' : 'text-white hover:bg-white/10'"
-                :style="b.key !== 'b30' ? 'background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);' : ''"
-              >
-                {{ $t('batteries.rentButton') }}
-              </a>
-            </div>
-
-            <!-- Buy price block -->
-            <div class="pt-3 flex flex-col gap-2" style="border-top: 1px solid rgba(255,255,255,0.07);">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] text-[#566a7f] uppercase tracking-widest">{{ $t('batteries.statBuy') }}</span>
-                <span class="text-sm font-black text-white">{{ $t(`batteries.${b.key}.buyPrice`) }}</span>
-              </div>
-              <a href="tel:+48789711631"
-                class="block w-full text-center text-xs font-bold py-2 rounded-xl transition-colors text-white hover:bg-white/10"
-                style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);"
-              >
-                {{ $t('batteries.buyButton') }}
-              </a>
-            </div>
-          </div>
-        </div>
+          </li>
+        </ul>
       </div>
-
-      <!-- Service tags strip -->
-      <div class="mt-7 flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
-        <div v-for="tag in serviceTags" :key="tag.text" class="flex items-center gap-1.5 text-xs text-[#566a7f]">
-          <svg class="w-3.5 h-3.5 text-[#f05b04]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-          </svg>
-          {{ tag.text }}
-        </div>
-      </div>
+      <p class="mt-6 text-center text-sm text-neutral-400">{{ t('batteries.rangeNote') }}</p>
     </section>
 
-    <div class="max-w-screen-xl mx-auto px-4 sm:px-6"><div class="divider-glow"></div></div>
-
-    <!-- ═══ FEATURES + IMAGE ═══ -->
-    <section class="max-w-screen-xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-
-        <!-- Left: feature list -->
-        <div>
-          <div class="label-pill mb-5 inline-flex">
-            <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-            </svg>
-            {{ $t('batteries.advantages.title') }}
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-white mb-8">{{ $t('batteries.rangeTitle') }}</h2>
-
-          <div class="flex flex-col gap-4">
-            <div v-for="adv in advantageList" :key="adv.key"
-              class="flex items-start gap-4 p-4 rounded-2xl"
-              style="background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.06);">
-              <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
-                   style="background: rgba(240,91,4,0.12); border: 1px solid rgba(240,91,4,0.2);">
-                <svg class="w-5 h-5 text-[#f05b04]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" :d="adv.iconPath"/>
-                </svg>
-              </div>
-              <div>
-                <div class="text-sm font-bold text-white">{{ $t(`batteries.advantages.${adv.key}`) }}</div>
-                <div class="text-xs text-[#566a7f] mt-0.5">{{ adv.note }}</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: image -->
-        <div class="relative flex items-center justify-center">
-          <div class="absolute inset-0 rounded-3xl"
-               style="background: radial-gradient(ellipse at center, rgba(240,91,4,0.1) 0%, transparent 70%);"></div>
-          <div class="relative rounded-3xl overflow-hidden ring-1 ring-white/10 w-full flex items-center justify-center"
-               style="min-height: 340px; background: linear-gradient(135deg, #09111f 0%, #060e1a 100%);">
-            <img src="/assets/battery_hero1.webp" alt="EVOLA battery 25Ah"
-                 class="max-h-72 w-auto object-contain drop-shadow-2xl p-6"
-                 width="420" height="420" loading="lazy" decoding="async" />
-          </div>
-          <!-- Range badge -->
-          <div class="absolute bottom-4 right-4 card-premium bg-black/90 px-4 py-3 rounded-2xl text-center">
-            <div class="text-3xl font-black text-[#f05b04]">100</div>
-            <div class="text-[10px] text-[#566a7f] uppercase tracking-widest -mt-0.5">km max</div>
-          </div>
-          <!-- BMS badge -->
-          <div class="absolute top-4 left-4 card-premium bg-black/90 px-3 py-2 rounded-xl flex items-center gap-2">
-            <div class="w-2 h-2 rounded-full bg-[#f05b04] animate-pulse"></div>
-            <span class="text-xs text-[#8fa3bb] font-semibold">Smart BMS</span>
-          </div>
-        </div>
-      </div>
-
-      <p class="text-center text-xs text-[#3d5066] mt-10">{{ $t('batteries.rangeNote') }}</p>
-    </section>
-
-    <div class="max-w-screen-xl mx-auto px-4 sm:px-6"><div class="divider-glow"></div></div>
-
-    <!-- ═══ FAQ ═══ -->
-    <FaqSection
-      namespace="batteriesFaq"
-      :item-keys="['sizes','standalone','serviceInBattery','warranty','minTerm','range']"
-    />
-
+    <FaqSection showroom namespace="batteriesFaq" :item-keys="['sizes','standalone','serviceInBattery','warranty','minTerm','range']" />
+    <HomeContact :title="t('batteries.ctaTitle')" :description="t('batteries.description')" />
   </div>
 </template>
 
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { batteryCatalog as batterySchema } from '~/utils/batteryCatalog'
 import FaqSection from '@/components/FaqSection.vue'
 
+const localePath = useLocalePath()
 const { t, locale } = useI18n()
 
-const heroPoints = computed(() => [
-  t('batteries.points.one'),
-  t('batteries.points.two'),
-  t('batteries.points.three'),
-])
+definePageMeta({ layout: 'showroom' })
+const i18nHead = useLocaleHead({ addSeoAttributes: true })
 
-const heroStats = computed(() => [
-  { value: '22–35 Ah', label: t('batteries.statCapacity') },
-  { value: '50–130 zł', label: t('batteries.statRent') },
-  { value: '1200–2000 PLN', label: t('batteries.statBuy') },
-  { value: '12 ' + (locale.value === 'ru' ? 'мес.' : locale.value === 'pl' ? 'mies.' : 'mo.'), label: t('batteries.statWarranty') },
-])
+useHead({
+  htmlAttrs: computed(() => i18nHead.value.htmlAttrs),
+  link: computed(() => i18nHead.value.link),
+  meta: computed(() => i18nHead.value.meta),
+})
+
+const offers = [
+  { type: 'rent', label: 'batteries.statRent', button: 'batteries.rentButton' },
+  { type: 'buy', label: 'batteries.statBuy', button: 'batteries.buyButton' },
+]
 
 const batteryData = [
-  { key: 'b22', fillW: 26, fillLabel: '22', rangeEst: 50 },
-  { key: 'b25', fillW: 36, fillLabel: '25', rangeEst: 65 },
-  { key: 'b30', fillW: 50, fillLabel: '30', rangeEst: 85 },
-  { key: 'b35', fillW: 64, fillLabel: '35', rangeEst: 100 },
+  { key: 'b22', segments: 1, rangeEst: 50 },
+  { key: 'b25', segments: 2, rangeEst: 65 },
+  { key: 'b30', segments: 3, rangeEst: 85 },
+  { key: 'b35', segments: 4, rangeEst: 100 },
 ]
 
 const serviceTags = computed(() => [
@@ -343,14 +154,14 @@ const serviceTags = computed(() => [
 const advantageList = computed(() => {
   const noteWarranty = locale.value === 'ru' ? 'На все аккумуляторы при покупке' : locale.value === 'pl' ? 'Na wszystkie akumulatory przy zakupie' : 'On all batteries when purchased'
   const noteService = locale.value === 'ru' ? 'Диагностика и обслуживание' : locale.value === 'pl' ? 'Diagnostyka i obsługa techniczna' : 'Diagnostics and maintenance'
-  const noteCells = '21700 M58T · Smart BMS · 48V'
+  const noteCells = 'Smart BMS'
   const noteTemp = locale.value === 'ru' ? 'Защита от перегрева' : locale.value === 'pl' ? 'Ochrona przed przegrzaniem' : 'Overheating protection'
   const noteBT = locale.value === 'ru' ? 'iOS и Android' : locale.value === 'pl' ? 'iOS i Android' : 'iOS and Android'
   return [
     { key: 'warranty', iconPath: 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z', note: noteWarranty },
     { key: 'service', iconPath: 'M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z M15 12a3 3 0 11-6 0 3 3 0 016 0z', note: noteService },
     { key: 'cells', iconPath: 'M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18', note: noteCells },
-    { key: 'temperature', iconPath: 'M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3', note: noteTemp },
+    { key: 'temperature', iconPath: 'M14 13.5V5a3 3 0 0 0-6 0v8.5a5 5 0 1 0 6 0ZM11 8v9', note: noteTemp },
     { key: 'monitoring', iconPath: 'M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.14 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0', note: noteBT },
   ]
 })
@@ -358,19 +169,15 @@ const advantageList = computed(() => {
 const pageTitle = computed(() => t('batteries.title'))
 const pageDesc = computed(() => t('batteries.description'))
 
-const batterySchema = [
-  { key: 'b22', capacity: '22Ah', rentPrice: 50, buyPrice: 1200 },
-  { key: 'b25', capacity: '25Ah', rentPrice: 70, buyPrice: 1400 },
-  { key: 'b30', capacity: '30Ah', rentPrice: 90, buyPrice: 1600 },
-  { key: 'b35', capacity: '35Ah', rentPrice: 130, buyPrice: 2000 },
-]
 
 useSeoMeta({
   title: () => t('batteries.title'),
   description: () => t('batteries.description'),
   ogTitle: () => t('batteries.title'),
   ogDescription: () => t('batteries.description'),
-  ogImage: 'https://evola-bikes.com/assets/dp7.webp',
+  ogUrl: () => 'https://evola-bikes.com' + localePath('/batteries'),
+  twitterImage: 'https://evola-bikes.com/assets/battery_hero1.webp',
+  ogImage: 'https://evola-bikes.com/assets/battery_hero1.webp',
   twitterCard: 'summary_large_image',
 })
 
@@ -384,7 +191,7 @@ useHead(() => ({
         '@type': 'ItemList',
         name: pageTitle.value,
         description: pageDesc.value,
-        url: 'https://evola-bikes.com/batteries',
+        url: 'https://evola-bikes.com' + localePath('/batteries'),
         itemListElement: batterySchema.map((b, i) => ({
           '@type': 'ListItem',
           position: i + 1,
@@ -399,7 +206,6 @@ useHead(() => ({
                 name: 'Purchase',
                 price: String(b.buyPrice),
                 priceCurrency: 'PLN',
-                availability: 'https://schema.org/InStock',
                 itemCondition: 'https://schema.org/NewCondition',
                 seller: { '@type': 'LocalBusiness', name: 'EVOLA', url: 'https://evola-bikes.com', telephone: '+48789711631' }
               },

@@ -1,67 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xhtml="http://www.w3.org/1999/xhtml"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-<!-- Russian (default) -->
-<url>
-  <loc>https://evola-bikes.com/</loc>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://evola-bikes.com/"/>
-  <lastmod>2026-07-12</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://evola-bikes.com/batteries</loc>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/batteries"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/batteries"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/batteries"/>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.90</priority>
-</url>
-<url>
-  <loc>https://evola-bikes.com/conversion</loc>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
-  <lastmod>2026-07-15</lastmod>
-  <priority>0.90</priority>
-</url>
-<url>
-  <loc>https://evola-bikes.com/blog</loc>
-  <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/blog"/>
-  <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/blog"/>
-  <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/blog"/>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.60</priority>
-</url>
-
-<!-- English (/en) -->
-<url>
-  <loc>https://evola-bikes.com/en</loc>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.90</priority>
-</url>
-<url>
-  <loc>https://evola-bikes.com/en/batteries</loc>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.85</priority>
-</url>
-
-<!-- Polish (/pl) -->
-<url>
-  <loc>https://evola-bikes.com/pl</loc>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.90</priority>
-</url>
-<url>
-  <loc>https://evola-bikes.com/pl/batteries</loc>
-  <lastmod>2026-07-12</lastmod>
-  <priority>0.85</priority>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://evola-bikes.com/main?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/main?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/main"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/main?lang=en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/main</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/main?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/main"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/main?lang=en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/main?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/main?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/main"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/main?lang=en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/batteries</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/batteries"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/batteries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/batteries"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/batteries</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/batteries"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/batteries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/batteries"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/batteries</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/batteries"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/batteries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/batteries"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/serwis-baterii</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-baterii"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/serwis-baterii</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-baterii"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/serwis-baterii</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-baterii"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-baterii"/>
+  </url>
+  <url><loc>https://evola-bikes.com/blog</loc></url>
+  <url><loc>https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped</loc></url>
 </urlset>

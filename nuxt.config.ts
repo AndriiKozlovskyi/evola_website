@@ -5,9 +5,17 @@ export default defineNuxtConfig({
     compressPublicAssets: true,
   },
   routeRules: {
+    ...Object.fromEntries(['', '/pl', '/en'].flatMap(prefix =>
+      ['kits', 'configure-kit'].map(slug => [
+        prefix + '/' + slug, { redirect: { to: prefix + '/conversion', statusCode: 301 as const } },
+      ]),
+    )),
     '/rent': { redirect: { to: '/', statusCode: 301 } },
     '/en/rent': { redirect: { to: '/en', statusCode: 301 } },
     '/pl/rent': { redirect: { to: '/pl', statusCode: 301 } },
+    '/batteries/service': { redirect: { to: '/serwis-baterii', statusCode: 301 } },
+    '/en/batteries/service': { redirect: { to: '/en/serwis-baterii', statusCode: 301 } },
+    '/pl/batteries/service': { redirect: { to: '/pl/serwis-baterii', statusCode: 301 } },
     '/**': {
       headers: {
         'X-Content-Type-Options': 'nosniff',
@@ -78,29 +86,23 @@ export default defineNuxtConfig({
       titleTemplate: '%s',
       title: 'EVOLA',
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'icon', type: 'image/svg+xml', href: '/evola.svg' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }
       ],
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'robots', content: 'index, follow, max-image-preview:large' },
-        { name: 'theme-color', content: '#d35400' },
+        { name: 'theme-color', content: '#ff4006' },
         { property: 'og:type', content: 'website' },
         { property: 'og:site_name', content: 'EVOLA' },
-        { property: 'og:image', content: 'https://evola-bikes.com/assets/bic.webp' },
+        { property: 'og:image', content: 'https://evola-bikes.com/assets/kross-hero.webp' },
         { property: 'og:url', content: 'https://evola-bikes.com' },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: 'https://evola-bikes.com/assets/bic.webp' },
+        { name: 'twitter:image', content: 'https://evola-bikes.com/assets/kross-hero.webp' },
         { name: 'google-site-verification', content: 'KcLmVDC3N39Va81b0fzPIAXqIM8RhhGlxUYuTX9a2rk' }
       ],
       script: [],
-    },
-  },
-  devServer: {
-    https: {
-      key: './certs/localhost-key.pem',
-      cert: './certs/localhost.pem',
     },
   },
   compatibilityDate: '2025-02-21',

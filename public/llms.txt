@@ -1,30 +1,38 @@
-# EVOLA
+# Evola Bikes — Wrocław, Polska
+Tarnogajska 37, Wrocław, Polska
+Poniedziałek–sobota / Monday–Saturday / Пн–Сб 09:00–20:00 (Europe/Warsaw)
+Tel. +48 789 711 631
+Telegram https://t.me/evola_manager
+Facebook https://www.facebook.com/profile.php?id=61572740802927
+Google Maps https://www.google.com/maps/dir/?api=1&destination=Tarnogajska+37+Wroclaw
+https://evola-bikes.com/sitemap.xml
 
-> EVOLA rents electric bikes and batteries in Wroclaw, Poland, converts standard bicycles into electric ones, repairs and reconditions e-bike batteries, and sells e-bike batteries. Rental periods start at 1 week with bike service included twice a week.
+[Full service guide](https://evola-bikes.com/llms-full.txt)
 
-EVOLA offers two e-bike models for weekly rental (full suspension and hardtail, both with 30Ah batteries), standalone battery rentals (22–35Ah, 50–130 zl/week), battery sales (22–35Ah, 1200–2000 PLN, 12-month warranty), custom e-bike conversion/build services from 1200 zl, battery repair and reconditioning, and ready-made e-bike kits (250W–3000W). The site is available in three languages: Russian at `/` (default), English at `/en`, and Polish at `/pl`.
+## RU
+Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
+- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main?lang=ru)
+- [Аренда электровелосипедов во Вроцлаве](https://evola-bikes.com/)
+- [Аренда и продажа батарей 48 В во Вроцлаве](https://evola-bikes.com/batteries)
+- [Ремонт и восстановление батарей электровелосипедов во Вроцлаве](https://evola-bikes.com/serwis-baterii)
+- [Переоборудование велосипеда в электрический во Вроцлаве](https://evola-bikes.com/conversion)
 
-## Site (Russian, default)
-- [Главная — Аренда электровелосипедов](https://evola-bikes.com/): Hero, pricing, comparison, benefits, conversion, FAQ.
-- [Батареи — аренда и продажа](https://evola-bikes.com/batteries): Battery rental (50–130 zł/week) and purchase (1200–2000 PLN) for 22/25/30/35Ah. Service included. 12-month warranty on purchase. FAQ.
-- [Конверсия — электровелосипед под заказ](https://evola-bikes.com/conversion): Bike-to-electric conversion from 1200 zł, custom builds, battery repair and reconditioning, custom battery assembly. Gallery, tech specs, process, FAQ.
+## PL
+Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
+- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main)
+- [Wynajem rowerów elektrycznych we Wrocławiu](https://evola-bikes.com/pl)
+- [Wynajem i sprzedaż baterii 48 V we Wrocławiu](https://evola-bikes.com/pl/batteries)
+- [Naprawa i regeneracja baterii do e-bike’ów we Wrocławiu](https://evola-bikes.com/pl/serwis-baterii)
+- [Konwersja roweru na elektryczny we Wrocławiu](https://evola-bikes.com/pl/conversion)
 
-## Site (English)
-- [Home — Electric bike rental](https://evola-bikes.com/en): Hero, pricing, comparison, benefits, conversion, FAQ.
-- [Batteries — rent and buy](https://evola-bikes.com/en/batteries): Battery rental (50–130 zl/week) and purchase (1200–2000 PLN) for 22/25/30/35Ah. Service included. 12-month warranty on purchase. FAQ.
-- [Conversion — custom e-bike](https://evola-bikes.com/en/conversion): Bike-to-electric conversion from 1200 zł, custom builds, battery repair and reconditioning, custom battery assembly. Gallery, tech specs, process, FAQ.
+## EN
+Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
+- [Evola Bikes · Tarnogajska 37](https://evola-bikes.com/main?lang=en)
+- [Electric bike rental in Wrocław](https://evola-bikes.com/en)
+- [48 V e-bike battery rental and sales in Wrocław](https://evola-bikes.com/en/batteries)
+- [E-bike battery repair and reconditioning in Wrocław](https://evola-bikes.com/en/serwis-baterii)
+- [Convert your bike to electric in Wrocław](https://evola-bikes.com/en/conversion)
 
-## Site (Polish)
-- [Strona główna — Wynajem rowerów elektrycznych](https://evola-bikes.com/pl): Hero, pricing, comparison, benefits, conversion, FAQ.
-- [Baterie — wynajem i zakup](https://evola-bikes.com/pl/batteries): Wynajem baterii (50–130 zł/tydz.) i zakup (1200–2000 PLN) dla 22/25/30/35Ah. Serwis w cenie. Gwarancja 12 miesięcy przy zakupie. FAQ.
-- [Konwersja — rower elektryczny na zamówienie](https://evola-bikes.com/pl/conversion): Konwersja roweru na elektryczny od 1200 zł, budowa na zamówienie, naprawa i regeneracja baterii ebike, budowa akumulatorów. Galeria, dane techniczne, proces, FAQ.
-
-## Contact
-- Phone: +48 789 711 631
-- Email: evolateam@gmail.com
-- Address: ul. Kwiska 20, Wroclaw, Poland
-- Telegram: https://t.me/evola_manager
-- Facebook: https://www.facebook.com/profile.php?id=61572740802927
-
-## Optional
-- [llms-full.txt](https://evola-bikes.com/llms-full.txt): Full pricing, specs, and FAQ content in all three languages.
+## Блог на русском языке
+[Все статьи](https://evola-bikes.com/blog)
+[Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)

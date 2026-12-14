@@ -4,10 +4,10 @@
   --bg-card:     rgba(255, 255, 255, 0.035);
   --bg-card-hover: rgba(255, 255, 255, 0.06);
   --border:      rgba(255, 255, 255, 0.08);
-  --border-accent: rgba(240, 91, 4, 0.35);
-  --accent:      #f05b04;
-  --accent-2:    #d44d03;
-  --accent-glow: rgba(240, 91, 4, 0.18);
+  --border-accent: rgba(255,64,6, 0.35);
+  --accent:      #ff4006;
+  --accent-2:    #d52e00;
+  --accent-glow: rgba(255,64,6, 0.18);
   --text-1:      #f0f4f8;
   --text-2:      #8fa3bb;
   --text-3:      #566a7f;
@@ -22,7 +22,7 @@ body {
   color: var(--text-1);
   background-color: var(--bg);
   background-image:
-    radial-gradient(ellipse 80vw 60vh at 70% -5%, rgba(240, 91, 4, 0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 80vw 60vh at 70% -5%, rgba(255,64,6, 0.09) 0%, transparent 60%),
     radial-gradient(ellipse 60vw 50vh at -10% 40%, rgba(30, 60, 120, 0.12) 0%, transparent 60%);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -57,7 +57,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ── Accent / Highlight Card ── */
 .card-accent {
-  background: linear-gradient(135deg, rgba(240,91,4,0.14) 0%, rgba(240,91,4,0.06) 100%);
+  background: linear-gradient(135deg, rgba(255,64,6,0.14) 0%, rgba(255,64,6,0.06) 100%);
   border: 1px solid var(--border-accent);
   border-radius: 1.25rem;
 }
@@ -68,7 +68,7 @@ h1, h2, h3, h4, h5, h6 {
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 .btn-glow:hover {
-  box-shadow: 0 0 30px rgba(240,91,4,0.35), 0 6px 18px rgba(0,0,0,0.4);
+  box-shadow: 0 0 30px rgba(255,64,6,0.35), 0 6px 18px rgba(0,0,0,0.4);
   transform: translateY(-1px);
 }
 
@@ -82,8 +82,8 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
-  background: rgba(240,91,4,0.12);
-  border: 1px solid rgba(240,91,4,0.25);
+  background: rgba(255,64,6,0.12);
+  border: 1px solid rgba(255,64,6,0.25);
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
 }
@@ -115,7 +115,7 @@ section[id] {
 }
 .input-dark:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(240,91,4,0.12);
+  box-shadow: 0 0 0 3px rgba(255,64,6,0.12);
 }
 
 /* ── Page Transitions ── */
@@ -151,7 +151,7 @@ section[id] {
   height: 0.45rem;
   border-radius: 9999px;
   background: var(--accent);
-  box-shadow: 0 0 12px rgba(240, 91, 4, 0.4);
+  box-shadow: 0 0 12px rgba(255,64,6, 0.4);
   flex-shrink: 0;
 }
 
@@ -168,8 +168,8 @@ section[id] {
 
 .icon-badge-accent {
   color: var(--accent);
-  background: rgba(240, 91, 4, 0.12);
-  border-color: rgba(240, 91, 4, 0.22);
+  background: rgba(255,64,6, 0.12);
+  border-color: rgba(255,64,6, 0.22);
 }
 
 .pricing-card {
@@ -203,11 +203,11 @@ section[id] {
   width: 3.75rem;
   height: 3.75rem;
   border-radius: 1.25rem;
-  color: #ffd8b5;
+  color: #ffd1c4;
   background:
-    radial-gradient(circle at 30% 20%, rgba(240, 91, 4, 0.24), transparent 60%),
+    radial-gradient(circle at 30% 20%, rgba(255,64,6, 0.24), transparent 60%),
     rgba(255,255,255,0.04);
-  border: 1px solid rgba(240, 91, 4, 0.16);
+  border: 1px solid rgba(255,64,6, 0.16);
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
 }
 

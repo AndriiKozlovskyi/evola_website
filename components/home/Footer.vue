@@ -1,0 +1,31 @@
+<template>
+  <footer class="w-full border-t border-white/10 bg-[#100e0f] py-12 px-6" data-purpose="main-footer">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <a class="flex items-center gap-3 mb-3" :href="mainPath(locale)">
+          <img src="/evola.svg" alt="" class="w-8 h-8 rounded-full group-hover:scale-105 transition-transform" />
+          <span class="text-base font-extrabold tracking-wider uppercase italic text-white">
+            EVOLA <span class="text-brand-accent">BIKES</span>
+          </span>
+        </a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tarnogajska+37+Wroclaw" class="mb-1 block text-sm hover:underline">Tarnogajska 37, Wrocław</a>
+        <p class="text-xs text-neutral-400">{{ t('home.hours') }}</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-sm text-neutral-400">
+        <NuxtLink v-if="locale === 'ru'" to="/blog" class="hover:text-white">Блог</NuxtLink>
+        <NuxtLink class="hover:text-white transition-colors" :to="localePath('/serwis-baterii')">{{ t('batteriesService.link') }}</NuxtLink>
+        <a class="hover:text-white transition-colors" :href="localePath('/') + '#rent'">{{ t('home.rental') }}</a>
+        <a class="hover:text-white transition-colors" :href="localePath('/') + '#models'">{{ t('home.models') }}</a>
+        <a class="hover:text-white transition-colors" :href="localePath('/') + '#batteries'">{{ t('home.benefits') }}</a>
+        <a class="hover:text-white transition-colors" :href="localePath('/conversion') + '#works'">{{ t('conversionPage.galleryKicker') }}</a>
+        <a class="hover:text-white transition-colors" :href="localePath('/') + '#calculator'">{{ t('home.pricing') }}</a>
+      </div>
+      <p class="text-xs text-neutral-500">{{ t('home.copyright') }}</p>
+    </div>
+  </footer>
+</template>
+
+<script setup>
+const localePath = useLocalePath()
+const { t, locale } = useI18n()
+</script>

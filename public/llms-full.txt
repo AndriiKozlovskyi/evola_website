@@ -1,252 +1,720 @@
-# EVOLA — Full Reference
+# Evola Bikes — Wrocław, Polska
+Tarnogajska 37, Wrocław, Polska
+Poniedziałek–sobota / Monday–Saturday / Пн–Сб 09:00–20:00 (Europe/Warsaw)
+Tel. +48 789 711 631
+Telegram https://t.me/evola_manager
+Facebook https://www.facebook.com/profile.php?id=61572740802927
+Google Maps https://www.google.com/maps/dir/?api=1&destination=Tarnogajska+37+Wroclaw
+https://evola-bikes.com/sitemap.xml
+
+# RU
+
+## Evola Bikes · Tarnogajska 37
+https://evola-bikes.com/main?lang=ru
+Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
+Цены в польских злотых. Аренда велосипеда указана за неделю вместе с выбранной батареей. Тарифы на отдельную батарею приведены ниже. Залог и установка багажника в недельную цену не входят.
+
+### Где находится Evola Bikes во Вроцлаве?
+Прокат и мастерская находятся по адресу Tarnogajska 37, Вроцлав. Мы работаем с понедельника по субботу с 9:00 до 20:00.
+
+### Можно арендовать только батарею?
+Да. Батареи 48 В ёмкостью 22, 25, 30 и 35 А·ч можно арендовать отдельно.
+
+### Сколько времени занимает конверсия?
+Установка электропривода в Evola Bikes обычно занимает 2–4 дня.
+
+### Что нужно для подбора батареи?
+Нужны фото крепления, напряжение в вольтах и ёмкость в ампер-часах. В продаже есть батареи от 36 до 72 В.
+
+## Аренда электровелосипедов во Вроцлаве
+https://evola-bikes.com/
+Аренда электровелосипедов во Вроцлаве от 200 zł в неделю. Хардтейлы и двухподвесы с батареями 20–35 А·ч. Сервис дважды в неделю включён.
+Надёжные электровелосипеды для доставки в Glovo, Uber Eats, Wolt и Bolt Food.
+Есть сумки и перчатки
+
+### Аренда за неделю
+Хардтейл · Запас хода 50–100 км · Держатель для телефона, замок, свет и подножка
+- Хардтейл + 20 Ah — 200 zł / нед
+- Хардтейл + 25 Ah — 210 zł / нед
+- Хардтейл + 30 Ah — 220 zł / нед
+- Хардтейл + 35 Ah — 250 zł / нед
+Двухподвес · Запас хода 50–100 км · Держатель для телефона, замок, свет и подножка
+- Двухподвес + 20 Ah — 230 zł / нед
+- Двухподвес + 25 Ah — 240 zł / нед
+- Двухподвес + 30 Ah — 250 zł / нед
+- Двухподвес + 35 Ah — 280 zł / нед
+Багажник для курьерской сумки — 100 zł разово
+По вашей просьбе установим багажник, чтобы вам не пришлось возить сумку на спине.
+Если велосипед сломается, на время ремонта предоставим другой при наличии свободных моделей.
+Быстрая выдача за 15 минут. Подписываете договор и забираете велосипед.
+
+### Как начать
+Напишите или позвоните нам → Приезжайте посмотреть велосипед → Подпишите договор и заберите велосипед
+
+### Нужен ли залог (кауция) при аренде?
+Да. Залог зависит от модели и обычно составляет 200–310 zł. При возврате велосипеда вы получаете залог обратно в полном объёме.
+
+### Что входит в бесплатный сервис 2 раза в неделю?
+В бесплатное обслуживание входит настройка и замена тормозных колодок, смазка и подтяжка цепи, проверка давления и замена камер при естественном износе, а также диагностика электрики.
+
+### Какие документы нужны для оформления?
+Достаточно иметь при себе загранпаспорт или карту побыту (ID), а также активный номер телефона в Польше.
+
+### Можно ли выкупить велосипед после аренды?
+Да, у нас доступна программа аренды с правом выкупа. Условия рассчитываются индивидуально — напишите нам в Telegram или позвоните.
 
-> EVOLA rents electric bikes and batteries in Wroclaw, Poland, converts bicycles into electric ones, repairs and reconditions e-bike batteries, and sells e-bike batteries. This file contains the full pricing, specs, and FAQ content in Russian (default, `/`), English (`/en`), and Polish (`/pl`).
+## Аренда и продажа батарей 48 В во Вроцлаве
+https://evola-bikes.com/batteries
+Батареи 48 В для электровелосипедов во Вроцлаве. Ёмкость 22–35 А·ч. Аренда от 50 zł в неделю, покупка от 1200 zł с гарантией 12 месяцев.
+Аренда 48 V / 22–35 Ah
+Продажа 36–72 V / 15–35 Ah
+Сборка в любом корпусе на заказ
+Оптовые продажи со скидкой под заказ
+Гарантия 1 год
+Цены указаны за батареи 48 В с ячейками 21700 M58T и Smart BMS с Bluetooth.
+
+### 48 V · 22Ah
+Аренда / нед. — 50 zł / нед. · Покупка — 1200 PLN
+Лёгкий дополнительный аккумулятор для 3–4 часов работы. Хорош как второй к основному. 48V, ячейки 21700.
+
+### 48 V · 25Ah
+Аренда / нед. — 70 zł / нед. · Покупка — 1500 PLN
+Для городских поездок. Ориентировочно 4–5 часов работы при умеренной нагрузке.
+
+### 48 V · 30Ah
+Аренда / нед. — 90 zł / нед. · Покупка — 1600 PLN
+Для курьерских маршрутов. На ровной дороге при средней скорости 25 км/ч ориентировочный запас хода — 70–90 км.
+
+### 48 V · 35Ah
+Аренда / нед. — 130 zł / нед. · Покупка — 2000 PLN
+Для длинных маршрутов с грузом. Время работы зависит от веса, рельефа и режима помощи.
+
+* При средней скорости 25 км/ч на ровной дороге. Зависит от веса, рельефа и режима помощи.
+### Оптовые закупки батарей
+Соберём партию батарей со скидкой. Укажите в Telegram количество, напряжение, ёмкость и тип корпуса. Рассчитаем стоимость и уточним срок сборки.
+
+### Какие ёмкости доступны в аренду и на продажу?
+Доступны четыре варианта: 22Ah, 25Ah, 30Ah и 35Ah — все 48V, ячейки 21700 M58T, Smart BMS. Аренда от 50 до 130 zł в неделю, покупка от 1200 до 2000 PLN с гарантией 12 месяцев.
+
+### Можно арендовать аккумулятор без велосипеда?
+Да. Батарею можно арендовать без велосипеда по отдельному договору минимум на 1 неделю.
+
+### Что входит в сервис при аренде аккумулятора?
+Техобслуживание аккумулятора — диагностика, проверка ячеек и контактов, проверка BMS — входит в стоимость аренды. Плановое обслуживание 2 раза в неделю, внеплановое — по запросу без доплат.
 
-Contact: +48 789 711 631 · evolateam@gmail.com · ul. Kwiska 20, Wroclaw, Poland
-Telegram: https://t.me/evola_manager · Facebook: https://www.facebook.com/profile.php?id=61572740802927
+### Какая гарантия при покупке аккумулятора для электровелосипеда?
+На все аккумуляторы, приобретённые у нас, распространяется гарантия 12 месяцев. Если в течение гарантийного срока возникнут проблемы — заменим или починим за наш счёт.
+
+### Какой минимальный срок аренды аккумулятора?
+Минимальный срок аренды — 1 неделя. Затем можно продлевать договор понедельно без ограничения срока и без штрафов.
+
+### Какой запас хода даёт аккумулятор 48V 30Ah?
+При средней скорости 25 км/ч на ровной дороге аккумулятор 30Ah даёт 70–90 км. Реальный запас зависит от веса груза, рельефа и уровня помощи мотора. С грузом 20–30 кг на холмах стоит ориентироваться на 50–65 км.
+
+## Ремонт и восстановление батарей электровелосипедов во Вроцлаве
+https://evola-bikes.com/serwis-baterii
+Ремонт батарей электровелосипедов во Вроцлаве. Диагностика от 50 zł, балансировка 120 zł, замена секции 300 zł, замена BMS от 200 zł.
+Проверяем ёмкость ячеек, BMS и контакты. Согласуем стоимость ремонта до начала работ.
+Срок ремонта — 1–5 рабочих дней · Гарантия — 3 месяца
+
+### Диагностика аккумулятора — от 50 zł
+Измеряем ёмкость и напряжение ячеек, проверяем BMS и контакты. До начала ремонта вы узнаете причину неисправности и стоимость работ.
+
+### Балансировка секций — 120 zł
+Выравниваем заряд секций, если из-за разбаланса батарея отключается раньше времени.
+
+### Замена одной секции — 300 zł
+Если одна секция потеряла ёмкость, проверяем, можно ли заменить её отдельно.
+
+### Замена BMS — от 200 zł
+Если батарея не заряжается, проверяем BMS, разъёмы и ячейки. Меняем плату только при подтверждённой неисправности.
+
+### Замена ячеек 18650 / 21700 — 200–600 zł
+Заменяем изношенные или повреждённые ячейки 18650 или 21700 и проверяем ёмкость батареи.
+
+### Регенерация аккумулятора — от 300 zł
+При восстановлении меняем изношенные ячейки, проверяем BMS и измеряем итоговую ёмкость. Если корпус исправен, сохраняем его.
+
+### Ремонт за 4 шага
+1. Обращение в мастерскую — Опишите проблему в Telegram или привезите аккумулятор в мастерскую на Tarnogajska 37.
+2. Диагностика от 50 zł — Проверяем ёмкость ячеек, BMS и контакты.
+3. Смета и решение — Согласуем стоимость ремонта до начала работ.
+4. Ремонт и гарантия — Ремонтируем, тестируем и возвращаем с гарантией 3 месяца. Обычно 1–5 рабочих дней.
+
+### Почему батарея отключается при одном и том же уровне заряда?
+Если батарея каждый раз отключается, например при 30%, возможен разбаланс секций. Балансировка стоит 120 zł. Если одна секция потеряла ёмкость, её замена стоит 300 zł.
+
+### Когда уже не стоит ремонтировать аккумулятор?
+Если вышли из строя три секции или больше, мы не рекомендуем менять их по отдельности. В этом случае стоит сравнить стоимость полного восстановления и покупки новой батареи.
+
+### Батарея электровелосипеда не заряжается. Что делать?
+Запишитесь на диагностику от 50 zł. Возможная причина — неисправность платы управления батареей (BMS), но проблема может быть и в зарядном устройстве или разъёме. Если потребуется замена BMS, она стоит от 200 zł.
+
+### Сколько стоит ремонт аккумулятора e-bike?
+Диагностика стоит от 50 zł, балансировка — 120 zł, замена одной секции — 300 zł. Замена BMS стоит от 200 zł, полное восстановление — от 300 zł.
+
+### Сколько занимает регенерация аккумулятора e-bike?
+Диагностика — до 1 часа. Ремонт BMS или разъёма — 1–2 рабочих дня. Замена ячеек и полная регенерация — 3–5 рабочих дней в зависимости от наличия ячеек.
+
+### Что такое регенерация аккумулятора e-bike?
+При восстановлении меняем изношенные ячейки, проверяем BMS и измеряем итоговую ёмкость. Если корпус исправен, сохраняем его.
+
+### Как понять, что аккумулятор нужно ремонтировать или регенерировать?
+Признаки: заметное снижение запаса хода на 30% и более, аккумулятор заряжается только до 80–90%, сильно греется, BMS выдаёт ошибки или аккумулятор не заряжается.
+
+### Какая гарантия после ремонта аккумулятора e-bike?
+На все отремонтированные и регенерированные аккумуляторы даём гарантию 3 месяца. Если в этот срок возникнет та же проблема — ремонтируем за наш счёт.
+
+## Переоборудование велосипеда в электрический во Вроцлаве
+https://evola-bikes.com/conversion
+Установка электропривода во Вроцлаве от 1200 zł. Центральный мотор или мотор-колесо, батарея до 35 А·ч. Гарантия 12 месяцев, консультация бесплатно.
+Подберём мотор, контроллер и батарею под ваш бюджет и маршруты — от городских поездок до курьерских смен.
+### Калькулятор конверсии
+https://evola-bikes.com/conversion#conversion-calculator
+Набор с установкой · Батарея оплачивается отдельно
+Lite · 36 V · 250 W — 1200 zł
+Base · 48 V · 500 W — 1500 zł
+- Base + 22Ah — 2700 zł
+- Base + 25Ah — 3000 zł
+- Base + 30Ah — 3100 zł
+- Base + 35Ah — 3500 zł
+Turbo · 48 V · 1000–1500 W — 1600 zł
+- Turbo + 22Ah — 2800 zł
+- Turbo + 25Ah — 3100 zł
+- Turbo + 30Ah — 3200 zł
+- Turbo + 35Ah — 3600 zł
+Другие комплектации и цены батарей 36 В уточняйте в Telegram.
+
+### Конверсия велосипеда — от 1200 zł
+Устанавливаем электрический привод на ваш велосипед. Подбираем мотор, аккумулятор и контроллер под задачи — город, курьерская работа, бездорожье.
+Центральный привод Mid Drive · Мотор-колесо Hub Motor · Батарея оплачивается отдельно · Индивидуальный подбор компонентов
+
+### Велосипед под заказ — по запросу
+Нет своего велосипеда? Построим с нуля — классический или электрический, под ваш бюджет и требования.
+Подбор рамы и компонентов · Классический или электро · Любой бюджет · Полная сборка под ключ
+
+### Изготовление аккумуляторов — от 1200 zł
+Соберём аккумулятор под заказ: ячейки 18650 и 21700 с ёмкостью от 10 до 50Ah, в корпусе или нейлоновой сумке.
+Ячейки 18650 и 21700 M58T · В корпусе или сумке · От 10 до 50Ah · Smart BMS в комплекте
+
+### Ремонт и регенерация АКБ e-bike — Диагностика от 50 zł
+Диагностируем и ремонтируем аккумуляторы любых электровелосипедов. Ремонт и регенерация аккумуляторов e-bike: замена ячеек, ремонт BMS, восстановление ёмкости.
+Диагностика ёмкости и ячеек · Замена ячеек 18650 / 21700 · Ремонт и замена BMS · Любые марки и форматы
+
+### Типы приводов
+Mid Drive (центральный привод)
+Мотор в каретке. Лучший выбор для холмистого рельефа и длинных маршрутов — работает через трансмиссию велосипеда, сохраняет крутящий момент на подъёмах.
+Hub Motor (мотор-колесо)
+Мотор в ступице заднего или переднего колеса. Надёжная, тихая и недорогая установка — отличный выбор для ровного городского использования.
+
+### Какой велосипед подойдёт
+Для конверсии подходит большинство горных, городских и гибридных велосипедов. Ключевые требования:
+- Колёса от 26″ до 29″
+- Стальная или алюминиевая рама
+- Дисковые тормоза (рекомендуется)
+- Исправная ходовая часть
+
+### Процесс конверсии
+1. Консультация — Обсуждаем задачи, смотрим велосипед, подбираем компоненты. Бесплатно и без обязательств.
+2. Комплектация — Заказываем подходящие компоненты под ваш велосипед и бюджет. Обычно 1–3 дня.
+3. Установка — Монтируем мотор, аккумулятор, контроллер и дисплей. Сборка занимает 1–2 дня.
+4. Тест и выдача — Тестируем на ходу, настраиваем мощность и отдаём с гарантией 12 месяцев.
+Гарантия распространяется на работу и установленные компоненты. Гарантийные неисправности устраним за свой счёт.
+Аккумуляторы, которые мы собрали, обслуживаем бесплатно на весь срок их жизни.
+
+### Наши работы
+Giant NRS · Full suspension · 30 Ah
+Wheeler · Hardtail 26″ · 1000 W
+Rockrider · Hardtail 27.5″ · 30 Ah
+https://evola-bikes.com/conversion#works
+
+### Любой ли велосипед подходит для конверсии?
+Для конверсии подходит большинство горных и городских велосипедов с колёсами 26–29″. Совместимость рамы проверяем индивидуально по фотографии.
+
+### Сколько времени занимает конверсия?
+Сама сборка — 1–2 дня. С учётом подбора и доставки компонентов — 2–4 дня от обращения до выдачи.
+
+### Какой электропривод соответствует требованиям к велосипеду в Польше?
+Вспомогательный привод должен включаться при нажатии на педали. Напряжение питания — до 48 В, номинальная непрерывная мощность — до 250 Вт. Мощность плавно снижается до нуля при превышении 25 км/ч.
+
+### Какой запас хода будет после конверсии?
+С аккумулятором 30Ah на ровной дороге — 70–90 км при средней скорости. С грузом 20–30 кг на маршруте с подъёмами — 50–65 км.
+
+### Можно ли поставить мотор на карбоновую раму?
+Карбон требует отдельной оценки — зависит от модели и точки крепления. Пришлите фото, посмотрим.
+
+# PL
+
+## Evola Bikes · Tarnogajska 37
+https://evola-bikes.com/main
+Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
+Ceny w PLN. Tygodniowy wynajem roweru obejmuje wybraną baterię. Ceny wynajmu samej baterii podajemy osobno. Kaucja i montaż bagażnika nie wchodzą w cenę tygodniową.
+
+### Gdzie znajdę Evola Bikes we Wrocławiu?
+Warsztat i wypożyczalnia Evola Bikes mieszczą się przy ul. Tarnogajskiej 37 we Wrocławiu. Pracujemy od poniedziałku do soboty w godzinach 9:00–20:00.
+
+### Czy mogę wynająć samą baterię?
+Tak. W Evola Bikes wynajmiesz akumulator 48 V o pojemności 22, 25, 30 lub 35 Ah bez wynajmowania roweru.
+
+### Ile trwa przeróbka roweru na elektryczny?
+W Evola Bikes montaż napędu elektrycznego zajmuje zwykle 2–4 dni.
+
+### Co podać, żeby dobrać baterię do roweru?
+Do wstępnego doboru potrzebujemy zdjęcia mocowania, napięcia w woltach i pojemności w amperogodzinach. W sprzedaży mamy baterie od 36 do 72 V.
+
+## Wynajem rowerów elektrycznych we Wrocławiu
+https://evola-bikes.com/pl
+Wynajem rowerów elektrycznych we Wrocławiu od 200 zł tygodniowo. Hardtaile i rowery z pełnym zawieszeniem, baterie 20–35 Ah, serwis dwa razy w tygodniu.
+Niezawodne rowery elektryczne do intensywnej pracy w Glovo, Uber Eats, Wolt i Bolt Food.
+Dostępne torby i rękawiczki
+
+### Koszt tygodniowy
+Hardtail · Zasięg 50–100 km · Uchwyt na telefon, zapięcie, oświetlenie i stopka
+- Hardtail + 20 Ah — 200 zł / tydz.
+- Hardtail + 25 Ah — 210 zł / tydz.
+- Hardtail + 30 Ah — 220 zł / tydz.
+- Hardtail + 35 Ah — 250 zł / tydz.
+Full suspension · Zasięg 50–100 km · Uchwyt na telefon, zapięcie, oświetlenie i stopka
+- Full suspension + 20 Ah — 230 zł / tydz.
+- Full suspension + 25 Ah — 240 zł / tydz.
+- Full suspension + 30 Ah — 250 zł / tydz.
+- Full suspension + 35 Ah — 280 zł / tydz.
+Bagażnik na torbę kurierską — 100 zł jednorazowo
+Na życzenie zamontujemy bagażnik, żeby nie trzeba było wozić torby na plecach.
+Jeśli rower się zepsuje, na czas naprawy udostępnimy inny, o ile będzie dostępny.
+Odbiór w 15 minut. Podpisujesz umowę i odbierasz rower.
+
+### Jak zacząć
+Napisz lub zadzwoń → Przyjedź obejrzeć rower → Podpisz umowę i odbierz rower
+
+### Czy wymagana jest kaucja?
+Tak. Kaucja zależy od modelu i zwykle wynosi 200–310 zł. Zwracamy ją w całości przy zwrocie roweru.
+
+### Co obejmuje bezpłatny serwis dwa razy w tygodniu?
+Regulację i wymianę klocków hamulcowych, smarowanie i napinanie łańcucha, kontrolę ciśnienia, wymianę naturalnie zużytych dętek i diagnostykę elektryki.
+
+### Jakie dokumenty są potrzebne?
+Wystarczy paszport lub karta pobytu (ID) oraz aktywny polski numer telefonu.
+
+### Czy mogę wykupić rower po wynajmie?
+Tak, oferujemy wynajem z opcją wykupu. Warunki ustalamy indywidualnie. Napisz na Telegramie lub zadzwoń.
 
----
-
-## RUSSIAN (default, https://evola-bikes.com/)
-
-### Аренда велосипедов (https://evola-bikes.com/)
-- Двухподвес 30Ah — 250 zł / неделя. В комплекте: батарея 30Ah, полный набор аксессуаров, сервис 2 раза в неделю, понятный договор аренды.
-- Хардтейл 30Ah — 200 zł / неделя. В комплекте: батарея 30Ah, полный набор аксессуаров, сервис 2 раза в неделю.
-- Минимальный срок аренды — 1 неделя.
-- В комплекте с любым велосипедом: мягкое сиденье, крылья, фонарь, замок, сигнализация, держатель для телефона.
-
-### Батареи — аренда и продажа (https://evola-bikes.com/batteries)
-
-Аренда (минимум 1 неделя, сервис в цене):
-- 22Ah — 50 zł / нед.
-- 25Ah — 70 zł / нед.
-- 30Ah — 90 zł / нед. (популярный)
-- 35Ah — 130 zł / нед.
-
-Покупка (гарантия 12 месяцев, ячейки 21700 M58T, Smart BMS с Bluetooth, 48V):
-- 22Ah — 1200 PLN
-- 25Ah — 1400 PLN
-- 30Ah — 1600 PLN
-- 35Ah — 2000 PLN
-
-Что включено: сервис 2x в неделю в цене аренды, гарантия 12 месяцев на покупку, оригинальные ячейки 21700, контроль температуры, мониторинг через Bluetooth.
-Запас хода: до 100 км на одном заряде при средней скорости 25 км/ч на ровной дороге.
-
-### Конверсия велосипедов (https://evola-bikes.com/conversion)
-Конверсия обычного велосипеда в электровелосипед от 1200 zł. Срок выполнения 2–4 дня. Гарантия 12 месяцев. Бесплатная консультация.
-
-Услуги:
-- Конверсия велосипеда — от 1200 zł. Установка электропривода: Mid Drive (центральный) или Hub Motor (мотор-колесо), аккумулятор до 35Ah, контроллер, дисплей.
-- Велосипед под заказ — по запросу. Сборка с нуля, классический или электрический, под любой бюджет.
-- Ремонт и регенерация АКБ e-bike — по запросу. Диагностика, замена ячеек 18650/21700, ремонт BMS, восстановление ёмкости.
-- Изготовление аккумуляторов — от 1200 zł. Ячейки 18650/21700, 10–50Ah, в корпусе или сумке, Smart BMS.
-
-Типы приводов:
-- Mid Drive: мотор в каретке, работает через трансмиссию, лучше на рельефе и длинных маршрутах.
-- Hub Motor: мотор в ступице колеса, проще, тише, дешевле — для ровного городского использования.
-
-Какой велосипед подойдёт: колёса 26–29″, стальная или алюминиевая рама, дисковые тормоза (рекомендуется), исправная ходовая часть.
-
-### FAQ — велосипеды
-В: Какой минимальный срок аренды?
-О: 1 неделя. Дальше продлевается понедельно.
-
-В: Что входит в сервис 2 раза в неделю?
-О: Ремонт, регулировки и плановое техобслуживание велосипеда. Входит в стоимость аренды.
-
-В: Что входит в комплектацию велосипеда?
-О: Мягкое сиденье, крылья, фонарь, замок, сигнализация и держатель для телефона.
-
-В: Заключаете ли вы договор аренды?
-О: Да, договор с понятными условиями, без скрытых платежей и штрафов.
-
-В: Можно ли переделать мой велосипед в электрический?
-О: Да, конверсия велосипеда в электровелосипед от 1200 zł. Подбираем мотор, батарею и комплектующие под задачи и бюджет.
-
-### FAQ — батареи
-В: Какие ёмкости доступны в аренду и на продажу?
-О: 22Ah, 25Ah, 30Ah и 35Ah. Аренда — от 50 до 130 zł в неделю, покупка — от 1200 до 2000 PLN.
-
-В: Можно арендовать батарею без велосипеда?
-О: Да, минимум 1 неделя, отдельный договор.
-
-В: Какая гарантия при покупке аккумулятора?
-О: 12 месяцев на все аккумуляторы.
-
-В: Какой запас хода у аккумулятора 30Ah?
-О: До 70–90 км при средней скорости 25 км/ч на ровной дороге.
-
-### FAQ — конверсия
-В: Любой ли велосипед подходит для конверсии?
-О: Большинство горных и городских велосипедов с колёсами 26–29″. Раму смотрим индивидуально — пришлите фото.
-
-В: Сколько времени занимает конверсия?
-О: Сборка 1–2 дня, с учётом подбора и доставки компонентов — 2–4 дня от обращения до выдачи.
-
-В: Нужно ли регистрировать электровелосипед в Польше?
-О: До 250 Вт и 25 км/ч — не требуется. Более мощные установки — вопрос отдельно.
-
----
-
-## ENGLISH (https://evola-bikes.com/en)
-
-### Bike rental (https://evola-bikes.com/en)
-- Full suspension 30Ah — 250 zl / week. Includes: 30Ah battery, full accessory package, service twice a week, clear rental contract.
-- Hardtail 30Ah — 200 zl / week. Includes: 30Ah battery, full accessory package, service twice a week.
-- Minimum rental period — 1 week.
-- Included with every bike: soft saddle, fenders, light, lock, alarm, phone holder.
-
-### Batteries — rent and buy (https://evola-bikes.com/en/batteries)
-
-Rental (minimum 1 week, service included):
-- 22Ah — 50 zl / week
-- 25Ah — 70 zl / week
-- 30Ah — 90 zl / week (popular)
-- 35Ah — 130 zl / week
-
-Purchase (12-month warranty, 21700 M58T cells, Smart BMS with Bluetooth, 48V):
-- 22Ah — 1200 PLN
-- 25Ah — 1400 PLN
-- 30Ah — 1600 PLN
-- 35Ah — 2000 PLN
-
-Included: service twice a week in the rental price; 12-month warranty on purchase; original 21700 cells; temperature control; Bluetooth monitoring.
-Range: up to 100 km on a single charge at 25 km/h on flat road.
-
-### E-bike conversion (https://evola-bikes.com/en/conversion)
-Electric bike conversion and e-bike kit installation from 1200 zł. Turnaround 2–4 days. 12-month warranty. Free consultation.
-
-Services:
-- Bike conversion — from 1200 zł. Mid Drive or Hub Motor, battery up to 35Ah, controller, display.
-- Custom bike build — quote on request. Built from scratch, classic or electric, any budget.
-- E-bike battery repair and reconditioning — quote on request. Diagnostics, cell replacement 18650/21700, BMS repair, capacity restoration.
-- Custom battery building — from 1200 zł. 18650/21700 cells, 10–50Ah, case or bag, Smart BMS.
-
-Drive types:
-- Mid Drive: motor at the bottom bracket, uses the bike drivetrain, best for hills and long routes.
-- Hub Motor: motor in the wheel hub, simpler, quieter, lower cost — great for flat city use.
-
-Suitable bikes: wheels 26–29″, steel or aluminium frame, disc brakes recommended, sound drivetrain.
-
-### FAQ — bikes
-Q: What is the minimum rental period?
-A: 1 week. Extend week by week with no limit.
-
-Q: What does the twice-a-week service include?
-A: Repairs, adjustments, and scheduled maintenance. Included in the rental price.
-
-Q: What comes with the bike?
-A: Soft saddle, fenders, a light, a lock, an alarm, and a phone holder.
-
-Q: Do you sign a rental contract?
-A: Yes, clear terms, no hidden fees or penalties.
-
-Q: Can you convert my bike into an electric one?
-A: Yes, electric bike conversion from 1200 zł. We select motor, battery, and components to match your needs and budget.
-
-### FAQ — batteries
-Q: What capacities are available?
-A: 22Ah, 25Ah, 30Ah, and 35Ah. Rental: 50–130 zl/week; purchase: 1200–2000 PLN.
-
-Q: Can I rent a battery without renting a bike?
-A: Yes, minimum 1 week, separate agreement.
-
-Q: What warranty do I get when buying a battery?
-A: 12-month warranty on all batteries.
-
-Q: What range does a 30Ah battery give?
-A: Roughly 70–90 km at 25 km/h on flat road.
-
-### FAQ — conversion
-Q: Does every bike qualify for conversion?
-A: Most mountain and city bikes with 26–29″ wheels qualify. We assess frames individually — send a photo.
-
-Q: How long does a conversion take?
-A: Assembly 1–2 days; including parts sourcing — 2–4 days from enquiry to pickup.
-
-Q: Does an e-bike need to be registered in Poland?
-A: Up to 250 W and 25 km/h — no registration required. More powerful setups are a separate question.
-
----
-
-## POLISH (https://evola-bikes.com/pl)
-
-### Wynajem rowerów (https://evola-bikes.com/pl)
-- Full suspension 30Ah — 250 zł / tydzień. W cenie: bateria 30Ah, pełny pakiet akcesoriów, serwis 2 razy w tygodniu, jasna umowa wynajmu.
-- Hardtail 30Ah — 200 zł / tydzień. W cenie: bateria 30Ah, pełny pakiet akcesoriów, serwis 2 razy w tygodniu.
-- Minimalny okres wynajmu — 1 tydzień.
-- W cenie każdego roweru: miękkie siodełko, błotniki, lampka, zamek, alarm, uchwyt na telefon.
-
-### Baterie — wynajem i zakup (https://evola-bikes.com/pl/batteries)
-
-Wynajem (minimum 1 tydzień, serwis w cenie):
-- 22Ah — 50 zł / tydz.
-- 25Ah — 70 zł / tydz.
-- 30Ah — 90 zł / tydz. (popularny)
-- 35Ah — 130 zł / tydz.
-
-Zakup (gwarancja 12 miesięcy, ogniwa 21700 M58T, Smart BMS z Bluetooth, 48V):
-- 22Ah — 1200 PLN
-- 25Ah — 1400 PLN
-- 30Ah — 1600 PLN
-- 35Ah — 2000 PLN
-
-Wliczone: serwis 2x w tygodniu w cenie wynajmu; gwarancja 12 miesięcy przy zakupie; oryginalne ogniwa 21700; kontrola temperatury; monitoring przez Bluetooth.
-Zasięg: do 100 km na jednym ładowaniu przy 25 km/h na płaskiej drodze.
-
-### Konwersja roweru na elektryczny (https://evola-bikes.com/pl/conversion)
-Konwersja roweru na elektryczny i montaż zestawu elektrycznego od 1200 zł. Czas realizacji 2–4 dni. Gwarancja 12 miesięcy. Konsultacja bezpłatna.
-
-Usługi:
-- Konwersja roweru — od 1200 zł. Montaż napędu Mid Drive lub silnika w piaście (Hub Motor), akumulator do 35Ah, kontroler, wyświetlacz.
-- Rower na zamówienie — wycena indywidualna. Budowa od podstaw, klasyczny lub elektryczny, każdy budżet.
-- Naprawa i regeneracja baterii ebike — wycena indywidualna. Diagnostyka, wymiana ogniw 18650/21700, naprawa BMS, przywrócenie pojemności.
-- Budowa akumulatorów — od 1200 zł. Ogniwa 18650/21700, 10–50Ah, w obudowie lub torbie, Smart BMS.
-
-Typy napędów:
-- Mid Drive: silnik w suporcie, pracuje przez układ napędowy roweru, najlepszy na wzniesieniach i długich trasach.
-- Hub Motor: silnik w piaście koła, prostszy, cichszy, tańszy — idealny do jazdy po mieście.
-
-Jakie rowery się nadają: koła 26–29″, rama stalowa lub aluminiowa, hamulce tarczowe (zalecane), sprawne koła jezdne.
-
-### FAQ — rowery
-P: Jaki jest minimalny okres wynajmu?
-O: 1 tydzień. Przedłużaj tydzień po tygodniu bez ograniczeń.
-
-P: Co obejmuje serwis 2 razy w tygodniu?
-O: Naprawy, regulacje i planowy przegląd techniczny. Wliczony w cenę wynajmu.
-
-P: Co wchodzi w skład wyposażenia roweru?
-O: Miękkie siodełko, błotniki, lampka, zamek, alarm, uchwyt na telefon.
-
-P: Czy podpisujecie umowę wynajmu?
-O: Tak, jasne warunki, bez ukrytych opłat i kar.
-
-P: Czy można przerobić mój rower na elektryczny?
-O: Tak, konwersja roweru na elektryczny od 1200 zł. Dobieramy silnik, baterię i osprzęt pod potrzeby i budżet.
-
-### FAQ — baterie
-P: Jakie pojemności są dostępne?
-O: 22Ah, 25Ah, 30Ah i 35Ah. Wynajem: 50–130 zł/tydz.; zakup: 1200–2000 PLN.
-
-P: Czy można wynająć baterię bez roweru?
-O: Tak, minimum 1 tydzień, osobna umowa.
-
-P: Jaka jest gwarancja przy zakupie akumulatora?
-O: 12 miesięcy na wszystkie akumulatory.
-
-P: Jaki zasięg daje akumulator 30Ah?
-O: Około 70–90 km przy 25 km/h na płaskiej drodze.
-
-### FAQ — konwersja
-P: Czy każdy rower nadaje się do konwersji?
-O: Większość rowerów górskich i miejskich z kołami 26–29″. Ramę oceniamy indywidualnie — wyślij zdjęcie.
-
-P: Ile trwa konwersja?
-O: Montaż 1–2 dni; z uwzględnieniem doboru i dostawy komponentów — 2–4 dni od zgłoszenia do odbioru.
-
-P: Czy trzeba rejestrować e-bike w Polsce?
-O: Do 250 W i 25 km/h — bez rejestracji. Mocniejsze instalacje — to kwestia oddzielna.
-
-P: Jaki zasięg po konwersji?
-O: Z akumulatorem 30Ah na płaskim terenie — 70–90 km przy średniej prędkości.
+## Wynajem i sprzedaż baterii 48 V we Wrocławiu
+https://evola-bikes.com/pl/batteries
+Baterie 48 V do rowerów elektrycznych we Wrocławiu. Pojemność 22–35 Ah. Wynajem od 50 zł tygodniowo, zakup od 1200 zł z gwarancją na 12 miesięcy.
+Wynajem 48 V / 22–35 Ah
+Sprzedaż 36–72 V / 15–35 Ah
+Montaż na zamówienie w dowolnej obudowie
+Rabaty na zamówienia hurtowe
+Rok gwarancji
+Podane ceny dotyczą baterii 48 V z ogniwami 21700 M58T oraz Smart BMS z Bluetooth.
+
+### 48 V · 22Ah
+Wynajem / tydz. — 50 zł / tydz. · Zakup — 1200 PLN
+Lekki dodatkowy akumulator na 3–4 godziny pracy. Idealny jako drugi do głównego. 48V, ogniwa 21700.
+
+### 48 V · 25Ah
+Wynajem / tydz. — 70 zł / tydz. · Zakup — 1500 PLN
+Do jazdy po mieście. Około 4–5 godzin pracy przy umiarkowanym obciążeniu.
+
+### 48 V · 30Ah
+Wynajem / tydz. — 90 zł / tydz. · Zakup — 1600 PLN
+Na trasy kurierskie. Na płaskiej drodze przy średniej prędkości 25 km/h zasięg wynosi około 70–90 km.
+
+### 48 V · 35Ah
+Wynajem / tydz. — 130 zł / tydz. · Zakup — 2000 PLN
+Na dłuższe trasy z ładunkiem. Czas pracy zależy od masy, terenu i trybu wspomagania.
+
+* Przy średniej prędkości 25 km/h na płaskiej drodze. Zależy od masy ładunku, terenu i trybu wspomagania.
+### Hurtowy zakup akumulatorów
+Oferujemy rabaty na zamówienia hurtowe. Podaj na Telegramie liczbę sztuk, napięcie, pojemność i typ obudowy. Przygotujemy wycenę i podamy termin realizacji.
+
+### Jakie pojemności są dostępne do wynajmu i zakupu?
+Dostępne są cztery warianty: 22Ah, 25Ah, 30Ah i 35Ah — wszystkie 48V, ogniwa 21700 M58T, Smart BMS. Wynajem od 50 do 130 zł/tydzień, zakup od 1200 do 2000 PLN z gwarancją 12 miesięcy.
+
+### Czy można wynająć akumulator bez roweru?
+Tak. Akumulator do roweru elektrycznego można wynająć osobno — bez roweru. Minimalny okres to 1 tydzień, podpisywana jest osobna umowa. Dobre rozwiązanie, jeśli masz już własny e-bike.
+
+### Co obejmuje serwis przy wynajmie akumulatora?
+Obsługa techniczna akumulatora — diagnostyka, sprawdzenie ogniw, styków i BMS — jest wliczona w cenę wynajmu. Planowy serwis 2 razy w tygodniu, awaryjny na żądanie bez dodatkowych opłat.
+
+### Jaka jest gwarancja przy zakupie akumulatora do roweru elektrycznego?
+Na wszystkie akumulatory kupione u nas obowiązuje gwarancja 12 miesięcy. Jeśli w tym czasie pojawi się problem — wymienimy lub naprawimy na nasz koszt.
+
+### Jaki jest minimalny okres wynajmu akumulatora?
+Minimalny okres wynajmu to 1 tydzień. Później przedłużasz tydzień po tygodniu bez ograniczeń i bez kar umownych.
+
+### Jaki zasięg daje akumulator 48V 30Ah?
+Przy średniej prędkości 25 km/h na płaskiej drodze akumulator 30Ah daje około 70–90 km zasięgu. Przy ładunku 20–30 kg i podjeździe należy liczyć na 50–65 km. Zależy od terenu, obciążenia i poziomu wspomagania.
+
+## Naprawa i regeneracja baterii do e-bike’ów we Wrocławiu
+https://evola-bikes.com/pl/serwis-baterii
+Serwis baterii e-bike we Wrocławiu. Diagnostyka od 50 zł, balansowanie 120 zł, wymiana sekcji 300 zł, wymiana BMS od 200 zł.
+Sprawdzamy pojemność ogniw, BMS i styki. Ustalamy koszt naprawy przed rozpoczęciem prac.
+Czas naprawy — 1–5 dni roboczych · Gwarancja — 3 miesiące
+
+### Diagnostyka akumulatora — od 50 zł
+Mierzymy pojemność każdego ogniwa, sprawdzamy BMS i złącza. Dowiesz się, co jest uszkodzone i ile kosztuje naprawa — zanim zdecydujesz.
+
+### Balansowanie ogniw — 120 zł
+Wyrównujemy poziom naładowania sekcji, gdy różnice między nimi powodują przedwczesne wyłączanie baterii.
+
+### Wymiana jednej sekcji ogniw — 300 zł
+Jeśli jedna sekcja straciła pojemność, sprawdzamy, czy można wymienić tylko ją.
+
+### Wymiana BMS — od 200 zł
+Gdy bateria się nie ładuje, sprawdzamy BMS, złącza i ogniwa. Wymieniamy płytkę po potwierdzeniu usterki.
+
+### Wymiana ogniw 18650 / 21700 — 200–600 zł
+Wymieniamy zużyte lub uszkodzone ogniwa 18650 lub 21700 i sprawdzamy pojemność baterii.
+
+### Regeneracja akumulatora — od 300 zł
+Podczas regeneracji wymieniamy zużyte ogniwa, sprawdzamy BMS i mierzymy końcową pojemność. Zachowujemy sprawną obudowę.
+
+### Naprawa w 4 krokach
+1. Przynieś akumulator — Opisz problem na Telegramie lub przynieś baterię do warsztatu przy ul. Tarnogajskiej 37.
+2. Diagnostyka od 50 zł — Sprawdzamy pojemność ogniw, BMS i styki.
+3. Wycena i zgoda — Ustalamy koszt naprawy przed rozpoczęciem prac.
+4. Naprawa i gwarancja — Naprawiamy, testujemy i zwracamy z gwarancją 3 miesięcy. Standardowo 1–5 dni roboczych.
+
+### Dlaczego bateria wyłącza się zawsze przy tym samym poziomie naładowania?
+Jeśli bateria wyłącza się na przykład przy 30%, przyczyną może być nierówny poziom naładowania sekcji. Balansowanie kosztuje 120 zł. Jeśli jedna sekcja straciła pojemność, jej wymiana kosztuje 300 zł.
+
+### Kiedy naprawa akumulatora przestaje się opłacać?
+Jeśli uszkodzone są co najmniej trzy sekcje ogniw, nie zalecamy wymiany pojedynczych sekcji. Warto wtedy porównać koszt pełnej regeneracji z ceną nowego akumulatora.
+
+### Bateria roweru elektrycznego się nie ładuje. Co zrobić?
+Umów diagnostykę, która kosztuje od 50 zł. Przyczyną może być usterka układu zarządzania baterią (BMS), ładowarki lub złącza. Jeśli trzeba wymienić BMS, koszt wynosi od 200 zł.
+
+### Ile kosztuje naprawa baterii ebike?
+Diagnostyka kosztuje od 50 zł, balansowanie 120 zł, a wymiana jednej sekcji 300 zł. Wymiana BMS kosztuje od 200 zł, a pełna regeneracja od 300 zł.
+
+### Ile czasu trwa regeneracja baterii ebike?
+Diagnostyka zajmuje do 1 godziny. Naprawa BMS lub złącza — 1–2 dni robocze. Wymiana ogniw i pełna regeneracja — 3–5 dni roboczych, w zależności od dostępności ogniw.
+
+### Co to jest regeneracja baterii ebike?
+Podczas regeneracji wymieniamy zużyte ogniwa, sprawdzamy BMS i mierzymy końcową pojemność. Zachowujemy sprawną obudowę.
+
+### Po czym poznać, że bateria wymaga naprawy lub regeneracji?
+Oznaki: wyraźny spadek zasięgu o 30% lub więcej, akumulator ładuje się tylko do 80–90% i zatrzymuje, szybko się nagrzewa, BMS pokazuje błędy lub akumulator odmawia ładowania.
+
+### Jaka jest gwarancja po naprawie baterii ebike?
+Na wszystkie naprawione i zregenerowane akumulatory dajemy gwarancję 3 miesięcy. Jeśli w tym czasie pojawi się ten sam problem — naprawiamy na nasz koszt.
+
+## Konwersja roweru na elektryczny we Wrocławiu
+https://evola-bikes.com/pl/conversion
+Konwersja roweru we Wrocławiu od 1200 zł. Silnik centralny lub w piaście, bateria do 35 Ah. Gwarancja na 12 miesięcy i bezpłatna konsultacja.
+Dobierzemy silnik, sterownik i baterię do budżetu i tras, od jazdy po mieście po dostawy kurierskie.
+### Kalkulator konwersji
+https://evola-bikes.com/pl/conversion#conversion-calculator
+Zestaw z montażem · Bateria płatna osobno
+Lite · 36 V · 250 W — 1200 zł
+Base · 48 V · 500 W — 1500 zł
+- Base + 22Ah — 2700 zł
+- Base + 25Ah — 3000 zł
+- Base + 30Ah — 3100 zł
+- Base + 35Ah — 3500 zł
+Turbo · 48 V · 1000–1500 W — 1600 zł
+- Turbo + 22Ah — 2800 zł
+- Turbo + 25Ah — 3100 zł
+- Turbo + 30Ah — 3200 zł
+- Turbo + 35Ah — 3600 zł
+O inne konfiguracje i ceny baterii 36 V zapytaj na Telegramie.
+
+### Konwersja roweru — od 1200 zł
+Montujemy napęd elektryczny na Twoim rowerze. Dobieramy silnik, akumulator i kontroler do zadań — miasto, praca kurierska, teren.
+Napęd centralny Mid Drive · Silnik w piaście Hub Motor · Bateria płatna osobno · Indywidualny dobór komponentów
+
+### Rower na zamówienie — wycena indywidualna
+Nie masz własnego roweru? Zbudujemy go od podstaw — klasyczny lub elektryczny, dopasowany do budżetu.
+Dobór ramy i komponentów · Klasyczny lub elektryczny · Każdy budżet · Pełny montaż pod klucz
+
+### Budowa akumulatorów — od 1200 zł
+Budujemy akumulatory na zamówienie: ogniwa 18650 i 21700, pojemność od 10 do 50Ah, w obudowie lub torbie.
+Ogniwa 18650 i 21700 M58T · W obudowie lub torbie · Od 10 do 50Ah · Smart BMS w komplecie
+
+### Naprawa i regeneracja baterii e-bike — Diagnostyka od 50 zł
+Diagnozujemy i naprawiamy akumulatory do każdego e-bike. Naprawa i regeneracja baterii ebike: wymiana ogniw, naprawa BMS, przywrócenie pojemności.
+Diagnostyka pojemności i ogniw · Wymiana ogniw 18650 / 21700 · Naprawa i wymiana BMS · Każda marka i format
+
+### Typy napędów
+Mid Drive (napęd centralny)
+Silnik w suporcie. Najlepsza opcja dla terenu i długich tras — pracuje przez układ napędowy roweru, zachowuje moment obrotowy na podjazdach.
+Hub Motor (silnik w piaście)
+Silnik w piaście tylnego lub przedniego koła. Niezawodny, cichy i tańszy — idealny do jazdy po mieście.
+
+### Który rower się nadaje
+Do konwersji nadaje się większość rowerów górskich, miejskich i crossowych. Główne wymagania:
+- Koła od 26″ do 29″
+- Rama stalowa lub aluminiowa
+- Hamulce tarczowe (zalecane)
+- Sprawne koła jezdne
+
+### Proces konwersji
+1. Konsultacja — Omawiamy zadania, oglądamy rower, dobieramy komponenty. Bezpłatnie i bez zobowiązań.
+2. Kompletacja — Zamawiamy odpowiednie komponenty do Twojego roweru i budżetu. Zwykle 1–3 dni.
+3. Montaż — Montujemy silnik, akumulator, kontroler i wyświetlacz. Montaż zajmuje 1–2 dni.
+4. Test i odbiór — Testujemy w ruchu, konfigurujemy moc i oddajemy z gwarancją 12 miesięcy.
+Gwarancja na wszystkie wykonane prace i zamontowane komponenty. Problem w terminie — naprawiamy na nasz koszt.
+Akumulatory, które zbudowaliśmy, serwisujemy bezpłatnie przez cały okres ich życia.
+
+### Nasze realizacje
+Giant NRS · Full suspension · 30 Ah
+Wheeler · Hardtail 26″ · 1000 W
+Rockrider · Hardtail 27.5″ · 30 Ah
+https://evola-bikes.com/pl/conversion#works
+
+### Czy każdy rower nadaje się do konwersji?
+Nadaje się większość rowerów górskich i miejskich z kołami 26–29″. Ramę oceniamy indywidualnie — wyślij zdjęcie, powiemy szczerze.
+
+### Ile trwa konwersja?
+Sam montaż zajmuje 1–2 dni. Z uwzględnieniem doboru i dostawy komponentów — 2–4 dni od zgłoszenia do odbioru.
+
+### Jaki napęd spełnia polskie wymagania dla roweru?
+Napęd pomocniczy musi uruchamiać się pod naciskiem na pedały. Napięcie zasilania nie może przekraczać 48 V, a znamionowa moc ciągła 250 W. Moc stopniowo maleje i spada do zera po przekroczeniu 25 km/h.
+
+### Jaki zasięg po konwersji?
+Z akumulatorem 30Ah na płaskim terenie — 70–90 km przy średniej prędkości. Z ładunkiem 20–30 kg na trasie z podjazdem — 50–65 km.
+
+### Czy można zamontować napęd na ramie karbonowej?
+Karbon wymaga indywidualnej oceny — zależy od modelu i miejsca montażu. Wyślij zdjęcie, ocenimy.
+
+# EN
+
+## Evola Bikes · Tarnogajska 37
+https://evola-bikes.com/main?lang=en
+Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
+Prices are in PLN. Weekly bike prices include the selected battery. Standalone battery rental is priced separately. The deposit and rack installation are excluded from weekly prices.
+
+### Where is Evola Bikes in Wrocław?
+Our shop and workshop are at Tarnogajska 37 in Wrocław. We are open Monday to Saturday from 9:00 to 20:00.
+
+### Can I rent just a battery?
+Yes. We rent 48 V batteries in 22, 25, 30 and 35 Ah capacities separately.
+
+### How long does a conversion take?
+Fitting an electric drive at Evola Bikes usually takes 2–4 days.
+
+### What information do you need to match a battery?
+We need a photo of the mount, the voltage and the capacity in amp-hours. We sell batteries from 36 to 72 V.
+
+## Electric bike rental in Wrocław
+https://evola-bikes.com/en
+Rent an e-bike in Wrocław from 200 zł a week. Hardtail and full-suspension bikes with 20–35 Ah batteries. Twice-weekly servicing included.
+Reliable e-bikes built for busy delivery shifts with Glovo, Uber Eats, Wolt and Bolt Food.
+Bags and gloves available
+
+### Weekly rental
+Hardtail · Range 50–100 km · Phone mount, lock, lights and kickstand
+- Hardtail + 20 Ah — 200 zł / wk
+- Hardtail + 25 Ah — 210 zł / wk
+- Hardtail + 30 Ah — 220 zł / wk
+- Hardtail + 35 Ah — 250 zł / wk
+Full suspension · Range 50–100 km · Phone mount, lock, lights and kickstand
+- Full suspension + 20 Ah — 230 zł / wk
+- Full suspension + 25 Ah — 240 zł / wk
+- Full suspension + 30 Ah — 250 zł / wk
+- Full suspension + 35 Ah — 280 zł / wk
+Rear rack for your delivery bag — 100 zł one-time fee
+We can fit a rear rack on request so you don’t have to carry your bag on your back.
+If your bike breaks down, we can provide a replacement during repairs, subject to availability.
+Pick up in 15 minutes. Sign the agreement and collect your bike.
+
+### Getting started
+Message or call us → Come and see the bike → Sign the agreement and collect your bike
+
+### Is a deposit required?
+Yes. The deposit depends on the model and is usually 200–310 zł. We refund it in full when you return the bike.
+
+### What does free twice-weekly service include?
+Brake pad adjustment and replacement, chain lubrication and tensioning, tyre pressure checks, replacement of worn inner tubes and electrical diagnostics.
+
+### What documents do I need?
+Bring your passport or residence card (ID) and an active Polish phone number.
+
+### Can I buy the bike after renting it?
+Yes, we offer a rent-to-own plan. Call or message us on Telegram to discuss terms.
+
+## 48 V e-bike battery rental and sales in Wrocław
+https://evola-bikes.com/en/batteries
+48 V e-bike batteries in Wrocław, 22–35 Ah. Rent from 50 zł a week or buy from 1,200 zł with a 12-month warranty.
+Rental 48 V / 22–35 Ah
+For sale 36–72 V / 15–35 Ah
+Custom builds in any enclosure
+Discounts on wholesale orders
+1-year warranty
+Prices below cover 48 V packs with 21700 M58T cells and a Bluetooth Smart BMS.
+
+### 48 V · 22Ah
+Rent / week — 50 zl / week · Purchase — 1200 PLN
+A lightweight add-on battery for 3–4 hours of riding. Works well as a second alongside your main one. 48V, 21700 cells.
+
+### 48 V · 25Ah
+Rent / week — 70 zl / week · Purchase — 1500 PLN
+For city rides. Around 4–5 hours of use under moderate load.
+
+### 48 V · 30Ah
+Rent / week — 90 zl / week · Purchase — 1600 PLN
+For delivery routes. Expect around 70–90 km on flat roads at an average speed of 25 km/h.
+
+### 48 V · 35Ah
+Rent / week — 130 zl / week · Purchase — 2000 PLN
+For longer routes with cargo. Riding time depends on weight, terrain and assist level.
+
+* At average speed of 25 km/h on flat road. Actual range depends on load, terrain, and assist level.
+### Wholesale battery orders
+We offer discounts on bulk orders. Send us the quantity, voltage, capacity and case type on Telegram for a quote and estimated lead time.
+
+### What capacities are available to rent and buy?
+Four options are available: 22Ah, 25Ah, 30Ah, and 35Ah — all 48V, 21700 M58T cells, Smart BMS. Weekly rental rates run from 50 to 130 zl; purchase prices from 1200 to 2000 PLN with a 12-month warranty.
+
+### Can I rent a battery without renting a bike?
+Yes. An e-bike battery can be rented on its own, without a bike rental. The minimum period is 1 week and a separate agreement is signed. A good option if you already own your own e-bike.
+
+### What does service include with battery rental?
+Battery maintenance — diagnostics, cell inspection, connector check, and BMS check — is included in the rental price. Scheduled service twice a week; unscheduled service on request at no extra charge.
+
+### What warranty do I get when buying an e-bike battery?
+All batteries purchased from us carry a 12-month warranty. If any issue arises within the warranty period, we will replace or repair it at our cost.
+
+### What is the minimum battery rental period?
+The minimum rental period is 1 week. After that you extend week by week with no upper limit and no penalties.
+
+### What range does a 48V 30Ah battery give?
+At an average speed of 25 km/h on flat road, a 30Ah battery covers roughly 70–90 km. With a 20–30 kg load on hilly terrain, expect 50–65 km. Actual range depends on terrain, load, and assist level.
+
+## E-bike battery repair and reconditioning in Wrocław
+https://evola-bikes.com/en/serwis-baterii
+E-bike battery repair in Wrocław. Diagnostics from 50 zł, balancing 120 zł, cell group replacement 300 zł and BMS replacement from 200 zł.
+We check cell capacity, the BMS and the contacts. We agree on the repair price before work begins.
+Repair time — 1–5 business days · Warranty — 3 months
+
+### Battery diagnostics — from 50 zł
+We measure cell capacity and voltage, check the BMS and connectors. You will know exactly what is damaged and the repair cost — before deciding.
+
+### Cell balancing — 120 zł
+We balance the cell groups when uneven charge causes the battery to cut out early.
+
+### Single cell group replacement — 300 zł
+If one group has lost capacity, we check whether it can be replaced separately.
+
+### BMS replacement — from 200 zł
+If the battery will not charge, we check the BMS, connectors and cells before replacing the board.
+
+### 18650 / 21700 cell replacement — 200–600 zł
+We replace worn or damaged 18650 or 21700 cells and check battery capacity.
+
+### Battery reconditioning — from 300 zł
+We replace worn cells, check the BMS and measure the final capacity. We reuse the case if it is in good condition.
+
+### Repair in 4 steps
+1. Bring in your battery — Describe the issue on Telegram or bring the battery to our workshop at Tarnogajska 37.
+2. Diagnostics from 50 zł — We check cell capacity, the BMS and the contacts.
+3. Quote and decision — We agree on the repair price before work begins.
+4. Repair and warranty — We repair, test, and return with a 3-month warranty. Typically 1–5 business days.
+
+### Why does my battery cut out at the same charge level every time?
+If the battery always cuts out at 30%, for example, the cell groups may be out of balance. Balancing costs 120 zł. If one group has lost capacity, replacing it costs 300 zł.
+
+### When is a battery no longer worth repairing?
+If three or more cell groups have failed, we advise against replacing them individually. We recommend comparing the cost of a full rebuild with the price of a new battery.
+
+### My e-bike battery will not charge. What should I do?
+Book a diagnostic check starting at 50 zł. A faulty battery management system (BMS) is one possible cause, as are charger or connector faults. If the BMS needs replacing, the price starts at 200 zł.
+
+### How much does e-bike battery repair cost?
+Diagnostics start at 50 zł, balancing costs 120 zł and replacing one cell group costs 300 zł. BMS replacement starts at 200 zł and full reconditioning at 300 zł.
+
+### How long does e-bike battery reconditioning take?
+Diagnostics take up to 1 hour. BMS or connector repair — 1–2 business days. Cell replacement and full reconditioning — 3–5 business days depending on cell availability.
+
+### What is e-bike battery reconditioning?
+We replace worn cells, check the BMS and measure the final capacity. We reuse the case if it is in good condition.
+
+### How do I know if my battery needs repair or reconditioning?
+Signs include: a clear range drop of 30% or more, the battery only charges to 80–90%, it heats up quickly, the BMS shows errors, or the battery refuses to charge.
+
+### What warranty do I get after e-bike battery repair?
+All repaired and reconditioned batteries come with a 3-month warranty. If the same issue appears within that period — we fix it at no charge.
+
+## Convert your bike to electric in Wrocław
+https://evola-bikes.com/en/conversion
+E-bike conversion in Wrocław from 1200 zł. Mid-drive or hub motor, battery up to 35 Ah, 12-month warranty and a free consultation.
+We match the motor, controller and battery to your budget and routes, from city rides to delivery shifts.
+### Conversion calculator
+https://evola-bikes.com/en/conversion#conversion-calculator
+Kit with installation · Battery sold separately
+Lite · 36 V · 250 W — 1200 zł
+Base · 48 V · 500 W — 1500 zł
+- Base + 22Ah — 2700 zł
+- Base + 25Ah — 3000 zł
+- Base + 30Ah — 3100 zł
+- Base + 35Ah — 3500 zł
+Turbo · 48 V · 1000–1500 W — 1600 zł
+- Turbo + 22Ah — 2800 zł
+- Turbo + 25Ah — 3100 zł
+- Turbo + 30Ah — 3200 zł
+- Turbo + 35Ah — 3600 zł
+Message us on Telegram for other configurations and 36 V battery prices.
+
+### Bike conversion — from 1200 zł
+We install an electric drivetrain on your bike. We select motor, battery and controller for your use case — city, courier work, trail.
+Mid Drive central motor · Hub Motor in wheel · Battery sold separately · Individual component selection
+
+### Custom-built bike — quote on request
+No bike of your own? We build one from scratch — classic or electric, matched to your budget.
+Frame and component selection · Classic or electric · Any budget · Full turnkey assembly
+
+### Custom battery building — from 1200 zł
+We build custom batteries: 18650 and 21700 cells, any capacity from 10 to 50Ah, in a case or bag.
+18650 and 21700 M58T cells · In case or nylon bag · From 10 to 50Ah · Smart BMS included
+
+### E-bike battery repair and reconditioning — Diagnostics from 50 zł
+We diagnose and repair batteries for any e-bike. E-bike battery repair and reconditioning: cell replacement, BMS repair, capacity restoration.
+Capacity and cell diagnostics · Cell replacement 18650 / 21700 · BMS repair and replacement · Any brand and format
+
+### Drive types
+Mid Drive (central motor)
+Motor in the bottom bracket. Best for hilly terrain and long routes — runs through the bike drivetrain, maintains torque on climbs.
+Hub Motor (in-wheel)
+Motor in the rear or front hub. Reliable, quiet, and lower cost — great for flat city riding.
+
+### Which bikes qualify
+Most mountain, city, and hybrid bikes are suitable for conversion. Key requirements:
+- Wheels 26″ to 29″
+- Steel or aluminium frame
+- Disc brakes (recommended)
+- Sound wheels and drivetrain
+
+### Conversion process
+1. Consultation — We discuss your needs, inspect the bike, pick components. Free and no obligation.
+2. Parts sourcing — We order the right components for your bike and budget. Usually 1–3 days.
+3. Installation — We mount the motor, battery, controller and display. Assembly takes 1–2 days.
+4. Test and handover — We test it on the road, tune the power, and hand it over with a 12-month warranty.
+We warranty all work performed and components installed. Problem within warranty — we fix it at our cost.
+Batteries we build are serviced free of charge for their entire lifetime.
+
+### Our work
+Giant NRS · Full suspension · 30 Ah
+Wheeler · Hardtail 26″ · 1000 W
+Rockrider · Hardtail 27.5″ · 30 Ah
+https://evola-bikes.com/en/conversion#works
+
+### Does every bike qualify for conversion?
+Most mountain and city bikes with 26–29″ wheels qualify. We assess frames individually — send a photo and we will be honest.
+
+### How long does a conversion take?
+Assembly itself takes 1–2 days. Including component sourcing and delivery — 2–4 days from enquiry to pickup.
+
+### What are the Polish requirements for a bicycle’s electric assist?
+Pedalling must activate the assist. Supply voltage must not exceed 48 V and continuous rated power must not exceed 250 W. Assistance must taper off and reach zero above 25 km/h.
+
+### What range will I get after conversion?
+With a 30Ah battery on flat road — 70–90 km at average speed. With 20–30 kg load on a hilly route — 50–65 km.
+
+### Can you convert a carbon frame?
+Carbon requires individual assessment depending on the model and mounting points. Send a photo and we will evaluate it.
+
+## Блог на русском языке
+[Все статьи](https://evola-bikes.com/blog)
+[Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)
