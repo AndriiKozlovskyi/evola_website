@@ -297,6 +297,10 @@ useHead({
           <a :href="'tel:' + tel">{{ phone }}</a>
           <a :href="telegram" class="text-brand-accent">{{ labels.telegram }}</a>
           <small class="font-normal text-neutral-400">{{ copyright }}</small>
+          <a href="https://evolatec.pl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 rounded-xl border border-brand-accent/30 bg-brand-accent/10 px-4 py-2.5 text-left text-white transition-colors hover:border-brand-accent/60 hover:bg-brand-accent/15">
+            <img src="https://evolatec.pl/.netlify/images?w=96&amp;h=96&amp;q=80&amp;url=%2Flogo.webp" alt="Evolatec logo" width="36" height="36" loading="lazy" class="h-9 w-9 rounded-lg object-contain" />
+            <span><span class="block text-[10px] font-medium uppercase text-neutral-400">Powered by</span><span class="block text-base font-bold text-brand-accent">EvolaTec</span></span>
+          </a>
         </div>
       </div>
     </footer>
