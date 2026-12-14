@@ -279,30 +279,6 @@ useHead({
         </div>
       </section>
     </main>
-    <footer class="border-t border-white/10 bg-[#100e0f] px-6">
-      <div class="mx-auto grid max-w-7xl gap-6 py-10 md:grid-cols-3">
-        <div>
-          <NuxtLink :to="mainPath(lang)" class="flex items-center gap-2 text-lg font-extrabold uppercase italic tracking-wider">
-          <img src="/evola.svg" alt="" width="36" height="36" />
-          <span>{{ brand.split(' ')[0] }} <span class="text-brand-accent">{{ brand.split(' ')[1] }}</span></span>
-        </NuxtLink>
-          <a :href="map" class="mt-4 block text-sm hover:underline">{{ address }}</a>
-          <p class="mt-1 text-sm text-neutral-400">{{ hours }}</p>
-        </div>
-        <nav :aria-label="brand" class="flex flex-col items-start gap-3 md:justify-self-center">
-          <NuxtLink v-for="service in services" :key="service.path" :to="service.path" class="hover:text-brand-accent">{{ service.name }}</NuxtLink>
-          <NuxtLink :to="bikeServicePath" class="hover:text-brand-accent">{{ serviceLabels[0] }}</NuxtLink>
-        </nav>
-        <div class="flex flex-col gap-3 font-semibold md:items-end">
-          <a :href="'tel:' + tel">{{ phone }}</a>
-          <a :href="telegram" class="text-brand-accent">{{ labels.telegram }}</a>
-          <small class="font-normal text-neutral-400">{{ copyright }}</small>
-          <a href="https://evolatec.pl" target="_blank" rel="noopener noreferrer" class="inline-flex w-[168px] shrink-0 items-center gap-3 rounded-xl border border-brand-accent/30 bg-brand-accent/10 px-4 py-2.5 text-left text-white transition-colors hover:border-brand-accent/60 hover:bg-brand-accent/15">
-            <img src="https://evolatec.pl/.netlify/images?w=96&amp;h=96&amp;q=80&amp;url=%2Flogo.webp" alt="Evolatec logo" width="36" height="36" loading="lazy" class="h-9 w-9 shrink-0 rounded-lg object-contain" />
-            <span class="whitespace-nowrap"><span class="block text-[10px] font-medium uppercase text-neutral-400">Powered by</span><span class="block text-base font-bold text-brand-accent">Evolatec</span></span>
-          </a>
-        </div>
-      </div>
-    </footer>
+    <Footer :language="lang" standalone />
   </div>
 </template>

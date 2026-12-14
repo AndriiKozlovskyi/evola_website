@@ -4,7 +4,7 @@
     <main class="flex-1 flex flex-col items-center px-6 pt-14 pb-24">
       <slot />
     </main>
-    <HomeFooter />
+    <Footer />
     <HomeFloatingCall />
   </div>
 </template>
