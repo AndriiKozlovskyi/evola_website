@@ -69,9 +69,9 @@
       <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
         <p class="text-xs text-[#566a7f]">{{ $t('footer.copyright', { year: new Date().getFullYear() }) }}</p>
         <p class="text-xs text-[#566a7f]">{{ $t('footer.builtIn') }}</p>
-        <a href="https://evolatec.pl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 rounded-xl border border-brand-accent/30 bg-brand-accent/10 px-4 py-2.5 text-sm text-white transition-colors hover:border-brand-accent/60 hover:bg-brand-accent/15">
-          <img src="https://evolatec.pl/.netlify/images?w=96&h=96&q=80&url=%2Flogo.webp" alt="Evolatec logo" width="36" height="36" loading="lazy" class="h-9 w-9 rounded-lg object-contain" />
-          <span class="text-left"><span class="block text-[10px] font-medium uppercase text-neutral-400">Powered by</span><span class="block text-base font-bold text-brand-accent">Evolatec</span></span>
+        <a href="https://evolatec.pl" target="_blank" rel="noopener noreferrer" class="inline-flex w-[168px] shrink-0 items-center gap-3 rounded-xl border border-brand-accent/30 bg-brand-accent/10 px-4 py-2.5 text-sm text-white transition-colors hover:border-brand-accent/60 hover:bg-brand-accent/15">
+          <img src="https://evolatec.pl/.netlify/images?w=96&h=96&q=80&url=%2Flogo.webp" alt="Evolatec logo" width="36" height="36" loading="lazy" class="h-9 w-9 shrink-0 rounded-lg object-contain" />
+          <span class="text-left whitespace-nowrap"><span class="block text-[10px] font-medium uppercase text-neutral-400">Powered by</span><span class="block text-base font-bold text-brand-accent">Evolatec</span></span>
         </a>
       </div>
 
