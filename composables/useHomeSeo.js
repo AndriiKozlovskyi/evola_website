@@ -19,7 +19,7 @@ export function useHomeSeo() {
         name: 'Evola Bikes',
         url: 'https://evola-bikes.com',
         image: 'https://evola-bikes.com/assets/kross-hero.webp',
-        telephone: '+48789711631',
+        telephone: '+48718808378',
         email: 'evolateam@gmail.com',
         areaServed: 'Wrocław',
         sameAs: ['https://t.me/evola_manager', 'https://www.facebook.com/profile.php?id=61572740802927'],

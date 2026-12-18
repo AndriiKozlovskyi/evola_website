@@ -5,9 +5,15 @@ const localePath = useLocalePath()
 const copy = (key: string) => t('bikeService.' + key)
 const site = 'https://evola-bikes.com'
 const url = computed(() => site + localePath('/serwis-rowerow-elektrycznych'))
-const photo = { src: '/assets/kross-hero.webp', altKey: 'home.bikePhoto', width: 1448, height: 1086 }
+const photo = { src: '/assets/ebike-repair.webp', altKey: 'bikeService.photo', width: 1448, height: 1086 }
 const features = ['electrics', 'mechanics', 'quote']
 const questions = ['cost', 'time']
+const locations = [
+  { address: 'Tarnogajska 37', building: 'Tarnogajska 37', lat: 51.0798, lng: 17.0623 },
+  { address: 'Stefana Drzewieckiego 24', building: 'Stefana Drzewieckiego 24', lat: 51.1258, lng: 16.9694 },
+]
+const mapLink = (street: string) =>
+  'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(street + ', Wrocław, Polska')
 const repairs = [
   { key: 'assist', icon: 'M13 2 4 14h7l-1 8 10-13h-7z' },
   { key: 'display', icon: 'M3 4h18v13H3zM8 21h8m-4-4v4M7 12l3-3 3 3 4-5' },
@@ -32,7 +38,7 @@ useHead(() => ({
       '@context': 'https://schema.org', '@type': 'Service', url: url.value,
       name: copy('title'), description: copy('summary'), areaServed: 'Wrocław',
       provider: {
-        '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
+        '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48718808378',
         image: site + photo.src,
       },
     }),
@@ -44,6 +50,11 @@ useHead(() => ({
   <div class="contents">
     <HomeHero section-id="bike-service" badge-key="bikeService.link" title-key="bikeService.title"
       :features="features.map(copy)" :image="photo" />
+    <NuxtLink :to="localePath('/evola-rescue')" class="mt-6 w-full max-w-6xl rounded-2xl border border-brand-accent/40 bg-brand-surface p-6 hover:border-brand-accent">
+      <span class="flex items-center justify-between font-bold text-brand-accent">Evola Rescue 24/7 <UiArrow /></span>
+      <h2 class="mt-2 text-xl font-bold">{{ t('rescue.title') }}</h2>
+      <p class="mt-2 leading-relaxed text-neutral-300">{{ t('rescue.intro') }}</p>
+    </NuxtLink>
     <section class="w-full max-w-6xl py-12">
       <div class="mx-auto mb-8 max-w-2xl text-center">
         <h2 class="section-title">{{ copy('heading') }}</h2>
@@ -67,7 +78,35 @@ useHead(() => ({
         <span class="text-brand-accent">{{ t('batteriesService.link') }} <UiArrow /></span>
       </NuxtLink>
     </section>
-    <section class="w-full max-w-6xl py-6">
+    <section id="express" class="w-full max-w-6xl py-6">
+      <h2 class="section-title">{{ copy('locations') }}</h2>
+      <div class="mt-5 max-w-3xl">
+        <h3 class="text-lg font-semibold">{{ copy('nearby') }}</h3>
+        <p class="mt-2 leading-relaxed">{{ copy('booking') }}</p>
+        <div class="my-4 flex flex-col gap-3 text-center text-sm font-bold sm:flex-row">
+          <a href="tel:+48718808378" class="rounded-xl bg-brand-accent px-6 py-3.5 hover:bg-brand-accentHover">{{ t('home.call') }}</a>
+          <a href="https://t.me/evola_manager" class="rounded-xl border border-white/20 px-6 py-3.5 hover:border-brand-accent">{{ t('home.telegram') }}</a>
+        </div>
+        <p class="leading-relaxed text-neutral-300">{{ copy('quickRepair') }}</p>
+      </div>
+      <p class="mt-3 max-w-3xl leading-relaxed text-neutral-300">
+        {{ copy('mobileRepair') }}
+        <NuxtLink :to="localePath('/evola-rescue')" class="inline-flex items-center gap-1 font-semibold text-brand-accent hover:underline">
+          Evola Rescue 24/7 <UiArrow />
+        </NuxtLink>
+      </p>
+      <RepairMap :locations="locations" />
+      <div class="mt-3 mb-6 grid gap-4 md:grid-cols-2">
+        <a v-for="({ address, building }, index) in locations" :key="address" :href="mapLink(building)" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-between rounded-2xl border border-white/10 bg-brand-surface p-5 hover:border-brand-accent">
+          <span class="flex items-center gap-3">
+            <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-accent font-bold">{{ index + 1 }}</span>
+            <span><strong>ul. {{ address }}</strong><br><span class="text-sm text-neutral-300">{{ copy('landmark') }} · Google Maps</span></span>
+          </span>
+          <span class="text-brand-accent"><UiArrow /></span>
+        </a>
+      </div>
+      <p class="mb-10 text-sm text-neutral-400">{{ copy('longerRepair') }}</p>
       <div>
         <h2 class="section-title">{{ copy('visit') }}</h2>
         <p class="mt-4 leading-relaxed text-neutral-300">{{ copy('visitText') }}</p>

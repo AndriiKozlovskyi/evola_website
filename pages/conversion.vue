@@ -330,7 +330,7 @@ useHead(() => ({
       '@type': 'Service', name: t('conversionPage.heroTitle'), description: seoMeta.value.description,
       url: 'https://evola-bikes.com' + localePath('/conversion'),
       provider: {
-        '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
+        '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48718808378',
       },
       offers: [
         ...conversionKits.map(kit => ({

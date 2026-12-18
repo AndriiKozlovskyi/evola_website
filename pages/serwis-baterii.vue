@@ -33,7 +33,7 @@ useHead(() => ({
     innerHTML: JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Service', url: url.value,
       name: copy('heroTitle'), description: copy('metaDescription'), areaServed: 'Wrocław',
-      provider: { '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48789711631',
+      provider: { '@type': 'LocalBusiness', name: 'Evola Bikes', telephone: '+48718808378',
       },
       offers: repairs.value.map(r => ({
         '@type': 'Offer', name: copy(r.key + '.title'),

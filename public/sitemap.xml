@@ -55,24 +55,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/batteries"/>
   </url>
   <url>
-    <loc>https://evola-bikes.com/conversion</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
-  </url>
-  <url>
-    <loc>https://evola-bikes.com/pl/conversion</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
-  </url>
-  <url>
-    <loc>https://evola-bikes.com/en/conversion</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
-  </url>
-  <url>
     <loc>https://evola-bikes.com/serwis-baterii</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-baterii"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-baterii"/>
@@ -91,6 +73,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-baterii"/>
   </url>
   <url>
+    <loc>https://evola-bikes.com/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/conversion</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/conversion"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/conversion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/conversion"/>
+  </url>
+  <url>
     <loc>https://evola-bikes.com/serwis-rowerow-elektrycznych</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-rowerow-elektrycznych"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-rowerow-elektrycznych"/>
@@ -107,6 +107,24 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/serwis-rowerow-elektrycznych"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/serwis-rowerow-elektrycznych"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/serwis-rowerow-elektrycznych"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/evola-rescue</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/evola-rescue"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/pl/evola-rescue</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/evola-rescue"/>
+  </url>
+  <url>
+    <loc>https://evola-bikes.com/en/evola-rescue</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://evola-bikes.com/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://evola-bikes.com/pl/evola-rescue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evola-bikes.com/en/evola-rescue"/>
   </url>
   <url><loc>https://evola-bikes.com/blog</loc></url>
   <url><loc>https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped</loc></url>

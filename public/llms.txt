@@ -1,5 +1,8 @@
 # Evola Bikes — Wrocław, Polska
-Tel. +48 789 711 631
+
+> Evola Rescue 24/7 · Wrocław · Pomoc rowerowa / Помощь на дороге / Bicycle roadside assistance
+
+Tel. +48 718 808 378
 Telegram https://t.me/evola_manager
 Facebook https://www.facebook.com/profile.php?id=61572740802927
 https://evola-bikes.com/sitemap.xml
@@ -8,6 +11,11 @@ https://evola-bikes.com/sitemap.xml
 
 ## RU
 Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
+
+- [Evola Rescue 24/7 — Помощь на дороге и перевозка велосипедов во Вроцлаве](https://evola-bikes.com/evola-rescue) — Эвакуация по Вроцлаву — от 70 zł · Выездной ремонт — от 50 zł
+- [Можно ли с электровелосипедом в автобус или трамвай во Вроцлаве?](https://evola-bikes.com/evola-rescue#mpk) — Нет. В автобусах и трамваях MPK Wrocław запрещено перевозить электровелосипеды, электросамокаты, электроскейтборды и моноколёса. Обычные велосипеды можно перевозить при соблюдении правил MPK. Села батарея по дороге с работы или на прогулке? Отправь нам геолокацию и адрес, куда нужно доехать. Заберём тебя с велосипедом на бусе. Заказывать ремонт или арендовать велосипед у нас для этого не нужно.
+- [Что делать, если велосипед сломался в пути?](https://evola-bikes.com/evola-rescue#faq) — Позвони или отправь геолокацию в Telegram. Расскажи, что случилось и куда нужно доехать. Подтвердим стоимость и время прибытия до выезда.
+- [Экспресс-ремонт велосипедов во Вроцлаве](https://evola-bikes.com/serwis-rowerow-elektrycznych#express) — Ты рядом с Tarnogajska 37 или Stefana Drzewieckiego 24? Перед выездом позвони нам или напиши в Telegram — и приезжай!
 - [Evola Bikes](https://evola-bikes.com/main?lang=ru)
 - [Аренда электровелосипедов во Вроцлаве](https://evola-bikes.com/)
 - [Аренда и продажа батарей 48 В во Вроцлаве](https://evola-bikes.com/batteries)
@@ -17,6 +25,11 @@ Evola Bikes — мастерская и прокат во Вроцлаве. Зд
 
 ## PL
 Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
+
+- [Evola Rescue 24/7 — Pomoc rowerowa i transport rowerów we Wrocławiu](https://evola-bikes.com/pl/evola-rescue) — Transport we Wrocławiu — od 70 zł · Mobilny serwis rowerowy — od 50 zł
+- [Czy można przewieźć rower elektryczny autobusem lub tramwajem we Wrocławiu?](https://evola-bikes.com/pl/evola-rescue#mpk) — Nie. W autobusach i tramwajach MPK Wrocław nie wolno przewozić rowerów, hulajnóg, deskorolek ani monocykli z napędem elektrycznym. Zwykły rower można przewieźć na warunkach określonych przez MPK. Bateria rozładowała się w drodze z pracy lub na wycieczce? Wyślij pinezkę i adres docelowy. Zabierzemy Cię busem razem z rowerem. Nie musisz zamawiać naprawy ani mieć roweru z naszej wypożyczalni.
+- [Co zrobić, gdy rower zepsuje się w trasie?](https://evola-bikes.com/pl/evola-rescue#faq) — Zadzwoń lub wyślij lokalizację na Telegramie. Powiedz, co się stało i dokąd chcesz dojechać. Przed wyjazdem potwierdzimy cenę i czas przyjazdu.
+- [Szybkie naprawy rowerów we Wrocławiu](https://evola-bikes.com/pl/serwis-rowerow-elektrycznych#express) — Jesteś w pobliżu ul. Tarnogajskiej 37 lub ul. Stefana Drzewieckiego 24? Przed wyjazdem zadzwoń do nas lub napisz na Telegramie i wpadaj!
 - [Evola Bikes](https://evola-bikes.com/main)
 - [Wynajem rowerów elektrycznych we Wrocławiu](https://evola-bikes.com/pl)
 - [Wynajem i sprzedaż baterii 48 V we Wrocławiu](https://evola-bikes.com/pl/batteries)
@@ -26,6 +39,11 @@ Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elekt
 
 ## EN
 Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
+
+- [Evola Rescue 24/7 — Roadside assistance and bike pickup in Wrocław](https://evola-bikes.com/en/evola-rescue) — Pickup in Wrocław — from 70 zł · Mobile bike repair — from 50 zł
+- [Can I take an e-bike on a bus or tram in Wrocław?](https://evola-bikes.com/en/evola-rescue#mpk) — No. MPK Wrocław buses and trams do not allow e-bikes, electric scooters, electric skateboards or electric unicycles. Conventional bikes are allowed subject to MPK rules. Battery ran out on the way home from work or during a weekend ride? Send us a map pin and your destination. We can pick you and your bike up in a van, even if you ride your own bike and don’t need a repair.
+- [What if my bike breaks down on the road?](https://evola-bikes.com/en/evola-rescue#faq) — Call or send your location on Telegram. Tell us what happened and where you need to go. We’ll confirm the price and arrival time before setting off.
+- [Express bike repairs in Wrocław](https://evola-bikes.com/en/serwis-rowerow-elektrycznych#express) — Near Tarnogajska 37 or Stefana Drzewieckiego 24? Give us a call or message us on Telegram, then come on over!
 - [Evola Bikes](https://evola-bikes.com/main?lang=en)
 - [Electric bike rental in Wrocław](https://evola-bikes.com/en)
 - [48 V e-bike battery rental and sales in Wrocław](https://evola-bikes.com/en/batteries)
@@ -34,5 +52,5 @@ Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike r
 - [E-bike repair in Wrocław](https://evola-bikes.com/en/serwis-rowerow-elektrycznych)
 
 ## Блог на русском языке
-[Все статьи](https://evola-bikes.com/blog)
-[Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)
+- [Все статьи](https://evola-bikes.com/blog)
+- [Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)

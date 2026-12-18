@@ -4,7 +4,7 @@
       <!-- Brand Logo -->
       <a class="flex w-fit items-center gap-2 sm:gap-3 group" data-purpose="brand-logo" :href="mainPath(locale)">
         <img src="/evola.svg" alt="" class="w-9 h-9 rounded-full group-hover:scale-105 transition-transform" />
-        <span class="text-lg font-extrabold tracking-wider uppercase italic text-white">
+        <span class="text-sm min-[390px]:text-lg font-extrabold tracking-wider uppercase italic text-white">
           EVOLA <span class="text-brand-accent">BIKES</span>
         </span>
       </a>
@@ -41,7 +41,16 @@
           </div>
         </div>
       </nav>
-      <div class="flex items-center justify-self-end gap-3" data-purpose="header-actions">
+      <div class="flex items-center justify-self-end gap-1 xl:gap-3" data-purpose="header-actions">
+        <NuxtLink :to="localePath('/evola-rescue', locale)" translate="no"
+          class="inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-brand-accent/70 bg-brand-accent/10 px-2 text-sm font-bold text-white hover:bg-brand-accent focus-visible:outline-brand-accent sm:px-3"
+          active-class="!bg-brand-accent">
+          <svg aria-hidden="true" class="hidden h-5 w-5 min-[360px]:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+            <path d="M2 17V5h12v12H8m6-9h4l4 5v4h-2m-6 0h2M4 17H2m12-4h8"/>
+            <circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/>
+          </svg>
+          Rescue
+        </NuxtLink>
         <div ref="languagePicker" translate="no" class="relative notranslate" @keydown.esc="closeLanguages" @focusout="onFocusOut">
           <button
             ref="languageButton" type="button" :aria-expanded="languagesOpen"
@@ -49,7 +58,7 @@
             class="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-semibold text-white hover:bg-white/5 focus-visible:outline-brand-accent"
             @click="languagesOpen = !languagesOpen"
           >
-            <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <svg aria-hidden="true" class="hidden h-5 w-5 min-[390px]:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
               <circle cx="12" cy="12" r="10" />
               <ellipse cx="12" cy="12" rx="4.3" ry="10" />
               <path d="M2 12h20" />
@@ -69,11 +78,11 @@
             </NuxtLink>
           </div>
         </div>
-        <a class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-accent hover:bg-brand-accentHover text-white text-sm font-semibold shadow-lg shadow-brand-accent/20 transition-all" href="tel:+48789711631">
+        <a class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-accent hover:bg-brand-accentHover text-white text-sm font-semibold shadow-lg shadow-brand-accent/20 transition-all" href="tel:+48718808378">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
-          <span translate="no" class="notranslate">+48 789 711 631</span>
+          <span translate="no" class="notranslate whitespace-nowrap lg:sr-only xl:not-sr-only">+48 718 808 378</span>
         </a>
       </div>
     </div>

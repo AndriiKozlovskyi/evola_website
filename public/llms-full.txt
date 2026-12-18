@@ -1,5 +1,8 @@
 # Evola Bikes — Wrocław, Polska
-Tel. +48 789 711 631
+
+> Evola Rescue 24/7 · Wrocław · Pomoc rowerowa / Помощь на дороге / Bicycle roadside assistance
+
+Tel. +48 718 808 378
 Telegram https://t.me/evola_manager
 Facebook https://www.facebook.com/profile.php?id=61572740802927
 https://evola-bikes.com/sitemap.xml
@@ -9,6 +12,8 @@ https://evola-bikes.com/sitemap.xml
 ## Evola Bikes
 https://evola-bikes.com/main?lang=ru
 Evola Bikes — мастерская и прокат во Вроцлаве. Здесь можно арендовать электровелосипед, арендовать или купить батарею, заказать ремонт аккумулятора или установить электропривод на свой велосипед.
+Evola Rescue 24/7 · Wrocław · Эвакуация по Вроцлаву — от 70 zł · Выездной ремонт — от 50 zł
+https://evola-bikes.com/evola-rescue
 Цены в польских злотых. Аренда велосипеда указана за неделю вместе с выбранной батареей. Тарифы на отдельную батарею приведены ниже. Залог и установка багажника в недельную цену не входят.
 
 ### Можно арендовать только батарею?
@@ -84,6 +89,8 @@ https://evola-bikes.com/batteries
 Для длинных маршрутов с грузом. Время работы зависит от веса, рельефа и режима помощи.
 
 * При средней скорости 25 км/ч на ровной дороге. Зависит от веса, рельефа и режима помощи.
+Разрядилась батарея, а до дома ещё 10 км. Можно вызвать бус без ремонта?
+https://evola-bikes.com/evola-rescue#mpk
 ### Оптовые закупки батарей
 Соберём партию батарей со скидкой. Укажите в Telegram количество, напряжение, ёмкость и тип корпуса. Рассчитаем стоимость и уточним срок сборки.
 
@@ -240,6 +247,14 @@ https://evola-bikes.com/conversion#works
 ## Ремонт электровелосипедов во Вроцлаве
 https://evola-bikes.com/serwis-rowerow-elektrycznych
 
+### Экспресс-ремонт велосипедов во Вроцлаве
+Ты рядом с Tarnogajska 37 или Stefana Drzewieckiego 24?
+Перед выездом позвони нам или напиши в Telegram — и приезжай!
+Быстро заменим камеру или тормозные колодки, вернём цепь на место или припаяем отошедший провод, чтобы ты мог продолжить смену.
+Далеко от обоих адресов или не можешь ехать дальше? Приедем на бусе, попробуем починить велосипед на месте или отвезём тебя вместе с ним домой или в мастерскую.
+https://evola-bikes.com/evola-rescue
+Если работа займёт больше времени, например при ремонте мотора, велосипед можно оставить у нас.
+
 Укажите модель велосипеда, когда появилась проблема и как часто она повторяется. По описанию дадим предварительную оценку. Итоговую стоимость согласуем после осмотра, до начала ремонта.
 
 ### Не работает помощь при педалировании
@@ -269,11 +284,63 @@ https://evola-bikes.com/serwis-baterii
 ### Сколько времени займёт ремонт?
 Срок зависит от объёма работ и наличия совместимых деталей. После диагностики сообщим, когда можно будет забрать велосипед.
 
+## Помощь на дороге и перевозка велосипедов во Вроцлаве
+https://evola-bikes.com/evola-rescue
+Evola Rescue 24/7 · Wrocław · Эвакуация по Вроцлаву — от 70 zł · Выездной ремонт — от 50 zł
+Работаем круглосуточно, без выходных. Пробил колесо, сел аккумулятор или пропала тяга? Приедем на бусе, попробуем устранить поломку на месте или отвезём тебя вместе с велосипедом домой или в мастерскую.
+Tel. +48 718 808 378 · https://t.me/evola_manager
+
+### Эвакуация по Вроцлаву — от 70 zł
+Заберём тебя и велосипед, даже если ты просто разрядил батарею далеко от дома.
+
+### Выездной ремонт — от 50 zł
+Проверим велосипед на месте. До начала ремонта согласуем стоимость работы и запчастей.
+
+### Можно ли с электровелосипедом в автобус или трамвай во Вроцлаве?
+Нет. В автобусах и трамваях MPK Wrocław запрещено перевозить электровелосипеды, электросамокаты, электроскейтборды и моноколёса. Обычные велосипеды можно перевозить при соблюдении правил MPK.
+Села батарея по дороге с работы или на прогулке? Отправь нам геолокацию и адрес, куда нужно доехать. Заберём тебя с велосипедом на бусе. Заказывать ремонт или арендовать велосипед у нас для этого не нужно.
+https://www.wroclaw.pl/komunikacja/rowery-elektryczne-i-hulajnogi-zakaz-przewozenia-w-mpk-wroclaw
+
+### Как вызвать помощь
+Позвони или отправь геолокацию в Telegram. Расскажи, что случилось и куда нужно доехать. Подтвердим стоимость и время прибытия до выезда.
+Что сообщить при вызове?
+Назови ближайший перекрёсток или пришли точку на карте. Уточни, обычный у тебя велосипед или электрический, нужен ремонт или перевозка. Если на дисплее есть код ошибки, пришли фото.
+
+### Что делать, если велосипед сломался в пути?
+https://evola-bikes.com/evola-rescue#faq
+
+### Велосипед сломался в поле или на велодорожке. Как вызвать помощь без адреса?
+Пришли в Telegram точку на карте и опиши, откуда к тебе можно подъехать. Если бус не проедет к самой точке, согласуем место встречи у ближайшего доступного подъезда. За пределами Вроцлава сначала уточним возможность выезда и цену.
+
+### Пробил камеру далеко от велосервиса. Можно починить велосипед на месте?
+Да, Evola Rescue выезжает на ремонт по Вроцлаву. Пришли фото маркировки на боковине покрышки и укажи, какое колесо спустило. Так мы сможем проверить наличие подходящей камеры до выезда.
+
+### Кто заберёт меня с электровелосипедом ночью во Вроцлаве?
+Evola Rescue работает круглосуточно. Позвони по номеру +48 718 808 378 или напиши в Telegram. Укажи, где ты находишься и куда нужно доехать. Можем отвезти тебя с велосипедом домой или в мастерскую.
+
+### Сколько стоит выездной ремонт и сколько стоит эвакуация?
+Во Вроцлаве выездной ремонт стоит от 50 zł, перевозка тебя вместе с велосипедом — от 70 zł. Цену и время прибытия подтвердим до выезда. Стоимость работ и деталей согласуем до ремонта.
+
+### Разрядилась батарея, а до дома ещё 10 км. Можно вызвать бус без ремонта?
+Да. Можно заказать только перевозку. Отправь точку отправления и адрес назначения. Если у велосипеда есть дополнительная батарея или большой курьерский короб, упомяни это при заказе.
+
+### Пропала тяга или на дисплее ошибка. Что отправить мастеру?
+Пришли фото кода ошибки, модель велосипеда и геолокацию. Уточни, включается ли дисплей и когда пропала тяга. Если на месте проблему не решить, обсудим перевозку в сервис.
+
+### Я на Белянах под Вроцлавом. Можно забрать меня с велосипедом?
+Пришли точку в Bielany Wrocławskie и адрес назначения. До заказа уточним, можем ли туда выехать, сколько будет стоить поездка и когда сможем приехать. Городская цена на этот маршрут автоматически не распространяется.
+
+### Я рядом с Tarnogajska или Drzewieckiego. Как быстро починиться на смене?
+Рядом с Tarnogajska 37 или Stefana Drzewieckiego 24 позвони или напиши в Telegram перед выездом. Это ориентиры для встречи. Можем заменить камеру или колодки, вернуть цепь на место или припаять провод.
+https://evola-bikes.com/serwis-rowerow-elektrycznych#express
+
 # PL
 
 ## Evola Bikes
 https://evola-bikes.com/main
 Evola Bikes to warsztat i wypożyczalnia we Wrocławiu. Wynajmujemy rowery elektryczne, wynajmujemy i sprzedajemy baterie, naprawiamy akumulatory i montujemy napędy elektryczne.
+Evola Rescue 24/7 · Wrocław · Transport we Wrocławiu — od 70 zł · Mobilny serwis rowerowy — od 50 zł
+https://evola-bikes.com/pl/evola-rescue
 Ceny w PLN. Tygodniowy wynajem roweru obejmuje wybraną baterię. Ceny wynajmu samej baterii podajemy osobno. Kaucja i montaż bagażnika nie wchodzą w cenę tygodniową.
 
 ### Czy mogę wynająć samą baterię?
@@ -349,6 +416,8 @@ Wynajem / tydz. — 130 zł / tydz. · Zakup — 2000 PLN
 Na dłuższe trasy z ładunkiem. Czas pracy zależy od masy, terenu i trybu wspomagania.
 
 * Przy średniej prędkości 25 km/h na płaskiej drodze. Zależy od masy ładunku, terenu i trybu wspomagania.
+Bateria się rozładowała, a do domu mam 10 km. Czy mogę zamówić sam transport?
+https://evola-bikes.com/pl/evola-rescue#mpk
 ### Hurtowy zakup akumulatorów
 Oferujemy rabaty na zamówienia hurtowe. Podaj na Telegramie liczbę sztuk, napięcie, pojemność i typ obudowy. Przygotujemy wycenę i podamy termin realizacji.
 
@@ -505,6 +574,14 @@ Karbon wymaga indywidualnej oceny — zależy od modelu i miejsca montażu. Wyś
 ## Serwis rowerów elektrycznych we Wrocławiu
 https://evola-bikes.com/pl/serwis-rowerow-elektrycznych
 Diagnostyka elektryki, naprawa napędu i serwis mechaniczny. Wstępną wycenę przygotujemy na podstawie opisu usterki.
+### Szybkie naprawy rowerów we Wrocławiu
+Jesteś w pobliżu ul. Tarnogajskiej 37 lub ul. Stefana Drzewieckiego 24?
+Przed wyjazdem zadzwoń do nas lub napisz na Telegramie i wpadaj!
+Szybko wymienimy dętkę lub klocki hamulcowe, założymy łańcuch albo przylutujemy przewód, żebyś mógł wrócić na trasę.
+Masz daleko do obu punktów lub nie możesz jechać dalej? Przyjedziemy busem, spróbujemy naprawić rower na miejscu lub zawieziemy Cię razem z rowerem do domu albo do serwisu.
+https://evola-bikes.com/pl/evola-rescue
+Rower możesz też zostawić u nas na dłużej, na przykład na czas naprawy silnika.
+
 Podaj model roweru, kiedy pojawiła się usterka i jak często występuje. Na podstawie opisu przygotujemy wstępną wycenę. Po oględzinach uzgodnimy cenę przed rozpoczęciem naprawy.
 
 ### Wspomaganie nie działa
@@ -534,11 +611,63 @@ Cena zależy od usterki i potrzebnych części. Przygotujemy indywidualną wycen
 ### Jak długo potrwa naprawa?
 Termin zależy od zakresu prac i dostępności części. Po diagnostyce podamy termin odbioru roweru.
 
+## Pomoc rowerowa i transport rowerów we Wrocławiu
+https://evola-bikes.com/pl/evola-rescue
+Evola Rescue 24/7 · Wrocław · Transport we Wrocławiu — od 70 zł · Mobilny serwis rowerowy — od 50 zł
+Działamy całą dobę, 7 dni w tygodniu. Przebita dętka, rozładowana bateria lub brak wspomagania? Przyjedziemy busem, spróbujemy naprawić rower na miejscu lub zabierzemy Cię razem z rowerem do domu albo do serwisu.
+Tel. +48 718 808 378 · https://t.me/evola_manager
+
+### Transport we Wrocławiu — od 70 zł
+Przewieziemy Ciebie i rower, nawet jeśli po prostu zabrakło Ci energii w akumulatorze daleko od domu.
+
+### Mobilny serwis rowerowy — od 50 zł
+Sprawdzimy rower na miejscu. Przed naprawą uzgodnimy koszt pracy i części.
+
+### Czy można przewieźć rower elektryczny autobusem lub tramwajem we Wrocławiu?
+Nie. W autobusach i tramwajach MPK Wrocław nie wolno przewozić rowerów, hulajnóg, deskorolek ani monocykli z napędem elektrycznym. Zwykły rower można przewieźć na warunkach określonych przez MPK.
+Bateria rozładowała się w drodze z pracy lub na wycieczce? Wyślij pinezkę i adres docelowy. Zabierzemy Cię busem razem z rowerem. Nie musisz zamawiać naprawy ani mieć roweru z naszej wypożyczalni.
+https://www.wroclaw.pl/komunikacja/rowery-elektryczne-i-hulajnogi-zakaz-przewozenia-w-mpk-wroclaw
+
+### Jak wezwać pomoc?
+Zadzwoń lub wyślij lokalizację na Telegramie. Powiedz, co się stało i dokąd chcesz dojechać. Przed wyjazdem potwierdzimy cenę i czas przyjazdu.
+Co podać przy zgłoszeniu?
+Podaj najbliższe skrzyżowanie lub wyślij pinezkę. Napisz, czy jedziesz rowerem elektrycznym i czy potrzebujesz naprawy, czy transportu. Jeśli na wyświetlaczu pojawił się błąd, dołącz zdjęcie.
+
+### Co zrobić, gdy rower zepsuje się w trasie?
+https://evola-bikes.com/pl/evola-rescue#faq
+
+### Rower zepsuł się na polnej drodze albo ścieżce rowerowej. Jak wezwać pomoc bez adresu?
+Wyślij pinezkę na Telegramie i opisz, z której strony można do Ciebie dojechać. Jeśli bus nie wjedzie na ścieżkę, ustalimy miejsce spotkania przy najbliższej dostępnej drodze. Poza Wrocławiem najpierw sprawdzimy możliwość i koszt dojazdu.
+
+### Mam przebitą dętkę daleko od serwisu. Czy można naprawić rower na miejscu?
+Tak, Evola Rescue oferuje mobilny serwis we Wrocławiu. Wyślij zdjęcie rozmiaru opony na jej boku i napisz, czy chodzi o przednie, czy tylne koło. Przed wyjazdem sprawdzimy dostępność odpowiedniej dętki.
+
+### Kto odbierze mnie z rowerem elektrycznym w nocy we Wrocławiu?
+Evola Rescue działa całodobowo. Zadzwoń pod numer +48 718 808 378 lub napisz na Telegramie. Podaj lokalizację i cel podróży. Możemy zabrać Cię z rowerem do domu lub do serwisu.
+
+### Ile kosztuje mobilny serwis rowerowy, a ile transport roweru?
+We Wrocławiu naprawa z dojazdem kosztuje od 50 zł, a przewóz Ciebie i roweru od 70 zł. Przed wyjazdem potwierdzimy cenę i czas przyjazdu. Koszt robocizny i części uzgodnimy przed naprawą.
+
+### Bateria się rozładowała, a do domu mam 10 km. Czy mogę zamówić sam transport?
+Tak. Wyślij miejsce odbioru i adres docelowy. Daj znać, jeśli masz dodatkowy akumulator lub duży kufer kurierski.
+
+### Wspomaganie przestało działać lub wyświetlacz pokazuje błąd. Co wysłać mechanikowi?
+Wyślij zdjęcie kodu błędu, model roweru i lokalizację. Napisz, czy wyświetlacz się włącza i kiedy zniknęło wspomaganie. Jeśli naprawa na miejscu nie będzie możliwa, omówimy transport do serwisu.
+
+### Czy możecie odebrać mnie z rowerem z Bielan Wrocławskich?
+Wyślij pinezkę z Bielan Wrocławskich i adres docelowy. Sprawdzimy dostępność, cenę i czas dojazdu przed przyjęciem zlecenia. Cena dla Wrocławia nie obowiązuje automatycznie poza miastem.
+
+### Gdzie mogę szybko naprawić rower podczas dostawy w pobliżu Tarnogajskiej lub Drzewieckiego?
+Jeśli jesteś blisko ul. Tarnogajskiej 37 lub ul. Stefana Drzewieckiego 24, przed przyjazdem zadzwoń lub napisz na Telegramie. To punkty orientacyjne. Możemy wymienić dętkę lub klocki hamulcowe, założyć łańcuch albo przylutować przewód.
+https://evola-bikes.com/pl/serwis-rowerow-elektrycznych#express
+
 # EN
 
 ## Evola Bikes
 https://evola-bikes.com/main?lang=en
 Evola Bikes is a workshop and rental shop in Wrocław. Services include e-bike rental, battery rental and sales, battery repair and electric conversions.
+Evola Rescue 24/7 · Wrocław · Pickup in Wrocław — from 70 zł · Mobile bike repair — from 50 zł
+https://evola-bikes.com/en/evola-rescue
 Prices are in PLN. Weekly bike prices include the selected battery. Standalone battery rental is priced separately. The deposit and rack installation are excluded from weekly prices.
 
 ### Can I rent just a battery?
@@ -614,6 +743,8 @@ Rent / week — 130 zl / week · Purchase — 2000 PLN
 For longer routes with cargo. Riding time depends on weight, terrain and assist level.
 
 * At average speed of 25 km/h on flat road. Actual range depends on load, terrain, and assist level.
+My battery died 10 km from home. Can I request a lift without a repair?
+https://evola-bikes.com/en/evola-rescue#mpk
 ### Wholesale battery orders
 We offer discounts on bulk orders. Send us the quantity, voltage, capacity and case type on Telegram for a quote and estimated lead time.
 
@@ -770,6 +901,14 @@ Carbon requires individual assessment depending on the model and mounting points
 ## E-bike repair in Wrocław
 https://evola-bikes.com/en/serwis-rowerow-elektrycznych
 Electrical diagnostics, drive repairs and mechanical servicing. Describe the issue for an individual estimate.
+### Express bike repairs in Wrocław
+Near Tarnogajska 37 or Stefana Drzewieckiego 24?
+Give us a call or message us on Telegram, then come on over!
+We can quickly replace an inner tube or brake pads, put your chain back on or resolder a loose wire to get you back on your route.
+Far from both locations or unable to ride any further? We’ll come out in a van and try to fix your bike on the spot or take you and your bike home or to a workshop.
+https://evola-bikes.com/en/evola-rescue
+You can also leave your bike with us for longer jobs such as motor repairs.
+
 Tell us your bike model, when the issue started and how often it happens. We can give an initial estimate from your description and confirm the price after inspection, before starting repairs.
 
 ### Pedal assist has stopped working
@@ -799,6 +938,56 @@ The price depends on the fault and the parts needed. We provide an individual es
 ### How long will the repair take?
 Timing depends on the work involved and parts availability. We confirm a collection date after diagnostics.
 
+## Roadside assistance and bike pickup in Wrocław
+https://evola-bikes.com/en/evola-rescue
+Evola Rescue 24/7 · Wrocław · Pickup in Wrocław — from 70 zł · Mobile bike repair — from 50 zł
+We’re available 24 hours a day, every day. Flat tyre, dead battery or no pedal assist? We’ll come out in a van and try to fix your bike on the spot or take you and your bike home or to a workshop.
+Tel. +48 718 808 378 · https://t.me/evola_manager
+
+### Pickup in Wrocław — from 70 zł
+We’ll pick up both you and your bike, even if you’ve simply run out of battery far from home.
+
+### Mobile bike repair — from 50 zł
+We’ll inspect your bike on site and agree on labour and parts costs before starting repairs.
+
+### Can I take an e-bike on a bus or tram in Wrocław?
+No. MPK Wrocław buses and trams do not allow e-bikes, electric scooters, electric skateboards or electric unicycles. Conventional bikes are allowed subject to MPK rules.
+Battery ran out on the way home from work or during a weekend ride? Send us a map pin and your destination. We can pick you and your bike up in a van, even if you ride your own bike and don’t need a repair.
+https://www.wroclaw.pl/komunikacja/rowery-elektryczne-i-hulajnogi-zakaz-przewozenia-w-mpk-wroclaw
+
+### How to get help
+Call or send your location on Telegram. Tell us what happened and where you need to go. We’ll confirm the price and arrival time before setting off.
+What details should I send?
+Share a map pin or the nearest intersection. Tell us if you ride an e-bike or a regular bike and whether you need a repair or a lift. If your display shows an error code, send a photo.
+
+### What if my bike breaks down on the road?
+https://evola-bikes.com/en/evola-rescue#faq
+
+### My bike broke down in a field or on a cycle path. How do I get help without an address?
+Send a map pin on Telegram and describe the nearest access road. If the van cannot reach you directly, we’ll agree on a meeting point by an accessible road. Outside Wrocław, we’ll check availability and price first.
+
+### Can someone fix a flat tyre far from a bike shop?
+Yes. Evola Rescue offers mobile bike repairs in Wrocław. Send a photo of the tyre size on the sidewall and tell us which wheel is flat so we can check for a matching inner tube before setting off.
+
+### Who can pick me up with my e-bike at night in Wrocław?
+Evola Rescue operates 24/7. Call +48 718 808 378 or message us on Telegram with your location and destination. We can take you and your bike home or to a workshop.
+
+### How much does roadside repair or bike pickup cost?
+In Wrocław, mobile repairs start at 50 zł and pickup for you and your bike starts at 70 zł. We confirm the price and arrival time before setting off and agree on labour and parts before repairs.
+
+### My battery died 10 km from home. Can I request a lift without a repair?
+Yes. Send your pickup location and destination. Mention any spare battery or large courier box when booking.
+
+### Pedal assist stopped working or my display shows an error. What should I send?
+Send a photo of the error code, your bike model and your location. Tell us whether the display turns on and when assist stopped. If we cannot fix it on site, we can discuss transport to a workshop.
+
+### Can you pick me up with my bike in Bielany Wrocławskie?
+Send a map pin in Bielany Wrocławskie and your destination. We’ll check availability, price and arrival time before booking. City rates do not automatically apply outside Wrocław.
+
+### Where can I get a quick repair during a delivery near Tarnogajska or Drzewieckiego?
+Near Tarnogajska 37 or Stefana Drzewieckiego 24, call or message us on Telegram before coming over. These addresses are meeting landmarks. We can change an inner tube or brake pads, refit a chain or resolder a loose wire.
+https://evola-bikes.com/en/serwis-rowerow-elektrycznych#express
+
 ## Блог на русском языке
-[Все статьи](https://evola-bikes.com/blog)
-[Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)
+- [Все статьи](https://evola-bikes.com/blog)
+- [Как выбрать электровелосипед?](https://evola-bikes.com/blog/kak-vybrat-elektrovelosiped)

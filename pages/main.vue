@@ -6,6 +6,8 @@ const root = 'https://evola-bikes.com'
 const languages = { pl: 'Polski', en: 'English', ru: 'Русский' }
 const query = useRoute().query.lang
 const lang = query === 'ru' || query === 'en' ? query : 'pl'
+const { loadLocaleMessages, locale } = useI18n()
+if (lang !== locale.value) await loadLocaleMessages(lang)
 const url = root + mainPath(lang)
 const prefix = lang === 'ru' ? '' : '/' + lang
 const pick = <T,>(pl: T, en: T, ru: T): T => ({ pl, en, ru })[lang]
@@ -17,9 +19,9 @@ const title = pick(
   "Аренда и сервис электровелосипедов во Вроцлаве | Evola Bikes"
 )
 const description = pick(
-  "Evola Bikes we Wrocławiu wynajmuje rowery elektryczne i baterie, naprawia akumulatory i montuje napędy elektryczne.",
-  "Evola Bikes in Wrocław rents e-bikes and batteries, repairs battery packs and converts bikes to electric.",
-  "Evola Bikes во Вроцлаве сдаёт в аренду электровелосипеды и батареи, ремонтирует аккумуляторы и устанавливает электроприводы."
+  "Wynajem i serwis rowerów elektrycznych we Wrocławiu, sprzedaż i naprawa baterii, konwersje. Evola Rescue 24/7 – mobilny serwis i transport rowerów.",
+  "E-bike rentals, repairs, battery sales and service, and electric conversions in Wrocław. Evola Rescue offers 24/7 roadside repairs and bike pickup.",
+  "Аренда и ремонт электровелосипедов, продажа и ремонт батарей, установка электропривода во Вроцлаве. Evola Rescue 24/7 — выездной ремонт и эвакуация."
 )
 const h1 = pick(
   "Wynajem i serwis rowerów elektrycznych we Wrocławiu",
@@ -42,8 +44,8 @@ const tabLabels = [
 ]
 const copyright = '\u00a9 ' + new Date().getFullYear() + ' Evola Bikes'
 const brand = 'Evola Bikes'
-const phone = '+48 789 711 631'
-const tel = '+48789711631'
+const phone = '+48 718 808 378'
+const tel = '+48718808378'
 const city = 'Wrocław'
 const labels = pick(
   { call: 'Zadzwoń', home: 'Strona główna', telegram: 'Napisz na Telegramie' },
@@ -78,6 +80,10 @@ const rows: string[][] = pick(
 )
 const faqs = mainFaq(lang)
 type Service = { name: string; text: string; image: string; alt: string; price: number; path: string; weekly: boolean }
+const heroPhoto = {
+  src: '/assets/studio-bike3.webp',
+  alt: pick('Rower elektryczny Rockrider Hardtail 27,5″', 'Rockrider Hardtail 27.5″ e-bike', 'Электровелосипед Rockrider Hardtail 27,5″'),
+}
 const services: Service[] = [
   {
     name: pick("Wynajem rowerów", "E-bike rental", "Аренда велосипедов"),
@@ -128,8 +134,8 @@ const opened = ref<number | null>(null)
 
 useSeoMeta({
   title, description, ogTitle: title, ogDescription: description, ogType: 'website',
-  ogUrl: url, ogLocale: pick('pl_PL', 'en_US', 'ru_RU'), ogImage: root + services[0].image,
-  twitterCard: 'summary_large_image', twitterImage: root + services[0].image,
+  ogUrl: url, ogLocale: pick('pl_PL', 'en_US', 'ru_RU'), ogImage: root + heroPhoto.src,
+  twitterCard: 'summary_large_image', twitterImage: root + heroPhoto.src,
 })
 const businessId = root + '/#business'
 const prices = services.map((s, i) => ({
@@ -138,7 +144,7 @@ const prices = services.map((s, i) => ({
 }))
 const schemas = [
   { '@type': 'LocalBusiness', '@id': businessId, name: brand, url: root, telephone: tel,
-    image: root + services[0].image,
+    image: root + heroPhoto.src,
     sameAs: [telegram, 'https://www.facebook.com/profile.php?id=61572740802927'] },
   { '@type': 'BreadcrumbList', itemListElement: [root + services[0].path, url].map((item, i) => ({
     '@type': 'ListItem', position: i + 1, name: i ? brand : labels.home, item,
@@ -179,9 +185,10 @@ useHead({
             <a :href="'tel:' + tel" class="flex-1 rounded-xl border border-white/15 bg-white/5 px-3 py-4 hover:bg-white/10">{{ labels.call }}</a>
           </div>
         </div>
-        <img :src="services[0].image" :alt="services[0].alt" width="1448" height="1086" fetchpriority="high"
-          class="hidden w-full rounded-3xl lg:block" />
+        <img :src="heroPhoto.src" :alt="heroPhoto.alt" width="1086" height="1448" fetchpriority="high"
+          class="mx-auto aspect-square w-full max-w-md rounded-3xl object-cover object-bottom lg:max-w-lg" />
       </section>
+      <HomeRescueBanner :language="lang" />
       <section class="border-t border-white/10 py-8 sm:py-12">
         <h2 class="text-2xl font-bold sm:text-3xl">{{ headings[0] }}</h2>
         <p class="mt-3 max-w-2xl text-neutral-300">{{ lead }}</p>

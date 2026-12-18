@@ -4,7 +4,7 @@
   "description": "A responsive landing page built with Nuxt 3, Vue 3, and Tailwind CSS.",
   "scripts": {
     "dev": "nuxt dev",
-    "build": "nuxt build",
+    "build": "node scripts/generate-llms.mjs && nuxt build",
     "start": "nuxt start",
     "optimize-images": "ts-node scripts/optimize-images.ts"
   },
@@ -15,12 +15,14 @@
     "@tailwindcss/typography": "^0.5.16",
     "@vueuse/head": "^2.0.0",
     "axios": "^1.7.9",
+    "leaflet": "^1.9.4",
     "nuxt": "^3.17.2",
     "vue": "latest",
     "vue-router": "latest"
   },
   "license": "MIT",
   "devDependencies": {
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^22.15.18",
     "sharp": "^0.34.1",
     "ts-node": "^10.9.2",

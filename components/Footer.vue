@@ -13,7 +13,7 @@
       </nav>
 
       <div class="flex flex-col items-start gap-3 font-semibold md:items-end">
-        <a href="tel:+48789711631" class="text-sm text-white">+48 789 711 631</a>
+        <a href="tel:+48718808378" class="text-sm text-white">+48 718 808 378</a>
         <a href="https://t.me/evola_manager" target="_blank" rel="noopener noreferrer" class="text-sm text-brand-accent">{{ copy.telegram }}</a>
         <small class="text-xs font-normal text-neutral-400">{{ copy.copyright }}</small>
         <a href="https://evolatec.pl" target="_blank" rel="noopener noreferrer" class="group inline-flex w-fit shrink-0 items-center gap-3 text-left">
@@ -69,6 +69,7 @@ const copyByLanguage = {
 const copy = computed(() => copyByLanguage[language.value] || copyByLanguage.pl)
 const homePath = computed(() => props.standalone ? mainPath(language.value) : localePath('/', language.value))
 const footerLinks = computed(() => [
+  { path: '/evola-rescue', label: 'Evola Rescue' },
   { path: '/', label: copy.value.rental },
   { path: '/batteries', label: copy.value.batteries },
   { path: '/conversion', label: copy.value.conversion },

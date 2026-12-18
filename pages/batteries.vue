@@ -46,7 +46,7 @@
               <strong class="text-sm tabular-nums">{{ t(`batteries.${b.key}.${offer.type}Price`) }}</strong>
             </div>
             <a
-              href="tel:+48789711631"
+              href="tel:+48718808378"
               :aria-label="t(offer.button) + ' ' + t(`batteries.${b.key}.label`)"
               class="block rounded-xl border py-3 text-center text-sm font-semibold transition-colors"
               :class="offer.type === 'rent' && b.key === 'b30'
@@ -106,6 +106,10 @@
         </ul>
       </div>
       <p class="mt-6 text-center text-sm text-neutral-400">{{ t('batteries.rangeNote') }}</p>
+      <NuxtLink :to="localePath('/evola-rescue') + '#mpk'" class="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-brand-surface p-5 hover:border-brand-accent">
+        <span>{{ t('rescueFaq.items.battery.question') }}</span>
+        <span class="font-bold text-brand-accent">Evola Rescue 24/7 <UiArrow /></span>
+      </NuxtLink>
     </section>
 
     <FaqSection showroom namespace="batteriesFaq" :item-keys="['sizes','standalone','serviceInBattery','warranty','minTerm','range']" />
@@ -207,7 +211,7 @@ useHead(() => ({
                 price: String(b.buyPrice),
                 priceCurrency: 'PLN',
                 itemCondition: 'https://schema.org/NewCondition',
-                seller: { '@type': 'LocalBusiness', name: 'EVOLA', url: 'https://evola-bikes.com', telephone: '+48789711631' }
+                seller: { '@type': 'LocalBusiness', name: 'EVOLA', url: 'https://evola-bikes.com', telephone: '+48718808378' }
               },
               {
                 '@type': 'Offer',

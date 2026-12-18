@@ -45,7 +45,7 @@
             <strong class="block text-xl text-white">{{ weekly + rackFee }} zł</strong>
           </p>
         </div>
-        <a href="tel:+48789711631" class="mt-4 rounded-xl bg-brand-accent px-4 py-3 text-center font-semibold hover:bg-brand-accentHover">
+        <a href="tel:+48718808378" class="mt-4 rounded-xl bg-brand-accent px-4 py-3 text-center font-semibold hover:bg-brand-accentHover">
           {{ t('home.book') }}
         </a>
       </div>
